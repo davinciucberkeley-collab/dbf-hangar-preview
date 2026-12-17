@@ -1,0 +1,2679 @@
+{
+  "design_id": "rehearsal5-c172",
+  "accepted": false,
+  "partial": false,
+  "max_tier": 9,
+  "tiers": [
+    {
+      "tier": 0,
+      "name": "schema",
+      "status": "PASS",
+      "results": [
+        {
+          "check_id": "T0.schema",
+          "status": "PASS",
+          "message": "matches schema v1.3",
+          "criterion": "schema/plane.schema.json",
+          "data": {}
+        },
+        {
+          "check_id": "T0.parameters",
+          "status": "PASS",
+          "message": "9 parameters, 18 references resolved",
+          "criterion": "schema/plane.schema.json",
+          "data": {}
+        },
+        {
+          "check_id": "T0.generator",
+          "status": "PASS",
+          "message": "36 generated component(s) build watertight",
+          "criterion": "schema/plane.schema.json",
+          "data": {}
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "name": "geometry",
+      "status": "SKIP",
+      "results": [
+        {
+          "check_id": "T1.watertight",
+          "status": "PASS",
+          "message": "all component meshes are closed",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "parts": []
+          }
+        },
+        {
+          "check_id": "T1.connectivity",
+          "status": "PASS",
+          "message": "all 36 components connect to 'fuselage'",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {
+            "parts": []
+          }
+        },
+        {
+          "check_id": "T1.interfaces.connection_known",
+          "status": "PASS",
+          "message": "all 4 named connections are in the library",
+          "criterion": "connection-types.yaml",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-wing: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-tail: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-elev: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-rud: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-r: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-l: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-motor: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "motor-prop: press-fit joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-batt: tape joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-esc: tape joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-rx: tape joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-gear: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "gear-wheel-r: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "gear-wheel-l: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "gear-wheel-nose: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-r-servo-arm: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-r-arm-rod: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-r-horn-mount: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-r-horn-pin: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-servo-ail-r: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-servo-ail-l: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "fus-servo-elev: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-elev-servo-arm: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-elev-arm-rod: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-elev-horn-mount: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-elev-horn-pin: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "stab-servo-rud: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-rud-servo-arm: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-rud-arm-rod: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-rud-horn-mount: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "tail-rud-horn-pin: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-l-servo-arm: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-l-arm-rod: hinge joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-l-horn-mount: glued joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.attachment",
+          "status": "PASS",
+          "message": "wing-ail-l-horn-pin: bolted joint OK",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.motor_has_prop",
+          "status": "PASS",
+          "message": "motor: drives an attached propeller",
+          "criterion": "design-standards.yaml#prop_chain_max_intermediate_parts",
+          "data": {}
+        },
+        {
+          "check_id": "T1.interference",
+          "status": "PASS",
+          "message": "no clipping between unattached parts",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "tail-elev: revolute, range [-29\u00b0, 22\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "tail-rud: revolute, range [-19\u00b0, 19\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "wing-ail-r: revolute, range [-20\u00b0, 15\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "wing-ail-l: revolute, range [-20\u00b0, 15\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "gear-wheel-r: continuous, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "gear-wheel-l: continuous, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "gear-wheel-nose: continuous, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "wing-ail-r-servo-arm: revolute, range [-21\u00b0, 21\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "tail-elev-servo-arm: revolute, range [-25\u00b0, 25\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "tail-rud-servo-arm: revolute, range [-21\u00b0, 21\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.articulation",
+          "status": "PASS",
+          "message": "wing-ail-l-servo-arm: revolute, range [-21\u00b0, 21\u00b0], poses {}, pivot on both parts",
+          "criterion": "design-standards.yaml#attach_tolerance_mm",
+          "data": {}
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of tail-elev (-29\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of tail-elev (-29\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range max of tail-elev (22\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range max of tail-elev (22\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.kinematic_link",
+          "status": "SKIP",
+          "message": "range min of tail-rud (-19\u00b0): 2 pair(s) not checked \u2014 linkage path not modelled: rudder, tail-rud-horn, tail-rud-rod",
+          "criterion": "schema/plane.schema.json",
+          "data": {
+            "unchecked_pairs": [
+              "tail-rud-rod & rudder",
+              "tail-rud-rod & tail-rud-horn"
+            ],
+            "parts": [
+              "rudder",
+              "tail-rud-horn",
+              "tail-rud-rod"
+            ],
+            "pose": "range min of tail-rud (-19\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.kinematic_link",
+          "status": "SKIP",
+          "message": "range max of tail-rud (19\u00b0): 1 pair(s) not checked \u2014 linkage path not modelled: rudder, tail-elev-rod",
+          "criterion": "schema/plane.schema.json",
+          "data": {
+            "unchecked_pairs": [
+              "tail-elev-rod & rudder"
+            ],
+            "parts": [
+              "rudder",
+              "tail-elev-rod"
+            ],
+            "pose": "range max of tail-rud (19\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of wing-ail-r (-20\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of wing-ail-r (-20\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.kinematic_link",
+          "status": "SKIP",
+          "message": "range max of wing-ail-r (15\u00b0): 2 pair(s) not checked \u2014 linkage path not modelled: aileron-r, wing-ail-r-horn, wing-ail-r-rod",
+          "criterion": "schema/plane.schema.json",
+          "data": {
+            "unchecked_pairs": [
+              "wing-ail-r-rod & aileron-r",
+              "wing-ail-r-rod & wing-ail-r-horn"
+            ],
+            "parts": [
+              "aileron-r",
+              "wing-ail-r-horn",
+              "wing-ail-r-rod"
+            ],
+            "pose": "range max of wing-ail-r (15\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of wing-ail-l (-20\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of wing-ail-l (-20\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.kinematic_link",
+          "status": "SKIP",
+          "message": "range max of wing-ail-l (15\u00b0): 1 pair(s) not checked \u2014 linkage path not modelled: aileron-l, wing-ail-l-rod",
+          "criterion": "schema/plane.schema.json",
+          "data": {
+            "unchecked_pairs": [
+              "wing-ail-l-rod & aileron-l"
+            ],
+            "parts": [
+              "aileron-l",
+              "wing-ail-l-rod"
+            ],
+            "pose": "range max of wing-ail-l (15\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of wing-ail-r-servo-arm (-21\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of wing-ail-r-servo-arm (-21\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range max of wing-ail-r-servo-arm (21\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range max of wing-ail-r-servo-arm (21\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of tail-elev-servo-arm (-25\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of tail-elev-servo-arm (-25\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range max of tail-elev-servo-arm (25\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range max of tail-elev-servo-arm (25\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of tail-rud-servo-arm (-21\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of tail-rud-servo-arm (-21\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.kinematic_link",
+          "status": "SKIP",
+          "message": "range max of tail-rud-servo-arm (21\u00b0): 1 pair(s) not checked \u2014 linkage path not modelled: rudder, tail-elev-rod",
+          "criterion": "schema/plane.schema.json",
+          "data": {
+            "unchecked_pairs": [
+              "tail-elev-rod & rudder"
+            ],
+            "parts": [
+              "rudder",
+              "tail-elev-rod"
+            ],
+            "pose": "range max of tail-rud-servo-arm (21\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range min of wing-ail-l-servo-arm (-21\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range min of wing-ail-l-servo-arm (-21\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "range max of wing-ail-l-servo-arm (21\u00b0): attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "range max of wing-ail-l-servo-arm (21\u00b0)"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-elev -14\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-elev -14\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-elev 1\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-elev 1\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-elev 16\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-elev 16\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-rud -4\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-rud -4\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-rud 11\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-rud 11\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-r -5\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-r -5\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-r 10\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-r 10\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-l -5\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-l -5\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-l 10\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-l 10\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-r-servo-arm -6\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-r-servo-arm -6\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-r-servo-arm 9\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-r-servo-arm 9\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-elev-servo-arm -10\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-elev-servo-arm -10\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-elev-servo-arm 5\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-elev-servo-arm 5\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-elev-servo-arm 20\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-elev-servo-arm 20\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-rud-servo-arm -6\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-rud-servo-arm -6\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep tail-rud-servo-arm 9\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep tail-rud-servo-arm 9\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-l-servo-arm -6\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-l-servo-arm -6\u00b0"
+          }
+        },
+        {
+          "check_id": "T1.pose",
+          "status": "PASS",
+          "message": "sweep wing-ail-l-servo-arm 9\u00b0: attachments, overlap and interference all OK",
+          "criterion": "design-standards.yaml#interference_max_mm3",
+          "data": {
+            "pose": "sweep wing-ail-l-servo-arm 9\u00b0"
+          }
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "name": "physics",
+      "status": "SKIP",
+      "results": [
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-wing: carries 5.4 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 5.45,
+            "joint": "fus-wing"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-tail: carries 1.3 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 1.33,
+            "joint": "fus-tail"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-elev: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.16,
+            "joint": "tail-elev"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-rud: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.16,
+            "joint": "tail-rud"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-r: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.19,
+            "joint": "wing-ail-r"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-l: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.19,
+            "joint": "wing-ail-l"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-motor: carries 4.5 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 4.53,
+            "joint": "fus-motor"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "motor-prop: carries 0.3 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.25,
+            "joint": "motor-prop"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-batt: carries 12.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 12.12,
+            "joint": "fus-batt"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-esc: carries 1.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 1.01,
+            "joint": "fus-esc"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-rx: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.2,
+            "joint": "fus-rx"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-gear: carries 0.7 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.69,
+            "joint": "fus-gear"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "gear-wheel-r: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.16,
+            "joint": "gear-wheel-r"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "gear-wheel-l: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.16,
+            "joint": "gear-wheel-l"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "gear-wheel-nose: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.15,
+            "joint": "gear-wheel-nose"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-r-servo-arm: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.09,
+            "joint": "wing-ail-r-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-r-arm-rod: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.04,
+            "joint": "wing-ail-r-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-r-horn-mount: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.05,
+            "joint": "wing-ail-r-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-r-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.01,
+            "joint": "wing-ail-r-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-servo-ail-r: carries 0.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.62,
+            "joint": "wing-servo-ail-r"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-servo-ail-l: carries 0.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.62,
+            "joint": "wing-servo-ail-l"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "fus-servo-elev: carries 0.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.62,
+            "joint": "fus-servo-elev"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-elev-servo-arm: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.09,
+            "joint": "tail-elev-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-elev-arm-rod: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.04,
+            "joint": "tail-elev-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-elev-horn-mount: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.05,
+            "joint": "tail-elev-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-elev-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.01,
+            "joint": "tail-elev-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "stab-servo-rud: carries 0.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.62,
+            "joint": "stab-servo-rud"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-rud-servo-arm: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.09,
+            "joint": "tail-rud-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-rud-arm-rod: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.04,
+            "joint": "tail-rud-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-rud-horn-mount: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.05,
+            "joint": "tail-rud-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "tail-rud-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.01,
+            "joint": "tail-rud-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-l-servo-arm: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.09,
+            "joint": "wing-ail-l-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-l-arm-rod: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.04,
+            "joint": "wing-ail-l-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-l-horn-mount: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.05,
+            "joint": "wing-ail-l-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.joint_load",
+          "status": "SKIP",
+          "message": "wing-ail-l-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "load_n": 0.01,
+            "joint": "wing-ail-l-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.hover_moment",
+          "status": "SKIP",
+          "message": "not applicable: hover moment applies only to a design that hovers on thrust (morphology lift=fixed-wing, vtol_method=none)",
+          "criterion": "design-standards.yaml#hover_moment_pass_ratio",
+          "data": {
+            "not_applicable": true
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-wing: carries 13.7 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 13.67,
+            "joint": "fus-wing"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-tail: carries 4.5 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 4.48,
+            "joint": "fus-tail"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-elev: carries 0.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.59,
+            "joint": "tail-elev"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-rud: carries 0.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.6,
+            "joint": "tail-rud"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-r: carries 0.4 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.44,
+            "joint": "wing-ail-r"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-l: carries 0.4 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.44,
+            "joint": "wing-ail-l"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-motor: carries 15.4 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 15.44,
+            "joint": "fus-motor"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "motor-prop: carries 0.9 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.89,
+            "joint": "motor-prop"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-batt: carries 29.9 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 29.86,
+            "joint": "fus-batt"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-esc: carries 3.3 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 3.34,
+            "joint": "fus-esc"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-rx: carries 0.5 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.5,
+            "joint": "fus-rx"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-gear: carries 68.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 68.08,
+            "joint": "fus-gear"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "gear-wheel-r: carries 18.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 18.61,
+            "joint": "gear-wheel-r"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "gear-wheel-l: carries 18.6 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 18.61,
+            "joint": "gear-wheel-l"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "gear-wheel-nose: carries 17.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 17.24,
+            "joint": "gear-wheel-nose"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-r-servo-arm: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.24,
+            "joint": "wing-ail-r-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-r-arm-rod: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.15,
+            "joint": "wing-ail-r-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-r-horn-mount: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.12,
+            "joint": "wing-ail-r-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-r-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.02,
+            "joint": "wing-ail-r-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-servo-ail-r: carries 1.5 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 1.5,
+            "joint": "wing-servo-ail-r"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-servo-ail-l: carries 1.5 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 1.5,
+            "joint": "wing-servo-ail-l"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "fus-servo-elev: carries 1.8 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 1.77,
+            "joint": "fus-servo-elev"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-elev-servo-arm: carries 0.8 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.82,
+            "joint": "tail-elev-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-elev-arm-rod: carries 0.8 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.84,
+            "joint": "tail-elev-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-elev-horn-mount: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.16,
+            "joint": "tail-elev-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-elev-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.03,
+            "joint": "tail-elev-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "stab-servo-rud: carries 1.9 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 1.94,
+            "joint": "stab-servo-rud"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-rud-servo-arm: carries 0.3 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.27,
+            "joint": "tail-rud-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-rud-arm-rod: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.14,
+            "joint": "tail-rud-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-rud-horn-mount: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.18,
+            "joint": "tail-rud-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "tail-rud-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.03,
+            "joint": "tail-rud-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-l-servo-arm: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.24,
+            "joint": "wing-ail-l-servo-arm"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-l-arm-rod: carries 0.2 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.15,
+            "joint": "wing-ail-l-arm-rod"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-l-horn-mount: carries 0.1 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.12,
+            "joint": "wing-ail-l-horn-mount"
+          }
+        },
+        {
+          "check_id": "T2.sim_drop_loads",
+          "status": "SKIP",
+          "message": "wing-ail-l-horn-pin: carries 0.0 N; rating is a placeholder, not checked",
+          "criterion": "design-standards.yaml#landing_load_factor",
+          "data": {
+            "peak_n": 0.02,
+            "joint": "wing-ail-l-horn-pin"
+          }
+        },
+        {
+          "check_id": "T2.sim_rest",
+          "status": "PASS",
+          "message": "at rest after 2.0 s: speed 0.000 m/s, tilt 14.7 deg from vertical",
+          "criterion": "design-standards.yaml#rest_speed_max_mps",
+          "data": {
+            "speed_mps": 0.0001,
+            "tilt_deg": 14.7
+          }
+        },
+        {
+          "check_id": "T2.sim_stable",
+          "status": "PASS",
+          "message": "2000 steps, no NaN or solver warnings",
+          "criterion": "design-standards.yaml#drop_height_m",
+          "data": {}
+        },
+        {
+          "check_id": "T2.fea_strength",
+          "status": "SKIP",
+          "message": "1 printed part(s) have no OpenCAE stress check yet (plane fea rehearsal5-c172 --all)",
+          "criterion": "design-standards.yaml#fea_allowable_printed_petg_mpa",
+          "data": {
+            "parts": [
+              "gear"
+            ]
+          }
+        },
+        {
+          "check_id": "T2.joint_rf",
+          "status": "SKIP",
+          "message": "fus-motor: CT-M3-SHCS-MOTOR has no rated_load_n in standards/connection-types.yaml and the joint states none (pending a sourced rating)",
+          "criterion": "load-cases.yaml#joint_rf_min",
+          "data": {
+            "joint": "fus-motor"
+          }
+        },
+        {
+          "check_id": "T2.joint_rf",
+          "status": "SKIP",
+          "message": "fus-gear: CT-M3-SHCS-NYLOC has no rated_load_n in standards/connection-types.yaml and the joint states none (pending a sourced rating)",
+          "criterion": "load-cases.yaml#joint_rf_min",
+          "data": {
+            "joint": "fus-gear"
+          }
+        },
+        {
+          "check_id": "T2.joint_rf",
+          "status": "SKIP",
+          "message": "wing-servo-ail-r: CT-M2-SCREW-PLASTIC has no rated_load_n in standards/connection-types.yaml and the joint states none (pending a sourced rating)",
+          "criterion": "load-cases.yaml#joint_rf_min",
+          "data": {
+            "joint": "wing-servo-ail-r"
+          }
+        },
+        {
+          "check_id": "T2.joint_rf",
+          "status": "SKIP",
+          "message": "wing-servo-ail-l: CT-M2-SCREW-PLASTIC has no rated_load_n in standards/connection-types.yaml and the joint states none (pending a sourced rating)",
+          "criterion": "load-cases.yaml#joint_rf_min",
+          "data": {
+            "joint": "wing-servo-ail-l"
+          }
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "name": "aero",
+      "status": "SKIP",
+      "results": [
+        {
+          "check_id": "T3.mass",
+          "status": "PASS",
+          "message": "629 g vs MTOW 1157 g",
+          "criterion": "requirements.mtow_g",
+          "data": {
+            "band": "within"
+          }
+        },
+        {
+          "check_id": "T3.wing_area_complete",
+          "status": "PASS",
+          "message": "wing: planform complete (100.0% of the 161456 mm2 the wing_panel params give)",
+          "criterion": "gate-thresholds.yaml#wing_area_complete_min",
+          "data": {
+            "component": "wing",
+            "measured_mm2": 161458.8,
+            "analytic_mm2": 161456.0,
+            "ratio": 1.0
+          }
+        },
+        {
+          "check_id": "T3.stall",
+          "status": "PASS",
+          "message": "wing loading 38.9 g/dm^2, stall 7.5 m/s (CLmax 1.1)",
+          "criterion": "design-standards.yaml#cl_max_default",
+          "data": {
+            "wing_loading_g_dm2": 38.93,
+            "stall_mps": 7.53,
+            "band": "within"
+          }
+        },
+        {
+          "check_id": "T3.static_margin",
+          "status": "PASS",
+          "message": "8.7% MAC (NP x=268 mm, CG x=255 mm; target 5%-25%; fuselage effect not modelled); provisional band (fw_static_margin_max pending)",
+          "criterion": "fixed-wing.yaml#fw_static_margin_min",
+          "data": {
+            "static_margin": 0.0869,
+            "x_np_mm": 267.8,
+            "band": "within",
+            "surfaces": [
+              {
+                "id": "wing",
+                "area_mm2": 161458.8,
+                "x_ac_mm": 235.2,
+                "source": "measured"
+              },
+              {
+                "id": "tail-fixed",
+                "area_mm2": 34450.0,
+                "x_ac_mm": 674.7,
+                "source": "derived"
+              }
+            ]
+          }
+        },
+        {
+          "check_id": "T3.lateral_cg",
+          "status": "PASS",
+          "message": "CG y offset 0.0% of span (limit 2%)",
+          "criterion": "design-standards.yaml#lateral_cg_max_fraction_span",
+          "data": {
+            "band": "within"
+          }
+        },
+        {
+          "check_id": "T3.hover_tw",
+          "status": "SKIP",
+          "message": "not applicable: hover thrust-to-weight applies only to a design that hovers on thrust (morphology lift=fixed-wing, vtol_method=none)",
+          "criterion": "design-standards.yaml#hover_thrust_to_weight_min",
+          "data": {
+            "not_applicable": true
+          }
+        },
+        {
+          "check_id": "T3.control_authority",
+          "status": "SKIP",
+          "message": "not applicable: hover control authority applies only to a design that hovers on thrust (morphology lift=fixed-wing, vtol_method=none)",
+          "criterion": "operations.yaml#hover_ctrl_factor",
+          "data": {
+            "not_applicable": true
+          }
+        },
+        {
+          "check_id": "T3.transition_margin",
+          "status": "SKIP",
+          "message": "not applicable: transition margin applies only to a design that transitions between hover and cruise (morphology lift=fixed-wing, vtol_method=none)",
+          "criterion": "operations.yaml#transition_thrust_fraction_max",
+          "data": {
+            "not_applicable": true
+          }
+        },
+        {
+          "check_id": "T3.endurance",
+          "status": "SKIP",
+          "message": "flight.cruise_ld missing",
+          "criterion": "operations.yaml#energy_reserve_fraction",
+          "data": {}
+        },
+        {
+          "check_id": "T3.wing_loading",
+          "status": "PASS",
+          "message": "wing loading 38.93 g/dm^2 within 100.0",
+          "criterion": "fixed-wing.yaml#wing_loading_max_g_dm2",
+          "data": {
+            "wing_loading_g_dm2": 38.93,
+            "band": "within"
+          }
+        },
+        {
+          "check_id": "T3.cruise_stall_ratio",
+          "status": "PASS",
+          "message": "cruise 20.2 m/s / stall 7.53 m/s = 2.68 vs min 1.3",
+          "criterion": "fixed-wing.yaml#cruise_to_stall_ratio_min",
+          "data": {
+            "ratio": 2.683
+          }
+        },
+        {
+          "check_id": "T3.tail_volume",
+          "status": "WARN",
+          "message": "Vh 0.629 above 0.3-0.6; provisional: stability.yaml#tail_volume_h_min pending",
+          "criterion": "stability.yaml#tail_volume_h_min",
+          "data": {
+            "coefficient": "Vh",
+            "value": 0.629,
+            "band": "above",
+            "surfaces": [
+              "tail-fixed"
+            ]
+          }
+        },
+        {
+          "check_id": "T3.tail_volume",
+          "status": "PASS",
+          "message": "Vv 0.040 within 0.02-0.05",
+          "criterion": "stability.yaml#tail_volume_v_min",
+          "data": {
+            "coefficient": "Vv",
+            "value": 0.04,
+            "band": "within",
+            "surfaces": [
+              "tail-fixed:fin"
+            ]
+          }
+        },
+        {
+          "check_id": "T3.spar_bending",
+          "status": "SKIP",
+          "message": "no spar tube found (needs a type structure component with generator tube, axis y, length at least half the wing span)",
+          "criterion": "spar.yaml#spar_reserve_factor_min",
+          "data": {}
+        },
+        {
+          "check_id": "T3.trim",
+          "status": "PASS",
+          "message": "cruise: V 20.2 m/s, tail lift 0.27 N (up), elevator +1.2 deg vs default travel +20 deg (stick-fixed, tail at zero incidence, cm_ac 0.0, tau 0.5)",
+          "criterion": "stability.yaml#elevator_travel_up_deg",
+          "data": {
+            "condition": "cruise",
+            "speed_mps": 20.2,
+            "tail_lift_n": 0.274,
+            "tail_cl": 0.0319,
+            "elevator_deg": 1.19,
+            "x_cg_mm": 254.8,
+            "tail": "tail-fixed",
+            "band": "within"
+          }
+        },
+        {
+          "check_id": "T3.trim",
+          "status": "PASS",
+          "message": "stall: V 7.5 m/s (the T3.stall speed), tail lift 0.27 N (up), elevator +8.6 deg vs default travel +20 deg (stick-fixed, tail at zero incidence, cm_ac 0.0, tau 0.5)",
+          "criterion": "stability.yaml#elevator_travel_up_deg",
+          "data": {
+            "condition": "stall",
+            "speed_mps": 7.53,
+            "tail_lift_n": 0.274,
+            "tail_cl": 0.2294,
+            "elevator_deg": 8.58,
+            "x_cg_mm": 254.8,
+            "tail": "tail-fixed",
+            "band": "within"
+          }
+        },
+        {
+          "check_id": "T3.dynamic_modes",
+          "status": "SKIP",
+          "message": "aerosandbox not installed; run: python -m pip install aerosandbox (dynamic modes not computed)",
+          "criterion": "stability.yaml#short_period_damping_min",
+          "data": {
+            "tool": "aerosandbox"
+          }
+        }
+      ]
+    },
+    {
+      "tier": 4,
+      "name": "manufacturing",
+      "status": "PASS",
+      "results": [
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "fuselage: foamboard",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing: hotwire-foam",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "aileron-r: hotwire-foam",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "aileron-l: hotwire-foam",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-fixed: hotwire-foam",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "elevator: hotwire-foam",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "rudder: hotwire-foam",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "motor: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "prop: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "battery: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "esc: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "rx: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "gear: 3d-print-fdm on jacobs-fdm, fits",
+          "criterion": "manufacturing.yaml#jacobs-fdm",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wheel-main-r: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wheel-main-l: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wheel-nose: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "servo-ail-r: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "servo-ail-l: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "servo-elev: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "servo-rud: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-r-arm: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-r-rod: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-r-horn: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-r-pin: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-elev-arm: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-elev-rod: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-elev-horn: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-elev-pin: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-rud-arm: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-rud-rod: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-rud-horn: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "tail-rud-pin: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-l-arm: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-l-rod: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-l-horn: laser-cut on jacobs-laser, fits (sheet thickness 1.5 mm; jacobs-laser lists no thickness limit)",
+          "criterion": "manufacturing.yaml#jacobs-laser",
+          "data": {}
+        },
+        {
+          "check_id": "T4.method",
+          "status": "PASS",
+          "message": "wing-ail-l-pin: purchased",
+          "criterion": "manufacturing.yaml#machine_optional_methods",
+          "data": {}
+        }
+      ]
+    },
+    {
+      "tier": 5,
+      "name": "standards",
+      "status": "PASS",
+      "results": [
+        {
+          "check_id": "T5.part107_mass",
+          "status": "PASS",
+          "message": "629 g vs Part 107 limit 24947 g",
+          "criterion": "design-standards.yaml#faa_part107_max_mass_g",
+          "data": {}
+        },
+        {
+          "check_id": "T5.registration",
+          "status": "PASS",
+          "message": "above the 250 g FAA registration threshold (informational)",
+          "criterion": "design-standards.yaml#faa_registration_mass_g",
+          "data": {}
+        }
+      ]
+    },
+    {
+      "tier": 6,
+      "name": "mechanisms",
+      "status": "PASS",
+      "results": [
+        {
+          "check_id": "T6.mechanism.wing-ail-r-drive",
+          "status": "PASS",
+          "message": "mechanism wing-ail-r-drive: four_bar, no jam over -20 to 20 deg; follower angle solved from the rod length; minimum transmission angle 34.4 deg at input -20 deg; no collision at every 1 deg",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "joint": [
+              "wing-ail-r-servo-arm",
+              "wing-ail-r"
+            ],
+            "link_pairs": [
+              [
+                "wing-ail-r-horn",
+                "wing-ail-r-rod"
+              ],
+              [
+                "wing-ail-r-pin",
+                "wing-ail-r-rod"
+              ]
+            ]
+          }
+        },
+        {
+          "check_id": "T6.link.wing-ail-r-drive",
+          "status": "PASS",
+          "message": "mechanism wing-ail-r-drive: four_bar link checked with the rod posed on the horn pin: wing-ail-r-horn & wing-ail-r-rod, wing-ail-r-pin & wing-ail-r-rod",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "link_pairs": [
+              [
+                "wing-ail-r-horn",
+                "wing-ail-r-rod"
+              ],
+              [
+                "wing-ail-r-pin",
+                "wing-ail-r-rod"
+              ]
+            ],
+            "parts": [
+              "wing-ail-r-horn",
+              "wing-ail-r-pin",
+              "wing-ail-r-rod"
+            ]
+          }
+        },
+        {
+          "check_id": "T6.ratio.wing-ail-r-drive",
+          "status": "PASS",
+          "message": "mechanism wing-ail-r-drive: ratio matches the link geometry (small angle): wing-ail-r declared 0.82, geometry 0.823",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "driver_end": "wing-ail-r-arm-rod",
+            "follower_end": "wing-ail-r-horn-pin",
+            "ratios": {
+              "wing-ail-r": {
+                "declared": 0.82,
+                "geometric": 0.823
+              }
+            }
+          }
+        },
+        {
+          "check_id": "T6.mechanism.tail-elev-drive",
+          "status": "PASS",
+          "message": "mechanism tail-elev-drive: four_bar, no jam over -20 to 20 deg; follower angle solved from the rod length; minimum transmission angle 37.9 deg at input -20 deg; no collision at every 1 deg",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "joint": [
+              "tail-elev-servo-arm",
+              "tail-elev"
+            ],
+            "link_pairs": [
+              [
+                "tail-elev-horn",
+                "tail-elev-rod"
+              ],
+              [
+                "tail-elev-pin",
+                "tail-elev-rod"
+              ]
+            ]
+          }
+        },
+        {
+          "check_id": "T6.link.tail-elev-drive",
+          "status": "PASS",
+          "message": "mechanism tail-elev-drive: four_bar link checked with the rod posed on the horn pin: tail-elev-horn & tail-elev-rod, tail-elev-pin & tail-elev-rod",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "link_pairs": [
+              [
+                "tail-elev-horn",
+                "tail-elev-rod"
+              ],
+              [
+                "tail-elev-pin",
+                "tail-elev-rod"
+              ]
+            ],
+            "parts": [
+              "tail-elev-horn",
+              "tail-elev-pin",
+              "tail-elev-rod"
+            ]
+          }
+        },
+        {
+          "check_id": "T6.ratio.tail-elev-drive",
+          "status": "PASS",
+          "message": "mechanism tail-elev-drive: ratio matches the link geometry (small angle): tail-elev declared 1.16, geometry 1.158",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "driver_end": "tail-elev-arm-rod",
+            "follower_end": "tail-elev-horn-pin",
+            "ratios": {
+              "tail-elev": {
+                "declared": 1.16,
+                "geometric": 1.1579
+              }
+            }
+          }
+        },
+        {
+          "check_id": "T6.mechanism.tail-rud-drive",
+          "status": "PASS",
+          "message": "mechanism tail-rud-drive: four_bar, no jam over -20 to 20 deg; follower angle solved from the rod length; minimum transmission angle 35.3 deg at input 20 deg; no collision at every 1 deg",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "joint": [
+              "tail-rud-servo-arm",
+              "tail-rud"
+            ],
+            "link_pairs": [
+              [
+                "tail-rud-horn",
+                "tail-rud-rod"
+              ],
+              [
+                "tail-rud-pin",
+                "tail-rud-rod"
+              ]
+            ]
+          }
+        },
+        {
+          "check_id": "T6.link.tail-rud-drive",
+          "status": "PASS",
+          "message": "mechanism tail-rud-drive: four_bar link checked with the rod posed on the horn pin: tail-rud-horn & tail-rud-rod, tail-rud-pin & tail-rud-rod",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "link_pairs": [
+              [
+                "tail-rud-horn",
+                "tail-rud-rod"
+              ],
+              [
+                "tail-rud-pin",
+                "tail-rud-rod"
+              ]
+            ],
+            "parts": [
+              "tail-rud-horn",
+              "tail-rud-pin",
+              "tail-rud-rod"
+            ]
+          }
+        },
+        {
+          "check_id": "T6.ratio.tail-rud-drive",
+          "status": "PASS",
+          "message": "mechanism tail-rud-drive: ratio matches the link geometry (small angle): tail-rud declared 0.8, geometry 0.800",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "driver_end": "tail-rud-arm-rod",
+            "follower_end": "tail-rud-horn-pin",
+            "ratios": {
+              "tail-rud": {
+                "declared": 0.8,
+                "geometric": 0.7999
+              }
+            }
+          }
+        },
+        {
+          "check_id": "T6.mechanism.wing-ail-l-drive",
+          "status": "PASS",
+          "message": "mechanism wing-ail-l-drive: four_bar, no jam over -20 to 20 deg; follower angle solved from the rod length; minimum transmission angle 36.4 deg at input -20 deg; no collision at every 1 deg",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "joint": [
+              "wing-ail-l-servo-arm",
+              "wing-ail-l"
+            ],
+            "link_pairs": [
+              [
+                "wing-ail-l-horn",
+                "wing-ail-l-rod"
+              ],
+              [
+                "wing-ail-l-pin",
+                "wing-ail-l-rod"
+              ]
+            ]
+          }
+        },
+        {
+          "check_id": "T6.link.wing-ail-l-drive",
+          "status": "PASS",
+          "message": "mechanism wing-ail-l-drive: four_bar link checked with the rod posed on the horn pin: wing-ail-l-horn & wing-ail-l-rod, wing-ail-l-pin & wing-ail-l-rod",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "link_pairs": [
+              [
+                "wing-ail-l-horn",
+                "wing-ail-l-rod"
+              ],
+              [
+                "wing-ail-l-pin",
+                "wing-ail-l-rod"
+              ]
+            ],
+            "parts": [
+              "wing-ail-l-horn",
+              "wing-ail-l-pin",
+              "wing-ail-l-rod"
+            ]
+          }
+        },
+        {
+          "check_id": "T6.ratio.wing-ail-l-drive",
+          "status": "PASS",
+          "message": "mechanism wing-ail-l-drive: ratio matches the link geometry (small angle): wing-ail-l declared 0.82, geometry 0.822",
+          "criterion": "gate-thresholds.yaml#mechanism_ratio_tol",
+          "data": {
+            "driver_end": "wing-ail-l-arm-rod",
+            "follower_end": "wing-ail-l-horn-pin",
+            "ratios": {
+              "wing-ail-l": {
+                "declared": 0.82,
+                "geometric": 0.8223
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tier": 7,
+      "name": "integration",
+      "status": "SKIP",
+      "results": [
+        {
+          "check_id": "T7.wiring.w-batt-esc",
+          "status": "PASS",
+          "message": "harness w-batt-esc: routed wire 121 mm through 4 waypoint(s); every sample lies within 5 mm of the envelopes of battery, fuselage, esc",
+          "criterion": "gate-thresholds.yaml#wire_clearance_mm",
+          "data": {
+            "parts": [
+              "battery",
+              "fuselage",
+              "esc"
+            ],
+            "length_mm": 120.7
+          }
+        },
+        {
+          "check_id": "T7.wiring.w-esc-motor",
+          "status": "PASS",
+          "message": "harness w-esc-motor: routed wire 66 mm through 4 waypoint(s); every sample lies within 5 mm of the envelopes of motor, fuselage, esc",
+          "criterion": "gate-thresholds.yaml#wire_clearance_mm",
+          "data": {
+            "parts": [
+              "motor",
+              "fuselage",
+              "esc"
+            ],
+            "length_mm": 65.5
+          }
+        },
+        {
+          "check_id": "T7.wiring.w-rx-elev",
+          "status": "PASS",
+          "message": "harness w-rx-elev: routed wire 251 mm through 5 waypoint(s); every sample lies within 5 mm of the envelopes of rx, fuselage, servo-elev",
+          "criterion": "gate-thresholds.yaml#wire_clearance_mm",
+          "data": {
+            "parts": [
+              "rx",
+              "fuselage",
+              "servo-elev"
+            ],
+            "length_mm": 251.0
+          }
+        },
+        {
+          "check_id": "T7.wiring.w-rx-ail-r",
+          "status": "PASS",
+          "message": "harness w-rx-ail-r: routed wire 502 mm through 6 waypoint(s); every sample lies within 5 mm of the envelopes of rx, fuselage, wing, servo-ail-r",
+          "criterion": "gate-thresholds.yaml#wire_clearance_mm",
+          "data": {
+            "parts": [
+              "rx",
+              "fuselage",
+              "wing",
+              "servo-ail-r"
+            ],
+            "length_mm": 501.7
+          }
+        },
+        {
+          "check_id": "T7.wiring.w-rx-ail-l",
+          "status": "PASS",
+          "message": "harness w-rx-ail-l: routed wire 502 mm through 6 waypoint(s); every sample lies within 5 mm of the envelopes of rx, fuselage, wing, servo-ail-l",
+          "criterion": "gate-thresholds.yaml#wire_clearance_mm",
+          "data": {
+            "parts": [
+              "rx",
+              "fuselage",
+              "wing",
+              "servo-ail-l"
+            ],
+            "length_mm": 501.7
+          }
+        },
+        {
+          "check_id": "T7.wiring.w-rx-rud",
+          "status": "PASS",
+          "message": "harness w-rx-rud: routed wire 341 mm through 7 waypoint(s); every sample lies within 5 mm of the envelopes of rx, fuselage, tail-fixed, servo-rud",
+          "criterion": "gate-thresholds.yaml#wire_clearance_mm",
+          "data": {
+            "parts": [
+              "rx",
+              "fuselage",
+              "tail-fixed",
+              "servo-rud"
+            ],
+            "length_mm": 340.7
+          }
+        },
+        {
+          "check_id": "T7.electrical_rating",
+          "status": "SKIP",
+          "message": "motor motor: propulsion.max_current_a missing",
+          "criterion": "connection-types.yaml#wire_ampacity_a",
+          "data": {
+            "parts": [
+              "motor"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tier": 8,
+      "name": "sourcing",
+      "status": "FAIL",
+      "results": [
+        {
+          "check_id": "T8.bom.coverage",
+          "status": "PASS",
+          "message": "all 20 purchased components have a BOM line",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {}
+        },
+        {
+          "check_id": "T8.bom.verified.motor",
+          "status": "FAIL",
+          "message": "motor: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "motor"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.prop",
+          "status": "FAIL",
+          "message": "prop: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "prop"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.battery",
+          "status": "FAIL",
+          "message": "battery: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "battery"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.esc",
+          "status": "FAIL",
+          "message": "esc: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "esc"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.rx",
+          "status": "FAIL",
+          "message": "rx: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "rx"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.servos",
+          "status": "FAIL",
+          "message": "servos: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "servo-ail-r",
+              "servo-ail-l",
+              "servo-elev",
+              "servo-rud"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.wheels",
+          "status": "FAIL",
+          "message": "wheels: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "wheel-main-r",
+              "wheel-main-l",
+              "wheel-nose"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.pushrods",
+          "status": "FAIL",
+          "message": "pushrods: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "wing-ail-r-rod",
+              "wing-ail-l-rod",
+              "tail-elev-rod",
+              "tail-rud-rod"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.verified.clevis-pins",
+          "status": "FAIL",
+          "message": "clevis-pins: not verified",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "wing-ail-r-pin",
+              "wing-ail-l-pin",
+              "tail-elev-pin",
+              "tail-rud-pin"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library.motor",
+          "status": "PASS",
+          "message": "motor: library part tmotor-mn3510-kv700 (representative-envelope)",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "motor"
+            ],
+            "cad_status": "representative-envelope"
+          }
+        },
+        {
+          "check_id": "T8.bom.library.prop",
+          "status": "PASS",
+          "message": "prop: library part scale-prop-2b-191 (representative-envelope)",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "prop"
+            ],
+            "cad_status": "representative-envelope"
+          }
+        },
+        {
+          "check_id": "T8.bom.library.battery",
+          "status": "PASS",
+          "message": "battery: library part tattu-2300mah-4s-75c (representative-envelope)",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "battery"
+            ],
+            "cad_status": "representative-envelope"
+          }
+        },
+        {
+          "check_id": "T8.bom.library.esc",
+          "status": "PASS",
+          "message": "esc: library part hobbywing-flyfun-30a-mini-v5 (representative-envelope)",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "esc"
+            ],
+            "cad_status": "representative-envelope"
+          }
+        },
+        {
+          "check_id": "T8.bom.library.rx",
+          "status": "PASS",
+          "message": "rx: library part radiomaster-rp3-v2-elrs-rx (representative-envelope)",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "rx"
+            ],
+            "cad_status": "representative-envelope"
+          }
+        },
+        {
+          "check_id": "T8.bom.library.servos",
+          "status": "PASS",
+          "message": "servos: library part emax-es08maii-metal (representative-envelope)",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "servo-ail-r",
+              "servo-ail-l",
+              "servo-elev",
+              "servo-rud"
+            ],
+            "cad_status": "representative-envelope"
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.motor",
+          "status": "PASS",
+          "message": "motor: 3D model and BOM line motor both name library part tmotor-mn3510-kv700",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "motor"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.prop",
+          "status": "PASS",
+          "message": "prop: 3D model and BOM line prop both name library part scale-prop-2b-191",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "prop"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.battery",
+          "status": "PASS",
+          "message": "battery: 3D model and BOM line battery both name library part tattu-2300mah-4s-75c",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "battery"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.esc",
+          "status": "PASS",
+          "message": "esc: 3D model and BOM line esc both name library part hobbywing-flyfun-30a-mini-v5",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "esc"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.rx",
+          "status": "PASS",
+          "message": "rx: 3D model and BOM line rx both name library part radiomaster-rp3-v2-elrs-rx",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "rx"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.servo-ail-r",
+          "status": "PASS",
+          "message": "servo-ail-r: 3D model and BOM line servos both name library part emax-es08maii-metal",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "servo-ail-r"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.servo-ail-l",
+          "status": "PASS",
+          "message": "servo-ail-l: 3D model and BOM line servos both name library part emax-es08maii-metal",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "servo-ail-l"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.servo-elev",
+          "status": "PASS",
+          "message": "servo-elev: 3D model and BOM line servos both name library part emax-es08maii-metal",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "servo-elev"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.bom.library_match.servo-rud",
+          "status": "PASS",
+          "message": "servo-rud: 3D model and BOM line servos both name library part emax-es08maii-metal",
+          "criterion": "gate-thresholds.yaml#bom_verified_max_age_days",
+          "data": {
+            "parts": [
+              "servo-rud"
+            ]
+          }
+        },
+        {
+          "check_id": "T8.program.budget",
+          "status": "WARN",
+          "message": "BOM total $0.00 within program budget $2000.00; no unit cost for: motor, prop, battery, esc, rx, servos, wheels, pushrods, clevis-pins",
+          "criterion": "program.yaml#budget_usd",
+          "data": {
+            "parts": []
+          }
+        }
+      ]
+    }
+  ],
+  "fidelity": {
+    "sourced_blocking": 55,
+    "blocking": 266,
+    "measured_mass_parts": 0
+  }
+}

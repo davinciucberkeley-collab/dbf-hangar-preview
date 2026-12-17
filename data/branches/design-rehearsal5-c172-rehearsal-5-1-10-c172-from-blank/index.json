@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "ref": "design/rehearsal5-c172/rehearsal-5-1-10-c172-from-blank",
+  "slug": "design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank",
+  "sha": "1001df8bf3055e0a46ec383e2dbbe26f7ccb6abc",
+  "base_sha": "d6fd23a353a6cd022b52a541ae6167c0ef5eb0be",
+  "designs": [
+    {
+      "id": "rehearsal5-c172",
+      "name": "rehearsal5-c172",
+      "status": "concept",
+      "morphology": {
+        "lift": "fixed-wing",
+        "vtol_method": "none",
+        "tail": "conventional",
+        "propulsion_count": 1
+      },
+      "accepted": false,
+      "mass_g": 628.6334632356504,
+      "cg_mm": [
+        254.81,
+        -0.04,
+        -22.32
+      ],
+      "glb": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.glb",
+      "scorecard": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.scorecard.json",
+      "rows": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.rows.json",
+      "mass": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.mass.json",
+      "parts": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.parts.json",
+      "tiers": {
+        "0": "PASS",
+        "1": "SKIP",
+        "2": "SKIP",
+        "3": "SKIP",
+        "4": "PASS",
+        "5": "PASS",
+        "6": "PASS",
+        "7": "SKIP",
+        "8": "FAIL"
+      },
+      "links": null,
+      "error": null,
+      "mechanisms": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.mechanisms.json",
+      "fea": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.fea.json",
+      "bom": "branches/design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank/rehearsal5-c172.bom.json",
+      "claims": null,
+      "build": null,
+      "ref": "design-rehearsal5-c172-rehearsal-5-1-10-c172-from-blank"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "design": "c172-rc",
+  "cap_usd": 2000,
+  "total_usd": 0.0,
+  "mvp_usd": 0.0,
+  "reusable_usd": 0.0,
+  "consumable_usd": 0.0,
+  "remaining_usd": 2000.0,
+  "attempts": null,
+  "unpriced": [
+    "b-motor",
+    "b-battery",
+    "b-esc",
+    "b-receiver",
+    "b-servo",
+    "b-prop",
+    "b-fuselage",
+    "b-wing",
+    "b-ailerons",
+    "b-tail",
+    "b-elevator",
+    "b-rudder",
+    "b-gear",
+    "b-struts",
+    "b-pushrods",
+    "b-arms-horns",
+    "b-pins"
+  ],
+  "verified_count": 0,
+  "unverified_count": 17,
+  "rule": "Re-used between attempts (bought once): motors, ESC, avionics, servos, test gear, bench fixtures, flight batteries, charger, LiPo bags, ammo can and logger board; re-made every attempt: foam, carbon tube, printed-part filament, epoxy, fasteners, wire, tooling stock and propellers (crash consumable); designs whose ids do not follow this letter scheme count every line as re-made.",
+  "subsystems": [
+    {
+      "key": "b",
+      "label": "Bench fixtures",
+      "cost_usd": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "id": "b-motor",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "MN3510 KV700",
+      "supplier": "T-Motor",
+      "url": "https://store.tmotor.com/goods.php?id=337",
+      "component_ids": [
+        "motor"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-battery",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "Tattu 2300 mAh 4S 75C XT60 270 g",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/tattu-2300-75c-4s1p-xt60",
+      "component_ids": [
+        "battery"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-esc",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "30202307 (FlyFun 30A mini V5)",
+      "supplier": "Hobbywing",
+      "url": "https://www.hobbywing.com/en/products/flyfun-v5-series17",
+      "component_ids": [
+        "esc"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-receiver",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "Radiomaster RP3 V2 ELRS RX",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/85670-radiomaster-rp3-expresslrs-2-4ghz-nano-receiver-v2",
+      "component_ids": [
+        "receiver"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-servo",
+      "subsystem": "b",
+      "qty": 4,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "EMX-SV-0275 (ES08MA II)",
+      "supplier": "EMAX",
+      "url": "https://amainhobbies.com/emax-es08maii-12g-analog-metal-gear-servo-emx-sv-0275/p667829",
+      "component_ids": [
+        "servo-ail-r",
+        "servo-ail-l",
+        "servo-elev",
+        "servo-rud"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-prop",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "scale 2-blade prop, 191 mm, printed PETG (no library or catalogue part chosen)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "prop"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-fuselage",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "fuselage, XPS foam, hot-wire cut (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "fuselage"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-wing",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "wing core, XPS foam, hot-wire cut (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "wing-core"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-ailerons",
+      "subsystem": "b",
+      "qty": 2,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "aileron, XPS foam, hot-wire cut (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "aileron-r",
+        "aileron-l"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-tail",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "tailplane and fin, XPS foam, hot-wire cut (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "tail-fixed"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-elevator",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "elevator, XPS foam, hot-wire cut (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "elevator"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-rudder",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "rudder, XPS foam, hot-wire cut (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "rudder"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-gear",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "tricycle landing gear, printed PETG legs and nose fork plus three separate printed PETG tyre wheels on axle stubs (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "landing-gear",
+        "wheel-r",
+        "wheel-l",
+        "wheel-n"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-struts",
+      "subsystem": "b",
+      "qty": 2,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "wing strut, 3 mm carbon rod (diameter is an estimate)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "strut-r",
+        "strut-l"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-pushrods",
+      "subsystem": "b",
+      "qty": 4,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "pushrod, 1.5 mm carbon rod",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "tail-elevator-rod",
+        "tail-rudder-rod",
+        "wing-aileron-r-rod",
+        "wing-aileron-l-rod"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-arms-horns",
+      "subsystem": "b",
+      "qty": 8,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "servo arm and control horn, printed PETG (design-made)",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "tail-elevator-arm",
+        "tail-elevator-horn",
+        "tail-rudder-arm",
+        "tail-rudder-horn",
+        "wing-aileron-r-arm",
+        "wing-aileron-r-horn",
+        "wing-aileron-l-arm",
+        "wing-aileron-l-horn"
+      ],
+      "verified": null
+    },
+    {
+      "id": "b-pins",
+      "subsystem": "b",
+      "qty": 4,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": "link pin, 1.5 mm carbon rod, 1.2 mm long",
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "tail-elevator-pin",
+        "tail-rudder-pin",
+        "wing-aileron-r-pin",
+        "wing-aileron-l-pin"
+      ],
+      "verified": null
+    }
+  ]
+}

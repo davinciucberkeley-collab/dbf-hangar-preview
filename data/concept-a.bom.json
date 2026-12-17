@@ -1,0 +1,861 @@
+{
+  "design": "concept-a",
+  "cap_usd": 2000,
+  "total_usd": 1263.13,
+  "mvp_usd": 1263.13,
+  "reusable_usd": 970.39,
+  "consumable_usd": 292.74,
+  "remaining_usd": 736.87,
+  "attempts": 3,
+  "unpriced": [],
+  "verified_count": 26,
+  "unverified_count": 16,
+  "rule": "Re-used between attempts (bought once): motors, ESC, avionics, servos, test gear, bench fixtures, flight batteries, charger, LiPo bags, ammo can and logger board; re-made every attempt: foam, carbon tube, printed-part filament, epoxy, fasteners, wire, tooling stock and propellers (crash consumable); designs whose ids do not follow this letter scheme count every line as re-made.",
+  "subsystems": [
+    {
+      "key": "p",
+      "label": "Propulsion",
+      "cost_usd": 290.01
+    },
+    {
+      "key": "w",
+      "label": "Power and wiring",
+      "cost_usd": 200.62
+    },
+    {
+      "key": "v",
+      "label": "Avionics",
+      "cost_usd": 275.55
+    },
+    {
+      "key": "m",
+      "label": "Control surfaces",
+      "cost_usd": 50.96
+    },
+    {
+      "key": "r",
+      "label": "Structure and materials",
+      "cost_usd": 249.45
+    },
+    {
+      "key": "g",
+      "label": "Test gear",
+      "cost_usd": 136.26
+    },
+    {
+      "key": "b",
+      "label": "Bench fixtures",
+      "cost_usd": 60.28
+    }
+  ],
+  "rows": [
+    {
+      "id": "p01",
+      "subsystem": "p",
+      "qty": 5,
+      "unit_cost_usd": 46.9,
+      "cost_usd": 234.5,
+      "reusable": true,
+      "part_number": "T-Motor MN2212 V2.0 KV780 (4 + 1 spare)",
+      "supplier": "TMotor",
+      "url": "https://store.tmotor.com/goods-388-MN2212-V20.html",
+      "component_ids": [
+        "prp-001-ll",
+        "prp-001-lr",
+        "prp-001-ul",
+        "prp-001-ur",
+        "prp-004-ll",
+        "prp-004-lr",
+        "prp-004-ul",
+        "prp-004-ur",
+        "prp-005-ll",
+        "prp-005-lr",
+        "prp-005-ul",
+        "prp-005-ur"
+      ],
+      "verified": {
+        "by": "DBF-Combined BOM-A.csv @ a93f14da",
+        "date": "2026-11-14",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "p02",
+      "subsystem": "p",
+      "qty": 1,
+      "unit_cost_usd": 9.4,
+      "cost_usd": 9.4,
+      "reusable": false,
+      "part_number": "APC 9x4.5MR 4-pack (2 x 9x4.5MR standard rotation + 2 x 9x4.5MRP reverse rotation; seen from the thrust side MR turns CCW and MRP turns CW, as in sitl/a_plant.py (RMRC page says 'Standard (CW)' and 'Reverse (Pusher/CCW)', read 2026-11-15, i.e. seen from behind the prop), 11.06 g each, adapter rings): flight set, no spare (D-183)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/86771-apc-multirotor-9x4-5-2-blade-4-pack-with-adapter-rings",
+      "component_ids": [
+        "prp-002-ll",
+        "prp-002-lr",
+        "prp-002-ul",
+        "prp-002-ur"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/86771-apc-multirotor-9x4-5-2-blade-4-pack-with-adapter-rings read 2026-12-08: 9.40 USD, in stock"
+      }
+    },
+    {
+      "id": "p04",
+      "subsystem": "p",
+      "qty": 1,
+      "unit_cost_usd": 46.11,
+      "cost_usd": 46.11,
+      "reusable": true,
+      "part_number": "SpeedyBee BLS 35A Mini V2 4-in-1 ESC 20x20 (DShot300/600; 7.2 g board)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/86873-speedybee-bls-35a-mini-v2-20x20-4-in-1-esc",
+      "component_ids": [
+        "prp-003"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/86873-speedybee-bls-35a-mini-v2-20x20-4-in-1-esc read 2026-12-08: 46.11 USD, in stock"
+      }
+    },
+    {
+      "id": "w01",
+      "subsystem": "w",
+      "qty": 2,
+      "unit_cost_usd": 37.09,
+      "cost_usd": 74.18,
+      "reusable": true,
+      "part_number": "Tattu 2300 mAh 4S 75C XT60 270 g (2 flight packs)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/tattu-2300-75c-4s1p-xt60",
+      "component_ids": [
+        "pwr-001"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/tattu-2300-75c-4s1p-xt60 read 2026-12-08: 37.09 USD, in stock"
+      }
+    },
+    {
+      "id": "w02",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 63.34,
+      "cost_usd": 63.34,
+      "reusable": true,
+      "part_number": "ToolkitRC M6AC charger",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/86179-toolkitrc-m6ac-charger",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/86179-toolkitrc-m6ac-charger read 2026-12-08: 63.34 USD, backorder Dec 2026"
+      }
+    },
+    {
+      "id": "w03",
+      "subsystem": "w",
+      "qty": 2,
+      "unit_cost_usd": 7.61,
+      "cost_usd": 15.22,
+      "reusable": true,
+      "part_number": "TBS LiPo bag",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/tbs-lipo-battery-bag",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/tbs-lipo-battery-bag read 2026-12-08: 7.61 USD, backorder Dec 2026"
+      }
+    },
+    {
+      "id": "w04",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 13.99,
+      "cost_usd": 13.99,
+      "reusable": true,
+      "part_number": "Metal ammo can (pack storage)",
+      "supplier": "Local",
+      "url": "https://www.harborfreight.com/30-cal-metal-ammo-can-57767.html",
+      "component_ids": [],
+      "verified": {
+        "by": "DBF-Combined BOM-A.csv @ a93f14da",
+        "date": "2026-11-14",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "w05",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 19.94,
+      "cost_usd": 19.94,
+      "reusable": false,
+      "part_number": "Wire 14 AWG silicone (2 m red + 2 m black), XT60 5-pair, heat-shrink kit 500 pc",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/premium-silicone-wire-14ga-red-1m",
+      "component_ids": [
+        "hrn-002"
+      ],
+      "verified": {
+        "by": "DBF-Combined BOM-A.csv @ a93f14da",
+        "date": "2026-11-15",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "w06",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 6.0,
+      "cost_usd": 6.0,
+      "reusable": false,
+      "part_number": "Threadlocker",
+      "supplier": "Local",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "w07",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 3.96,
+      "cost_usd": 3.96,
+      "reusable": false,
+      "part_number": "Wire 20 AWG silicone (2 m red + 2 m black): phase-lead extensions (12 strands, about 0.10-0.12 m each = 1.4 m beyond the 0.40 m stock leads, D-199 route) plus 2.6 m for splice practice and spare",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/premium-silicone-wire-20ga-red-1m",
+      "component_ids": [
+        "hrn-001"
+      ],
+      "verified": {
+        "by": "DBF-Combined BOM-A.csv @ a93f14da",
+        "date": "2026-11-15",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "w08",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 1.99,
+      "cost_usd": 1.99,
+      "reusable": false,
+      "part_number": "Battery strap 20 x 300 mm (STRIX Non-Slip Battery Strap, 2 pcs: 1 on the aircraft + 1 spare; 5.5 g each)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/strix-battery-strap-20-300-mm-2pcs",
+      "component_ids": [
+        "pwr-002"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/strix-battery-strap-20-300-mm-2pcs read 2026-12-08: 1.99 USD, in stock"
+      }
+    },
+    {
+      "id": "w09",
+      "subsystem": "w",
+      "qty": 1,
+      "unit_cost_usd": 2.0,
+      "cost_usd": 2.0,
+      "reusable": false,
+      "part_number": "Anti-slip pad: silicone rubber sheet 1 mm (cut to 100 x 30 mm, tray floor)",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [
+        "pwr-003"
+      ],
+      "verified": null
+    },
+    {
+      "id": "v01",
+      "subsystem": "v",
+      "qty": 1,
+      "unit_cost_usd": 76.99,
+      "cost_usd": 76.99,
+      "reusable": true,
+      "part_number": "Radiomaster Pocket ELRS TX",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/85660-radiomaster-pocket-radio-controller-expresslrs-elrs-2-4ghz-charcoal-mode-2",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/85660-radiomaster-pocket-radio-controller-expresslrs-elrs-2-4ghz-charcoal-mode-2 read 2026-12-08: 76.99 USD, in stock"
+      }
+    },
+    {
+      "id": "v02",
+      "subsystem": "v",
+      "qty": 1,
+      "unit_cost_usd": 22.83,
+      "cost_usd": 22.83,
+      "reusable": true,
+      "part_number": "Radiomaster RP3 V2 ELRS RX",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/85670-radiomaster-rp3-expresslrs-2-4ghz-nano-receiver-v2",
+      "component_ids": [
+        "avn-003"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/85670-radiomaster-rp3-expresslrs-2-4ghz-nano-receiver-v2 read 2026-12-08: 22.83 USD, in stock"
+      }
+    },
+    {
+      "id": "v03",
+      "subsystem": "v",
+      "qty": 1,
+      "unit_cost_usd": 95.98,
+      "cost_usd": 95.98,
+      "reusable": true,
+      "part_number": "Holybro Kakute F405 Wing Mini FC",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/87184-holybro-kakute-f405-wing-mini-flight-controller",
+      "component_ids": [
+        "avn-002"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/87184-holybro-kakute-f405-wing-mini-flight-controller read 2026-12-08: 95.98 USD, in stock"
+      }
+    },
+    {
+      "id": "v04",
+      "subsystem": "v",
+      "qty": 1,
+      "unit_cost_usd": 19.76,
+      "cost_usd": 19.76,
+      "reusable": true,
+      "part_number": "TBS M10Q GPS + QMC5883 compass (13.5 g; replaces Foxeer M10Q-250, backordered at RMRC)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/86501-tbs-m10q-gps-receiver-with-glonass",
+      "component_ids": [
+        "avn-004"
+      ],
+      "verified": {
+        "by": "DBF-Combined BOM-A.csv @ a93f14da",
+        "date": "2026-11-15",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "v05",
+      "subsystem": "v",
+      "qty": 1,
+      "unit_cost_usd": 59.99,
+      "cost_usd": 59.99,
+      "reusable": true,
+      "part_number": "RMRC MS4525 airspeed + pitot",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/rmrc-digital-air-speed-sensor-pixhawk-ii-2",
+      "component_ids": [
+        "avn-005",
+        "avn-006",
+        "avn-009-s",
+        "avn-009-t"
+      ],
+      "verified": {
+        "by": "DBF-Combined BOM-A.csv @ a93f14da",
+        "date": "2026-11-14",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "m01",
+      "subsystem": "m",
+      "qty": 3,
+      "unit_cost_usd": 13.99,
+      "cost_usd": 41.97,
+      "reusable": true,
+      "part_number": "EMAX ES3054HV servo (2 elevons + 1 spare; 20.5 g; replaces ES3352HV which fails the 1.5x torque at the 7.2 V rail)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/85975-emax-es3054-hv-high-voltage-17g-metal-gear-digital-servo",
+      "component_ids": [
+        "mec-001-l",
+        "mec-001-r",
+        "mec-002-l",
+        "mec-002-r"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/85975-emax-es3054-hv-high-voltage-17g-metal-gear-digital-servo read 2026-12-08: 13.99 USD, in stock"
+      }
+    },
+    {
+      "id": "m02",
+      "subsystem": "m",
+      "qty": 1,
+      "unit_cost_usd": 8.99,
+      "cost_usd": 8.99,
+      "reusable": true,
+      "part_number": "Linkage: RMRC 10 pc pushrod/control-horn set (1.2 mm rods, clevises, 20 mm horns)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/rmrc-10pc-pushrod-linkage-set-control-horn",
+      "component_ids": [
+        "mec-003-l",
+        "mec-003-r",
+        "mec-004-l",
+        "mec-004-r",
+        "mec-005-l",
+        "mec-005-r"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/rmrc-10pc-pushrod-linkage-set-control-horn read 2026-12-08: 8.99 USD, in stock"
+      }
+    },
+    {
+      "id": "r01",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 70.0,
+      "cost_usd": 70.0,
+      "reusable": false,
+      "part_number": "Foam (wing core, fin core), tape, glue",
+      "supplier": "Local",
+      "url": null,
+      "component_ids": [
+        "fin-004-l",
+        "fin-004-r",
+        "fin-006-l",
+        "fin-006-r",
+        "wng-001",
+        "wng-006-l",
+        "wng-006-r"
+      ],
+      "verified": null
+    },
+    {
+      "id": "r02",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 27.46,
+      "cost_usd": 27.46,
+      "reusable": false,
+      "part_number": "RMRC carbon tube 16x14 mm 1 m (2 fin tubes, 0.72 m; STRUCTURES iter. 2; D-206: bridge 0.108 m from the 0.28 m offcut)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/86475-carbon-fiber-tube-16mm-x-14mm-1m-long",
+      "component_ids": [
+        "cge-004",
+        "fin-001-l",
+        "fin-001-r"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/86475-carbon-fiber-tube-16mm-x-14mm-1m-long read 2026-12-08: 27.46 USD, in stock (1 left)"
+      }
+    },
+    {
+      "id": "r08",
+      "subsystem": "r",
+      "qty": 3,
+      "unit_cost_usd": 12.26,
+      "cost_usd": 36.78,
+      "reusable": false,
+      "part_number": "RMRC carbon tube 12x10 mm 1 m (spar 0.90; D-202: two continuous arm tubes 2 x 0.5524 m, one per 1 m tube; D-206: the bridge is now 16x14 from R02)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/carbon-fiber-tube-12mm-x-10mm-1m-long",
+      "component_ids": [
+        "cge-002-a",
+        "cge-002-b",
+        "wng-002"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/carbon-fiber-tube-12mm-x-10mm-1m-long read 2026-12-08: 12.26 USD, in stock"
+      }
+    },
+    {
+      "id": "r09",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 15.34,
+      "cost_usd": 15.34,
+      "reusable": false,
+      "part_number": "RMRC carbon tube 14x12 mm 1 m (fin ribs 2 x 0.2155 m = 0.431 m; D-200; D-202: 4 hub doublers 4 x 21 mm = 84 mm from the same tube)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/carbon-fiber-tube-14mm-x-12mm-1m-long",
+      "component_ids": [
+        "cge-009-ll",
+        "cge-009-lr",
+        "cge-009-ul",
+        "cge-009-ur",
+        "fin-002-l",
+        "fin-002-r"
+      ],
+      "verified": null
+    },
+    {
+      "id": "r14",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "reusable": false,
+      "part_number": "Carbon fibre rod 3 mm solid, 1 m (D-202 hub pins: 4 x 15-16 mm + 1 x 29 mm = 93 mm)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/collections/hardware/build-hardware/carbon-fiber-strips-tubes-spars/carbon-fiber-tubes",
+      "component_ids": [
+        "cge-010-c",
+        "cge-010-ll",
+        "cge-010-lr",
+        "cge-010-ul",
+        "cge-010-ur"
+      ],
+      "verified": null
+    },
+    {
+      "id": "r10",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 4.4,
+      "cost_usd": 4.4,
+      "reusable": false,
+      "part_number": "RMRC carbon tube 6x4.5 mm 1 m (V struts 0.66 m)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/carbon-fiber-tube-6mm-x-4-5mm-1m-long",
+      "component_ids": [
+        "cge-005-l",
+        "cge-005-r"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/carbon-fiber-tube-6mm-x-4-5mm-1m-long read 2026-12-08: 4.40 USD, in stock"
+      }
+    },
+    {
+      "id": "r03",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 25.49,
+      "cost_usd": 25.49,
+      "reusable": false,
+      "part_number": "Prusament PETG 1 kg (printed cage, mounts, foot pads)",
+      "supplier": "Prusa",
+      "url": "https://www.prusa3d.com/product/prusament-petg-jet-black-1kg-nfc/",
+      "component_ids": [
+        "avn-001",
+        "avn-008",
+        "cge-001",
+        "cge-003-ll",
+        "cge-003-lr",
+        "cge-003-ul",
+        "cge-003-ur",
+        "cge-006",
+        "cge-007-l",
+        "cge-007-r",
+        "cge-008",
+        "fin-003-l",
+        "fin-003-r",
+        "fin-005-l",
+        "fin-005-r",
+        "ger-001-ll",
+        "ger-001-lr",
+        "ger-001-ul",
+        "ger-001-ur",
+        "ger-002-ll",
+        "ger-002-lr",
+        "ger-002-ul",
+        "ger-002-ur",
+        "hrn-003-l",
+        "hrn-003-r",
+        "hrn-004-ll",
+        "hrn-004-lr",
+        "hrn-004-ul",
+        "hrn-004-ur",
+        "wng-003-c",
+        "wng-004-l",
+        "wng-004-r",
+        "wng-005-l",
+        "wng-005-r",
+        "wng-008-ll",
+        "wng-008-lu",
+        "wng-008-rl",
+        "wng-008-ru",
+        "wng-009-l",
+        "wng-009-r",
+        "wng-010-l",
+        "wng-010-r"
+      ],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.prusa3d.com/product/prusament-petg-jet-black-1kg-nfc/ read 2026-12-08: 25.49 USD, in stock (4-7 business day prep)"
+      }
+    },
+    {
+      "id": "r05",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 20.0,
+      "cost_usd": 20.0,
+      "reusable": false,
+      "part_number": "Fasteners, epoxy (local), hinge tape, 16 deg cant hardware (D-184); CA moved to R07",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [
+        "avn-007",
+        "hrd-001",
+        "hwc-001",
+        "hwc-002-l",
+        "hwc-002-r",
+        "hwc-003"
+      ],
+      "verified": null
+    },
+    {
+      "id": "r07",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 13.98,
+      "cost_usd": 13.98,
+      "reusable": false,
+      "part_number": "Mercury thin CA M5T 1 oz + gap-filling CA M1100G 1 oz",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/collections/airplanes/build-and-repair-parts/glue-and-epoxy",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/collections/airplanes/build-and-repair-parts/glue-and-epoxy read 2026-12-08: 13.98 USD, in stock (M5T 8.49 + M1100G 5.49)"
+      }
+    },
+    {
+      "id": "r06",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 5.0,
+      "cost_usd": 5.0,
+      "reusable": false,
+      "part_number": "Longer motor-cage struts, arm x1.2 (carbon tube offcut + print; +15 g)",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "g01",
+      "subsystem": "g",
+      "qty": 1,
+      "unit_cost_usd": 35.31,
+      "cost_usd": 35.31,
+      "reusable": true,
+      "part_number": "ToolkitRC WM150 watt meter",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/toolkitrc-wm150-watt-meter",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/toolkitrc-wm150-watt-meter read 2026-12-08: 35.31 USD, in stock"
+      }
+    },
+    {
+      "id": "g02",
+      "subsystem": "g",
+      "qty": 1,
+      "unit_cost_usd": 50.95,
+      "cost_usd": 50.95,
+      "reusable": true,
+      "part_number": "Load cell + HX711, IR thermometer, 0.1 g scale, caliper, knife-edge",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "g03",
+      "subsystem": "g",
+      "qty": 1,
+      "unit_cost_usd": 25.0,
+      "cost_usd": 25.0,
+      "reusable": true,
+      "part_number": "Thrust-stand + hanging yaw-rig parts (wood and hardware)",
+      "supplier": "Local",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "g04",
+      "subsystem": "g",
+      "qty": 1,
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "reusable": true,
+      "part_number": "Foam-board planform for hanging yaw test (M3): cut from the R01 foam sheet offcut",
+      "supplier": "Local",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "g05",
+      "subsystem": "g",
+      "qty": 1,
+      "unit_cost_usd": 25.0,
+      "cost_usd": 25.0,
+      "reusable": true,
+      "part_number": "Handheld anemometer + pole (R-WIND-MEASURE: >= 3 RFS mornings)",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "b01",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": 15.99,
+      "cost_usd": 15.99,
+      "reusable": true,
+      "part_number": "SunnySky X2212 KV980 CW (R1 bench motor)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/sunnysky-x2212-kv980-multirotor-cw",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/sunnysky-x2212-kv980-multirotor-cw read 2026-12-08: 15.99 USD, in stock"
+      }
+    },
+    {
+      "id": "b02",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": 12.29,
+      "cost_usd": 12.29,
+      "reusable": true,
+      "part_number": "Holybro 1045 prop set (bench / C7 spare props)",
+      "supplier": "RMRC",
+      "url": "https://www.readymaderc.com/products/details/87244-holybro-1045-propeller-set-2cw-2ccw-x500-s500-spare-parts",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.readymaderc.com/products/details/87244-holybro-1045-propeller-set-2cw-2ccw-x500-s500-spare-parts read 2026-12-08: 12.29 USD, backorder Dec 2026"
+      }
+    },
+    {
+      "id": "b03",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": 17.0,
+      "cost_usd": 17.0,
+      "reusable": true,
+      "part_number": "1 kgf bar cell + HX711 (+K-type probes) for the yaw-torque arm",
+      "supplier": "Amazon",
+      "url": "https://www.amazon.com/dp/B0F52QCK3T",
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "b04",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": 15.0,
+      "cost_usd": 15.0,
+      "reusable": true,
+      "part_number": "Bench fixture: 2 x 608 bearings, plywood, M3/M6 hardware, print (Jacobs)",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "b05",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "reusable": true,
+      "part_number": "SparkFun TAL220 10 kg cell + HX711 (priced inside G02; $0 here so the SparkFun shipment is counted)",
+      "supplier": "SparkFun",
+      "url": "https://www.sparkfun.com/load-cell-10kg-straight-bar-tal220.html",
+      "component_ids": [],
+      "verified": {
+        "by": "W35-S2 web check (U20.8)",
+        "date": "2026-12-08",
+        "method": "webfetch",
+        "evidence": "https://www.sparkfun.com/load-cell-10kg-straight-bar-tal220.html read 2026-12-08: 12.95 USD, stock unclear (In stock and Backorder both shown); cost kept 0.0 by design, priced inside G02"
+      }
+    },
+    {
+      "id": "r11",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 10.0,
+      "cost_usd": 10.0,
+      "reusable": false,
+      "part_number": "Lead sheet 1.3 mm (D-187 v2 balance strips: 2 x 15.6 g + trim spare, ~80 g) and PETG for 4 lens caps",
+      "supplier": "Local",
+      "url": null,
+      "component_ids": [
+        "wng-007-l",
+        "wng-007-r"
+      ],
+      "verified": null
+    },
+    {
+      "id": "r12",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 15.0,
+      "cost_usd": 15.0,
+      "reusable": false,
+      "part_number": "Silicone damping fluid 12,500 cSt (2 hinge dampers, about 0.6 g fill each, plus coupon and refill spare), small bottle",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    },
+    {
+      "id": "r13",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": 6.0,
+      "cost_usd": 6.0,
+      "reusable": false,
+      "part_number": "Silicone rubber cord 0.5 mm 1 m and 8 small silicone O-rings (hinge preload strips 4, damper seals 4, spares)",
+      "supplier": "Amazon",
+      "url": null,
+      "component_ids": [],
+      "verified": null
+    }
+  ]
+}

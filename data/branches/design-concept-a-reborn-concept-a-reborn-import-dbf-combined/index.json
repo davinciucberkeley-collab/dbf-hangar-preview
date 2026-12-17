@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "ref": "design/concept-a-reborn/concept-a-reborn-import-dbf-combined",
+  "slug": "design-concept-a-reborn-concept-a-reborn-import-dbf-combined",
+  "sha": "2f30072a80537fcfec57a311053c393895a9f202",
+  "base_sha": "d6fd23a353a6cd022b52a541ae6167c0ef5eb0be",
+  "designs": [
+    {
+      "id": "concept-a-reborn",
+      "name": "Concept A, scaled quad tailsitter flying wing (D-182)",
+      "status": "designed",
+      "morphology": {
+        "lift": "flying-wing",
+        "vtol_method": "tailsitter",
+        "tail": "none",
+        "propulsion_count": 4
+      },
+      "accepted": false,
+      "mass_g": 1676.0800000000008,
+      "cg_mm": [
+        21.98,
+        -3.13,
+        7.34
+      ],
+      "glb": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.glb",
+      "scorecard": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.scorecard.json",
+      "rows": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.rows.json",
+      "mass": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.mass.json",
+      "parts": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.parts.json",
+      "tiers": {
+        "0": "PASS",
+        "1": "FAIL",
+        "2": "SKIP",
+        "3": "FAIL",
+        "4": "PASS",
+        "5": "PASS",
+        "6": "WARN",
+        "7": "FAIL",
+        "8": "FAIL",
+        "9": "FAIL"
+      },
+      "links": null,
+      "error": null,
+      "mechanisms": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.mechanisms.json",
+      "fea": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.fea.json",
+      "bom": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.bom.json",
+      "claims": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.claims.json",
+      "build": "branches/design-concept-a-reborn-concept-a-reborn-import-dbf-combined/concept-a-reborn.build.json",
+      "ref": "design-concept-a-reborn-concept-a-reborn-import-dbf-combined"
+    }
+  ]
+}

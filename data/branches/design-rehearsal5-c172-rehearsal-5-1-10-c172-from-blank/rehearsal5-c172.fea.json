@@ -1,0 +1,14 @@
+{
+  "allowable_mpa": null,
+  "ultimate_factor": null,
+  "parts": [
+    {
+      "part": "gear",
+      "description": "",
+      "status": null,
+      "up_to_date": null,
+      "worst": null,
+      "error": null
+    }
+  ]
+}

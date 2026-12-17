@@ -1,0 +1,204 @@
+{
+  "design": "rehearsal5-c172",
+  "cap_usd": 2000,
+  "total_usd": 0.0,
+  "mvp_usd": 0.0,
+  "reusable_usd": 0.0,
+  "consumable_usd": 0.0,
+  "remaining_usd": 2000.0,
+  "attempts": null,
+  "unpriced": [
+    "motor",
+    "prop",
+    "battery",
+    "esc",
+    "rx",
+    "servos",
+    "wheels",
+    "pushrods",
+    "clevis-pins"
+  ],
+  "verified_count": 0,
+  "unverified_count": 9,
+  "rule": "Re-used between attempts (bought once): motors, ESC, avionics, servos, test gear, bench fixtures, flight batteries, charger, LiPo bags, ammo can and logger board; re-made every attempt: foam, carbon tube, printed-part filament, epoxy, fasteners, wire, tooling stock and propellers (crash consumable); designs whose ids do not follow this letter scheme count every line as re-made.",
+  "subsystems": [
+    {
+      "key": "p",
+      "label": "Propulsion",
+      "cost_usd": 0.0
+    },
+    {
+      "key": "w",
+      "label": "Power and wiring",
+      "cost_usd": 0.0
+    },
+    {
+      "key": "m",
+      "label": "Control surfaces",
+      "cost_usd": 0.0
+    },
+    {
+      "key": "r",
+      "label": "Structure and materials",
+      "cost_usd": 0.0
+    },
+    {
+      "key": "b",
+      "label": "Bench fixtures",
+      "cost_usd": 0.0
+    },
+    {
+      "key": "other",
+      "label": "Other",
+      "cost_usd": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "id": "motor",
+      "subsystem": "m",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "motor"
+      ],
+      "verified": null
+    },
+    {
+      "id": "prop",
+      "subsystem": "p",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "prop"
+      ],
+      "verified": null
+    },
+    {
+      "id": "battery",
+      "subsystem": "b",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "battery"
+      ],
+      "verified": null
+    },
+    {
+      "id": "esc",
+      "subsystem": "other",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": false,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "esc"
+      ],
+      "verified": null
+    },
+    {
+      "id": "rx",
+      "subsystem": "r",
+      "qty": 1,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": false,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "rx"
+      ],
+      "verified": null
+    },
+    {
+      "id": "servos",
+      "subsystem": "other",
+      "qty": 4,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": false,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "servo-ail-r",
+        "servo-ail-l",
+        "servo-elev",
+        "servo-rud"
+      ],
+      "verified": null
+    },
+    {
+      "id": "wheels",
+      "subsystem": "w",
+      "qty": 3,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": false,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "wheel-main-r",
+        "wheel-main-l",
+        "wheel-nose"
+      ],
+      "verified": null
+    },
+    {
+      "id": "pushrods",
+      "subsystem": "p",
+      "qty": 4,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": true,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "wing-ail-r-rod",
+        "wing-ail-l-rod",
+        "tail-elev-rod",
+        "tail-rud-rod"
+      ],
+      "verified": null
+    },
+    {
+      "id": "clevis-pins",
+      "subsystem": "other",
+      "qty": 4,
+      "unit_cost_usd": null,
+      "cost_usd": 0,
+      "reusable": false,
+      "part_number": null,
+      "supplier": null,
+      "url": null,
+      "component_ids": [
+        "wing-ail-r-pin",
+        "wing-ail-l-pin",
+        "tail-elev-pin",
+        "tail-rud-pin"
+      ],
+      "verified": null
+    }
+  ]
+}

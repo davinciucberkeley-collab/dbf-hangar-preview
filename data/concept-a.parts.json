@@ -1,0 +1,3383 @@
+{
+  "design": "concept-a",
+  "root": "wng-001",
+  "parts": [
+    {
+      "id": "avn-001",
+      "type": "structure",
+      "parent": "wng-001",
+      "attachment": "E-AVN-01",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-002",
+      "type": "flight_controller",
+      "parent": "avn-007",
+      "attachment": "E-AVN-03",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-003",
+      "type": "receiver",
+      "parent": "avn-001",
+      "attachment": "E-AVN-05",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-004",
+      "type": "other",
+      "parent": "avn-001",
+      "attachment": "E-AVN-06",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-005",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-AVN-04",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-006",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-AVN-07",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-007",
+      "type": "other",
+      "parent": "avn-001",
+      "attachment": "E-AVN-02",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-008",
+      "type": "structure",
+      "parent": "avn-001",
+      "attachment": "E-AVN-14",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-009-s",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-AVN-13",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "avn-009-t",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-AVN-10",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-001",
+      "type": "structure",
+      "parent": "cge-008",
+      "attachment": "E-CGE-35",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-002-a",
+      "type": "boom",
+      "parent": "cge-001",
+      "attachment": "E-CGE-01",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-002-b",
+      "type": "boom",
+      "parent": "cge-001",
+      "attachment": "E-CGE-02",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-003-ll",
+      "type": "structure",
+      "parent": "cge-002-a",
+      "attachment": "E-CGE-18",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-003-lr",
+      "type": "structure",
+      "parent": "cge-002-b",
+      "attachment": "E-CGE-13",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-003-ul",
+      "type": "structure",
+      "parent": "cge-002-b",
+      "attachment": "E-CGE-08",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-003-ur",
+      "type": "structure",
+      "parent": "cge-002-a",
+      "attachment": "E-CGE-03",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-004",
+      "type": "boom",
+      "parent": "cge-006",
+      "attachment": "E-CGE-27",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-005-l",
+      "type": "structure",
+      "parent": "cge-007-l",
+      "attachment": "E-CGE-33",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-005-r",
+      "type": "structure",
+      "parent": "cge-007-r",
+      "attachment": "E-CGE-30",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-006",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-CGE-28",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-007-l",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-CGE-34",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-007-r",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-CGE-31",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-008",
+      "type": "structure",
+      "parent": "hrn-003-r",
+      "attachment": "E-HRN-30",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-009-ll",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-20",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-009-lr",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-15",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-009-ul",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-10",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-009-ur",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-05",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-010-c",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-25",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-010-ll",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-22",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-010-lr",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-17",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-010-ul",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-12",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "cge-010-ur",
+      "type": "other",
+      "parent": "cge-001",
+      "attachment": "E-CGE-07",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-001-l",
+      "type": "structure",
+      "parent": "fin-003-l",
+      "attachment": "E-FIN-09",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-001-r",
+      "type": "structure",
+      "parent": "fin-003-r",
+      "attachment": "E-FIN-01",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-002-l",
+      "type": "structure",
+      "parent": "fin-006-l",
+      "attachment": "E-FIN-15",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-002-r",
+      "type": "structure",
+      "parent": "fin-006-r",
+      "attachment": "E-FIN-07",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-003-l",
+      "type": "structure",
+      "parent": "fin-002-l",
+      "attachment": "E-FIN-10",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-003-r",
+      "type": "structure",
+      "parent": "fin-002-r",
+      "attachment": "E-FIN-02",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-004-l",
+      "type": "tail_surface",
+      "parent": "fin-002-l",
+      "attachment": "E-FIN-14",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-004-r",
+      "type": "tail_surface",
+      "parent": "fin-002-r",
+      "attachment": "E-FIN-06",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-005-l",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-FIN-12",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-005-r",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-FIN-04",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-006-l",
+      "type": "tail_surface",
+      "parent": "wng-001",
+      "attachment": "E-FIN-16",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "fin-006-r",
+      "type": "tail_surface",
+      "parent": "wng-001",
+      "attachment": "E-FIN-08",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-001-ll",
+      "type": "landing_gear",
+      "parent": "fin-001-l",
+      "attachment": "E-GER-07",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-001-lr",
+      "type": "landing_gear",
+      "parent": "fin-001-r",
+      "attachment": "E-GER-05",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-001-ul",
+      "type": "landing_gear",
+      "parent": "fin-001-l",
+      "attachment": "E-GER-03",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-001-ur",
+      "type": "landing_gear",
+      "parent": "fin-001-r",
+      "attachment": "E-GER-01",
+      "depth": 5,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-002-ll",
+      "type": "landing_gear",
+      "parent": "ger-001-ll",
+      "attachment": "E-GER-08",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-002-lr",
+      "type": "landing_gear",
+      "parent": "ger-001-lr",
+      "attachment": "E-GER-06",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-002-ul",
+      "type": "landing_gear",
+      "parent": "ger-001-ul",
+      "attachment": "E-GER-04",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "ger-002-ur",
+      "type": "landing_gear",
+      "parent": "ger-001-ur",
+      "attachment": "E-GER-02",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrd-001",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-ASM-01",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-001",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-HRN-20",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        30.0,
+        0.0,
+        20.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-002",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-HRN-21",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-003-l",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-HRN-33",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-003-r",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-HRN-32",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-004-ll",
+      "type": "other",
+      "parent": "hrn-003-l",
+      "attachment": "E-HRN-53",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-004-lr",
+      "type": "other",
+      "parent": "hrn-003-r",
+      "attachment": "E-HRN-52",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-004-ul",
+      "type": "other",
+      "parent": "hrn-003-l",
+      "attachment": "E-HRN-51",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hrn-004-ur",
+      "type": "other",
+      "parent": "hrn-003-r",
+      "attachment": "E-HRN-50",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hwc-001",
+      "type": "other",
+      "parent": "hwc-003",
+      "attachment": "E-AVN-16",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hwc-002-l",
+      "type": "other",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hwc-002-r",
+      "type": "other",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "hwc-003",
+      "type": "other",
+      "parent": "avn-001",
+      "attachment": "E-AVN-17",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-001-l",
+      "type": "servo",
+      "parent": "wng-001",
+      "attachment": "E-MEC-06",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-001-r",
+      "type": "servo",
+      "parent": "wng-001",
+      "attachment": "E-MEC-01",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-002-l",
+      "type": "other",
+      "parent": "mec-001-l",
+      "attachment": "E-MEC-07",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-002-r",
+      "type": "other",
+      "parent": "mec-001-r",
+      "attachment": "E-MEC-02",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-003-l",
+      "type": "other",
+      "parent": "mec-002-l",
+      "attachment": "E-MEC-08",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-003-r",
+      "type": "other",
+      "parent": "mec-002-r",
+      "attachment": "E-MEC-03",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-004-l",
+      "type": "other",
+      "parent": "wng-006-l",
+      "attachment": "E-MEC-10",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-004-r",
+      "type": "other",
+      "parent": "wng-006-r",
+      "attachment": "E-MEC-05",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-005-l",
+      "type": "other",
+      "parent": "mec-004-l",
+      "attachment": "E-MEC-PIN-L4",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "mec-005-r",
+      "type": "other",
+      "parent": "mec-004-r",
+      "attachment": "E-MEC-PIN-R4",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-001-ll",
+      "type": "motor",
+      "parent": "cge-003-ll",
+      "attachment": "E-PRP-07",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-001-lr",
+      "type": "motor",
+      "parent": "cge-003-lr",
+      "attachment": "E-PRP-05",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-001-ul",
+      "type": "motor",
+      "parent": "cge-003-ul",
+      "attachment": "E-PRP-03",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-001-ur",
+      "type": "motor",
+      "parent": "cge-003-ur",
+      "attachment": "E-PRP-01",
+      "depth": 6,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-002-ll",
+      "type": "propeller",
+      "parent": "prp-004-ll",
+      "attachment": "E-PRP-08",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-002-lr",
+      "type": "propeller",
+      "parent": "prp-004-lr",
+      "attachment": "E-PRP-06",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-002-ul",
+      "type": "propeller",
+      "parent": "prp-004-ul",
+      "attachment": "E-PRP-04",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-002-ur",
+      "type": "propeller",
+      "parent": "prp-004-ur",
+      "attachment": "E-PRP-02",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-003",
+      "type": "esc",
+      "parent": "avn-001",
+      "attachment": "E-PRP-09",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-004-ll",
+      "type": "other",
+      "parent": "prp-001-ll",
+      "attachment": "E-PRP-16",
+      "depth": 7,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-004-lr",
+      "type": "other",
+      "parent": "prp-001-lr",
+      "attachment": "E-PRP-14",
+      "depth": 7,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-004-ul",
+      "type": "other",
+      "parent": "prp-001-ul",
+      "attachment": "E-PRP-12",
+      "depth": 7,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-004-ur",
+      "type": "other",
+      "parent": "prp-001-ur",
+      "attachment": "E-PRP-10",
+      "depth": 7,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-005-ll",
+      "type": "other",
+      "parent": "prp-004-ll",
+      "attachment": "E-PRP-17",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-005-lr",
+      "type": "other",
+      "parent": "prp-004-lr",
+      "attachment": "E-PRP-15",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-005-ul",
+      "type": "other",
+      "parent": "prp-004-ul",
+      "attachment": "E-PRP-13",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prp-005-ur",
+      "type": "other",
+      "parent": "prp-004-ur",
+      "attachment": "E-PRP-11",
+      "depth": 8,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "pwr-001",
+      "type": "battery",
+      "parent": "cge-008",
+      "attachment": "E-PWR-02",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "pwr-002",
+      "type": "other",
+      "parent": "cge-008",
+      "attachment": "E-PWR-01",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "pwr-003",
+      "type": "other",
+      "parent": "cge-008",
+      "attachment": "E-PWR-03",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-001",
+      "type": "wing",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-002",
+      "type": "structure",
+      "parent": "wng-001",
+      "attachment": "E-WNG-01",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-003-c",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-WNG-02",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-004-l",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-WNG-04",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-004-r",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-WNG-03",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-005-l",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-WNG-06",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-005-r",
+      "type": "structure",
+      "parent": "wng-002",
+      "attachment": "E-WNG-05",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-006-l",
+      "type": "tail_surface",
+      "parent": "wng-001",
+      "attachment": "E-WNG-11",
+      "depth": 1,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-006-r",
+      "type": "tail_surface",
+      "parent": "wng-001",
+      "attachment": "E-WNG-10",
+      "depth": 1,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-007-l",
+      "type": "structure",
+      "parent": "wng-006-l",
+      "attachment": "E-WNG-21",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-007-r",
+      "type": "structure",
+      "parent": "wng-006-r",
+      "attachment": "E-WNG-20",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-008-ll",
+      "type": "structure",
+      "parent": "wng-001",
+      "attachment": "E-WNG-31L",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-008-lu",
+      "type": "structure",
+      "parent": "wng-001",
+      "attachment": "E-WNG-30L",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-008-rl",
+      "type": "structure",
+      "parent": "wng-001",
+      "attachment": "E-WNG-31R",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-008-ru",
+      "type": "structure",
+      "parent": "wng-001",
+      "attachment": "E-WNG-30R",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-009-l",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-WNG-4L",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-009-r",
+      "type": "other",
+      "parent": "wng-001",
+      "attachment": "E-WNG-4R",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-010-l",
+      "type": "other",
+      "parent": "wng-006-l",
+      "attachment": "E-WNG-5L",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wng-010-r",
+      "type": "other",
+      "parent": "wng-006-r",
+      "attachment": "E-WNG-5R",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    }
+  ],
+  "attachments": [
+    {
+      "label": "E-WNG-01",
+      "parent": "wng-001",
+      "child": "wng-002",
+      "method": "glued",
+      "rated_load_n": 1296.8,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-02",
+      "parent": "wng-002",
+      "child": "wng-003-c",
+      "method": "glued",
+      "rated_load_n": 1247.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-03",
+      "parent": "wng-002",
+      "child": "wng-004-r",
+      "method": "glued",
+      "rated_load_n": 1247.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-04",
+      "parent": "wng-002",
+      "child": "wng-004-l",
+      "method": "glued",
+      "rated_load_n": 1247.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-05",
+      "parent": "wng-002",
+      "child": "wng-005-r",
+      "method": "glued",
+      "rated_load_n": 1247.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-06",
+      "parent": "wng-002",
+      "child": "wng-005-l",
+      "method": "glued",
+      "rated_load_n": 1247.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-10",
+      "parent": "wng-001",
+      "child": "wng-006-r",
+      "method": "hinge",
+      "rated_load_n": 1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-HINGE",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-11",
+      "parent": "wng-001",
+      "child": "wng-006-l",
+      "method": "hinge",
+      "rated_load_n": 1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-HINGE",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-20",
+      "parent": "wng-006-r",
+      "child": "wng-007-r",
+      "method": "glued",
+      "rated_load_n": 1.4,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-30R",
+      "parent": "wng-001",
+      "child": "wng-008-ru",
+      "method": "glued",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-31R",
+      "parent": "wng-001",
+      "child": "wng-008-rl",
+      "method": "glued",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-4R",
+      "parent": "wng-001",
+      "child": "wng-009-r",
+      "method": "glued",
+      "rated_load_n": 5.7,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-5R",
+      "parent": "wng-006-r",
+      "child": "wng-010-r",
+      "method": "glued",
+      "rated_load_n": 2.2,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-21",
+      "parent": "wng-006-l",
+      "child": "wng-007-l",
+      "method": "glued",
+      "rated_load_n": 1.4,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-30L",
+      "parent": "wng-001",
+      "child": "wng-008-lu",
+      "method": "glued",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-31L",
+      "parent": "wng-001",
+      "child": "wng-008-ll",
+      "method": "glued",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-4L",
+      "parent": "wng-001",
+      "child": "wng-009-l",
+      "method": "glued",
+      "rated_load_n": 6,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-WNG-5L",
+      "parent": "wng-006-l",
+      "child": "wng-010-l",
+      "method": "glued",
+      "rated_load_n": 2.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-01",
+      "parent": "fin-003-r",
+      "child": "fin-001-r",
+      "method": "glued",
+      "rated_load_n": 2009.8,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-02",
+      "parent": "fin-002-r",
+      "child": "fin-003-r",
+      "method": "glued",
+      "rated_load_n": 5278,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-03",
+      "parent": "fin-002-r",
+      "child": "fin-005-r",
+      "method": "glued",
+      "rated_load_n": 2262.4,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-04",
+      "parent": "wng-002",
+      "child": "fin-005-r",
+      "method": "glued",
+      "rated_load_n": 2262.4,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-05",
+      "parent": "fin-004-r",
+      "child": "fin-001-r",
+      "method": "glued",
+      "rated_load_n": 77,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-06",
+      "parent": "fin-002-r",
+      "child": "fin-004-r",
+      "method": "glued",
+      "rated_load_n": 42,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-07",
+      "parent": "fin-006-r",
+      "child": "fin-002-r",
+      "method": "glued",
+      "rated_load_n": 55.7,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-08",
+      "parent": "wng-001",
+      "child": "fin-006-r",
+      "method": "glued",
+      "rated_load_n": 26.7,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-09",
+      "parent": "fin-003-l",
+      "child": "fin-001-l",
+      "method": "glued",
+      "rated_load_n": 2009.8,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-10",
+      "parent": "fin-002-l",
+      "child": "fin-003-l",
+      "method": "glued",
+      "rated_load_n": 5278,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-11",
+      "parent": "fin-002-l",
+      "child": "fin-005-l",
+      "method": "glued",
+      "rated_load_n": 2262.4,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-12",
+      "parent": "wng-002",
+      "child": "fin-005-l",
+      "method": "glued",
+      "rated_load_n": 2262.4,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-13",
+      "parent": "fin-004-l",
+      "child": "fin-001-l",
+      "method": "glued",
+      "rated_load_n": 77,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-14",
+      "parent": "fin-002-l",
+      "child": "fin-004-l",
+      "method": "glued",
+      "rated_load_n": 42,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-15",
+      "parent": "fin-006-l",
+      "child": "fin-002-l",
+      "method": "glued",
+      "rated_load_n": 55.7,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-FIN-16",
+      "parent": "wng-001",
+      "child": "fin-006-l",
+      "method": "glued",
+      "rated_load_n": 27,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-01",
+      "parent": "cge-001",
+      "child": "cge-002-a",
+      "method": "glued",
+      "rated_load_n": 944.6,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-02",
+      "parent": "cge-001",
+      "child": "cge-002-b",
+      "method": "glued",
+      "rated_load_n": 1532.7,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-03",
+      "parent": "cge-002-a",
+      "child": "cge-003-ur",
+      "method": "glued",
+      "rated_load_n": 944.6,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-04",
+      "parent": "cge-009-ur",
+      "child": "cge-002-a",
+      "method": "glued",
+      "rated_load_n": 1064.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-05",
+      "parent": "cge-001",
+      "child": "cge-009-ur",
+      "method": "glued",
+      "rated_load_n": 944.6,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-06",
+      "parent": "cge-010-ur",
+      "child": "cge-002-a",
+      "method": "glued",
+      "rated_load_n": 44.5,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-07",
+      "parent": "cge-001",
+      "child": "cge-010-ur",
+      "method": "glued",
+      "rated_load_n": 944.6,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-08",
+      "parent": "cge-002-b",
+      "child": "cge-003-ul",
+      "method": "glued",
+      "rated_load_n": 1855.9,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-09",
+      "parent": "cge-009-ul",
+      "child": "cge-002-b",
+      "method": "glued",
+      "rated_load_n": 940.5,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-10",
+      "parent": "cge-001",
+      "child": "cge-009-ul",
+      "method": "glued",
+      "rated_load_n": 1185.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-11",
+      "parent": "cge-010-ul",
+      "child": "cge-002-b",
+      "method": "glued",
+      "rated_load_n": 44.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-12",
+      "parent": "cge-001",
+      "child": "cge-010-ul",
+      "method": "glued",
+      "rated_load_n": 80.3,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-13",
+      "parent": "cge-002-b",
+      "child": "cge-003-lr",
+      "method": "glued",
+      "rated_load_n": 376.9,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-14",
+      "parent": "cge-009-lr",
+      "child": "cge-002-b",
+      "method": "glued",
+      "rated_load_n": 376.9,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-15",
+      "parent": "cge-001",
+      "child": "cge-009-lr",
+      "method": "glued",
+      "rated_load_n": 1185.9,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-16",
+      "parent": "cge-010-lr",
+      "child": "cge-002-b",
+      "method": "glued",
+      "rated_load_n": 376.9,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-17",
+      "parent": "cge-001",
+      "child": "cge-010-lr",
+      "method": "glued",
+      "rated_load_n": 376.9,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-18",
+      "parent": "cge-002-a",
+      "child": "cge-003-ll",
+      "method": "glued",
+      "rated_load_n": 1200,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-19",
+      "parent": "cge-009-ll",
+      "child": "cge-002-a",
+      "method": "glued",
+      "rated_load_n": 1065.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-20",
+      "parent": "cge-001",
+      "child": "cge-009-ll",
+      "method": "glued",
+      "rated_load_n": 1191.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-21",
+      "parent": "cge-010-ll",
+      "child": "cge-002-a",
+      "method": "glued",
+      "rated_load_n": 44.5,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-22",
+      "parent": "cge-001",
+      "child": "cge-010-ll",
+      "method": "glued",
+      "rated_load_n": 98.6,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-23",
+      "parent": "cge-010-c",
+      "child": "cge-002-a",
+      "method": "glued",
+      "rated_load_n": 45.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-24",
+      "parent": "cge-010-c",
+      "child": "cge-002-b",
+      "method": "glued",
+      "rated_load_n": 44.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-25",
+      "parent": "cge-001",
+      "child": "cge-010-c",
+      "method": "glued",
+      "rated_load_n": 130.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-26",
+      "parent": "cge-004",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 977,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-27",
+      "parent": "cge-006",
+      "child": "cge-004",
+      "method": "glued",
+      "rated_load_n": 2492.3,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-28",
+      "parent": "wng-002",
+      "child": "cge-006",
+      "method": "glued",
+      "rated_load_n": 1186.9,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-29",
+      "parent": "cge-005-r",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 1294.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-30",
+      "parent": "cge-007-r",
+      "child": "cge-005-r",
+      "method": "glued",
+      "rated_load_n": 556.4,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-31",
+      "parent": "wng-002",
+      "child": "cge-007-r",
+      "method": "glued",
+      "rated_load_n": 636.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-32",
+      "parent": "cge-005-l",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 1265.8,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-33",
+      "parent": "cge-007-l",
+      "child": "cge-005-l",
+      "method": "glued",
+      "rated_load_n": 547.3,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-34",
+      "parent": "wng-002",
+      "child": "cge-007-l",
+      "method": "glued",
+      "rated_load_n": 629.9,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-CGE-35",
+      "parent": "cge-008",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 113.2,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-01",
+      "parent": "cge-003-ur",
+      "child": "prp-001-ur",
+      "method": "bolted",
+      "rated_load_n": 744,
+      "rating_basis": "sourced",
+      "connection": "CT-A-M25-SHCS-MOTOR",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-02",
+      "parent": "prp-004-ur",
+      "child": "prp-002-ur",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-03",
+      "parent": "cge-003-ul",
+      "child": "prp-001-ul",
+      "method": "bolted",
+      "rated_load_n": 744,
+      "rating_basis": "sourced",
+      "connection": "CT-A-M25-SHCS-MOTOR",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-04",
+      "parent": "prp-004-ul",
+      "child": "prp-002-ul",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-05",
+      "parent": "cge-003-lr",
+      "child": "prp-001-lr",
+      "method": "bolted",
+      "rated_load_n": 744,
+      "rating_basis": "sourced",
+      "connection": "CT-A-M25-SHCS-MOTOR",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-06",
+      "parent": "prp-004-lr",
+      "child": "prp-002-lr",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-07",
+      "parent": "cge-003-ll",
+      "child": "prp-001-ll",
+      "method": "bolted",
+      "rated_load_n": 744,
+      "rating_basis": "sourced",
+      "connection": "CT-A-M25-SHCS-MOTOR",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-08",
+      "parent": "prp-004-ll",
+      "child": "prp-002-ll",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-09",
+      "parent": "avn-001",
+      "child": "prp-003",
+      "method": "tape",
+      "rated_load_n": 0.9,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-10",
+      "parent": "prp-001-ur",
+      "child": "prp-004-ur",
+      "method": "bolted",
+      "rated_load_n": 4527,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-ADAPTER",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-11",
+      "parent": "prp-004-ur",
+      "child": "prp-005-ur",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-12",
+      "parent": "prp-001-ul",
+      "child": "prp-004-ul",
+      "method": "bolted",
+      "rated_load_n": 4527,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-ADAPTER",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-13",
+      "parent": "prp-004-ul",
+      "child": "prp-005-ul",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-14",
+      "parent": "prp-001-lr",
+      "child": "prp-004-lr",
+      "method": "bolted",
+      "rated_load_n": 4527,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-ADAPTER",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-15",
+      "parent": "prp-004-lr",
+      "child": "prp-005-lr",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-16",
+      "parent": "prp-001-ll",
+      "child": "prp-004-ll",
+      "method": "bolted",
+      "rated_load_n": 4527,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-ADAPTER",
+      "seat": null
+    },
+    {
+      "label": "E-PRP-17",
+      "parent": "prp-004-ll",
+      "child": "prp-005-ll",
+      "method": "bolted",
+      "rated_load_n": 6390,
+      "rating_basis": "derived",
+      "connection": "CT-A-PROP-NUT",
+      "seat": null
+    },
+    {
+      "label": "E-PWR-01",
+      "parent": "cge-008",
+      "child": "pwr-002",
+      "method": "clamp",
+      "rated_load_n": 38.8,
+      "rating_basis": "placeholder",
+      "connection": "CT-STRAP-VELCRO",
+      "seat": null
+    },
+    {
+      "label": "E-PWR-02",
+      "parent": "cge-008",
+      "child": "pwr-001",
+      "method": "clamp",
+      "rated_load_n": 12,
+      "rating_basis": "placeholder",
+      "connection": "CT-STRAP-VELCRO",
+      "seat": null
+    },
+    {
+      "label": "E-PWR-03",
+      "parent": "cge-008",
+      "child": "pwr-003",
+      "method": "tape",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-PWR-04",
+      "parent": "pwr-002",
+      "child": "pwr-001",
+      "method": "clamp",
+      "rated_load_n": 12,
+      "rating_basis": "placeholder",
+      "connection": "CT-STRAP-VELCRO",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-01",
+      "parent": "wng-001",
+      "child": "avn-001",
+      "method": "glued",
+      "rated_load_n": 629,
+      "rating_basis": "derived",
+      "connection": "CT-CA",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-02",
+      "parent": "avn-001",
+      "child": "avn-007",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-GEL-PAD",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-03",
+      "parent": "avn-007",
+      "child": "avn-002",
+      "method": "tape",
+      "rated_load_n": 0.8,
+      "rating_basis": "placeholder",
+      "connection": "CT-GEL-PAD",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-04",
+      "parent": "wng-001",
+      "child": "avn-005",
+      "method": "tape",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-05",
+      "parent": "avn-001",
+      "child": "avn-003",
+      "method": "tape",
+      "rated_load_n": 0.3,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-06",
+      "parent": "avn-001",
+      "child": "avn-004",
+      "method": "tape",
+      "rated_load_n": 0.6,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-07",
+      "parent": "wng-001",
+      "child": "avn-006",
+      "method": "glued",
+      "rated_load_n": 7.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-08",
+      "parent": "avn-009-t",
+      "child": "avn-006",
+      "method": "press-fit",
+      "rated_load_n": 0.3,
+      "rating_basis": "placeholder",
+      "connection": "CT-PITOT-TUBING",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-09",
+      "parent": "avn-009-t",
+      "child": "avn-005",
+      "method": "press-fit",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-PITOT-TUBING",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-10",
+      "parent": "wng-001",
+      "child": "avn-009-t",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-11",
+      "parent": "avn-009-s",
+      "child": "avn-006",
+      "method": "press-fit",
+      "rated_load_n": 0.3,
+      "rating_basis": "placeholder",
+      "connection": "CT-PITOT-TUBING",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-12",
+      "parent": "avn-009-s",
+      "child": "avn-005",
+      "method": "press-fit",
+      "rated_load_n": 0.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-PITOT-TUBING",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-13",
+      "parent": "wng-001",
+      "child": "avn-009-s",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-14",
+      "parent": "avn-001",
+      "child": "avn-008",
+      "method": "tape",
+      "rated_load_n": 0.5,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-15",
+      "parent": "hwc-001",
+      "child": "avn-002",
+      "method": "bolted",
+      "rated_load_n": 3726,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-16",
+      "parent": "hwc-003",
+      "child": "hwc-001",
+      "method": "bolted",
+      "rated_load_n": 3726,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-AVN-17",
+      "parent": "avn-001",
+      "child": "hwc-003",
+      "method": "bolted",
+      "rated_load_n": 3726,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-01",
+      "parent": "wng-001",
+      "child": "mec-001-r",
+      "method": "glued",
+      "rated_load_n": 181.2,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-02",
+      "parent": "mec-001-r",
+      "child": "mec-002-r",
+      "method": "bolted",
+      "rated_load_n": 931.5,
+      "rating_basis": "derived",
+      "connection": "CT-SERVO-SPLINE",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-03",
+      "parent": "mec-002-r",
+      "child": "mec-003-r",
+      "method": "hinge",
+      "rated_load_n": 73,
+      "rating_basis": "sourced",
+      "connection": "CT-CLEVIS",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-05",
+      "parent": "wng-006-r",
+      "child": "mec-004-r",
+      "method": "glued",
+      "rated_load_n": 0.7,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-PIN-R4",
+      "parent": "mec-004-r",
+      "child": "mec-005-r",
+      "method": "bolted",
+      "rated_load_n": 212.1,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-HW-R2",
+      "parent": "hwc-002-r",
+      "child": "mec-002-r",
+      "method": "bolted",
+      "rated_load_n": 931.5,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-06",
+      "parent": "wng-001",
+      "child": "mec-001-l",
+      "method": "glued",
+      "rated_load_n": 181.2,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-07",
+      "parent": "mec-001-l",
+      "child": "mec-002-l",
+      "method": "bolted",
+      "rated_load_n": 931.5,
+      "rating_basis": "derived",
+      "connection": "CT-SERVO-SPLINE",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-08",
+      "parent": "mec-002-l",
+      "child": "mec-003-l",
+      "method": "hinge",
+      "rated_load_n": 73,
+      "rating_basis": "sourced",
+      "connection": "CT-CLEVIS",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-10",
+      "parent": "wng-006-l",
+      "child": "mec-004-l",
+      "method": "glued",
+      "rated_load_n": 0.7,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-PIN-L4",
+      "parent": "mec-004-l",
+      "child": "mec-005-l",
+      "method": "bolted",
+      "rated_load_n": 212.1,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-MEC-HW-L2",
+      "parent": "hwc-002-l",
+      "child": "mec-002-l",
+      "method": "bolted",
+      "rated_load_n": 931.5,
+      "rating_basis": "derived",
+      "connection": "CT-HW-SEATED",
+      "seat": null
+    },
+    {
+      "label": "E-GER-01",
+      "parent": "fin-001-r",
+      "child": "ger-001-ur",
+      "method": "glued",
+      "rated_load_n": 2512.7,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-GER-02",
+      "parent": "ger-001-ur",
+      "child": "ger-002-ur",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-GER-03",
+      "parent": "fin-001-l",
+      "child": "ger-001-ul",
+      "method": "glued",
+      "rated_load_n": 2512.7,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-GER-04",
+      "parent": "ger-001-ul",
+      "child": "ger-002-ul",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-GER-05",
+      "parent": "fin-001-r",
+      "child": "ger-001-lr",
+      "method": "glued",
+      "rated_load_n": 2512.7,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-GER-06",
+      "parent": "ger-001-lr",
+      "child": "ger-002-lr",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-GER-07",
+      "parent": "fin-001-l",
+      "child": "ger-001-ll",
+      "method": "glued",
+      "rated_load_n": 2512.7,
+      "rating_basis": "sourced",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-GER-08",
+      "parent": "ger-001-ll",
+      "child": "ger-002-ll",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-30",
+      "parent": "hrn-003-r",
+      "child": "cge-008",
+      "method": "glued",
+      "rated_load_n": 1311.7,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-32",
+      "parent": "wng-001",
+      "child": "hrn-003-r",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-33",
+      "parent": "wng-001",
+      "child": "hrn-003-l",
+      "method": "tape",
+      "rated_load_n": 0.1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-31",
+      "parent": "hrn-003-l",
+      "child": "cge-008",
+      "method": "glued",
+      "rated_load_n": 1297.2,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-40",
+      "parent": "hrn-004-ur",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 49,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-50",
+      "parent": "hrn-003-r",
+      "child": "hrn-004-ur",
+      "method": "glued",
+      "rated_load_n": 21.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-41",
+      "parent": "hrn-004-ul",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 47.9,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-51",
+      "parent": "hrn-003-l",
+      "child": "hrn-004-ul",
+      "method": "glued",
+      "rated_load_n": 25.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-42",
+      "parent": "hrn-004-lr",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 52.1,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-52",
+      "parent": "hrn-003-r",
+      "child": "hrn-004-lr",
+      "method": "glued",
+      "rated_load_n": 37.4,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-43",
+      "parent": "hrn-004-ll",
+      "child": "cge-001",
+      "method": "glued",
+      "rated_load_n": 51.9,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-53",
+      "parent": "hrn-003-l",
+      "child": "hrn-004-ll",
+      "method": "glued",
+      "rated_load_n": 33.7,
+      "rating_basis": "derived",
+      "connection": "CT-EPOXY",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-21",
+      "parent": "wng-001",
+      "child": "hrn-002",
+      "method": "tape",
+      "rated_load_n": 0.4,
+      "rating_basis": "placeholder",
+      "connection": "CT-TAPE-FOAM",
+      "seat": null
+    },
+    {
+      "label": "E-HRN-20",
+      "parent": "wng-001",
+      "child": "hrn-001",
+      "method": "zip-tie",
+      "rated_load_n": 1,
+      "rating_basis": "placeholder",
+      "connection": "CT-TIE",
+      "seat": null
+    },
+    {
+      "label": "E-ASM-01",
+      "parent": "wng-001",
+      "child": "hrd-001",
+      "method": "zip-tie",
+      "rated_load_n": 1.2,
+      "rating_basis": "placeholder",
+      "connection": "CT-TIE",
+      "seat": null
+    }
+  ]
+}

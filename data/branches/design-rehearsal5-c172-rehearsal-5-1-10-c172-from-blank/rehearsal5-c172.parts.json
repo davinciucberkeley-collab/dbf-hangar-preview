@@ -1,0 +1,1225 @@
+{
+  "design": "rehearsal5-c172",
+  "root": "fuselage",
+  "parts": [
+    {
+      "id": "fuselage",
+      "type": "fuselage",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": true,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing",
+      "type": "wing",
+      "parent": "fuselage",
+      "attachment": "fus-wing",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        194.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": true,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "aileron-r",
+      "type": "wing",
+      "parent": "wing",
+      "attachment": "wing-ail-r",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        194.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "aileron-l",
+      "type": "wing",
+      "parent": "wing",
+      "attachment": "wing-ail-l",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        194.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-fixed",
+      "type": "tail_surface",
+      "parent": "fuselage",
+      "attachment": "fus-tail",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        640.0,
+        0.0,
+        16.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "elevator",
+      "type": "tail_surface",
+      "parent": "tail-fixed",
+      "attachment": "tail-elev",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        640.0,
+        0.0,
+        16.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "rudder",
+      "type": "tail_surface",
+      "parent": "tail-fixed",
+      "attachment": "tail-rud",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        640.0,
+        0.0,
+        16.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "motor",
+      "type": "motor",
+      "parent": "fuselage",
+      "attachment": "fus-motor",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        55.75,
+        0.0,
+        -8.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "prop",
+      "type": "propeller",
+      "parent": "motor",
+      "attachment": "motor-prop",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        35.0,
+        0.0,
+        -8.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "battery",
+      "type": "battery",
+      "parent": "fuselage",
+      "attachment": "fus-batt",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        270.0,
+        0.0,
+        -66.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "esc",
+      "type": "esc",
+      "parent": "fuselage",
+      "attachment": "fus-esc",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        80.0,
+        0.0,
+        -48.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "rx",
+      "type": "receiver",
+      "parent": "battery",
+      "attachment": "fus-rx",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        270.0,
+        0.0,
+        -53.1
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "gear",
+      "type": "landing_gear",
+      "parent": "fuselage",
+      "attachment": "fus-gear",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wheel-main-r",
+      "type": "other",
+      "parent": "gear",
+      "attachment": "gear-wheel-r",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        266.0,
+        109.0,
+        -117.5
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wheel-main-l",
+      "type": "other",
+      "parent": "gear",
+      "attachment": "gear-wheel-l",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        266.0,
+        -109.0,
+        -117.5
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wheel-nose",
+      "type": "other",
+      "parent": "gear",
+      "attachment": "gear-wheel-nose",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        110.0,
+        0.0,
+        -122.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "servo-ail-r",
+      "type": "servo",
+      "parent": "wing",
+      "attachment": "wing-servo-ail-r",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        272.0,
+        385.0,
+        59.7716
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "servo-ail-l",
+      "type": "servo",
+      "parent": "wing",
+      "attachment": "wing-servo-ail-l",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        272.0,
+        -385.0,
+        59.7716
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "servo-elev",
+      "type": "servo",
+      "parent": "fuselage",
+      "attachment": "fus-servo-elev",
+      "depth": 1,
+      "articulated": false,
+      "position_mm": [
+        560.0,
+        10.0,
+        15.4851
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "servo-rud",
+      "type": "servo",
+      "parent": "tail-fixed",
+      "attachment": "stab-servo-rud",
+      "depth": 2,
+      "articulated": false,
+      "position_mm": [
+        634.5,
+        -21.6,
+        26.6
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-r-arm",
+      "type": "other",
+      "parent": "servo-ail-r",
+      "attachment": "wing-ail-r-servo-arm",
+      "depth": 3,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-r-rod",
+      "type": "other",
+      "parent": "wing-ail-r-arm",
+      "attachment": "wing-ail-r-arm-rod",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-r-horn",
+      "type": "other",
+      "parent": "aileron-r",
+      "attachment": "wing-ail-r-horn-mount",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-r-pin",
+      "type": "other",
+      "parent": "wing-ail-r-horn",
+      "attachment": "wing-ail-r-horn-pin",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-elev-arm",
+      "type": "other",
+      "parent": "servo-elev",
+      "attachment": "tail-elev-servo-arm",
+      "depth": 2,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-elev-rod",
+      "type": "other",
+      "parent": "tail-elev-arm",
+      "attachment": "tail-elev-arm-rod",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-elev-horn",
+      "type": "other",
+      "parent": "elevator",
+      "attachment": "tail-elev-horn-mount",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-elev-pin",
+      "type": "other",
+      "parent": "tail-elev-horn",
+      "attachment": "tail-elev-horn-pin",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-rud-arm",
+      "type": "other",
+      "parent": "servo-rud",
+      "attachment": "tail-rud-servo-arm",
+      "depth": 3,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-rud-rod",
+      "type": "other",
+      "parent": "tail-rud-arm",
+      "attachment": "tail-rud-arm-rod",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-rud-horn",
+      "type": "other",
+      "parent": "rudder",
+      "attachment": "tail-rud-horn-mount",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "tail-rud-pin",
+      "type": "other",
+      "parent": "tail-rud-horn",
+      "attachment": "tail-rud-horn-pin",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-l-arm",
+      "type": "other",
+      "parent": "servo-ail-l",
+      "attachment": "wing-ail-l-servo-arm",
+      "depth": 3,
+      "articulated": true,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-l-rod",
+      "type": "other",
+      "parent": "wing-ail-l-arm",
+      "attachment": "wing-ail-l-arm-rod",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-l-horn",
+      "type": "other",
+      "parent": "aileron-l",
+      "attachment": "wing-ail-l-horn-mount",
+      "depth": 3,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wing-ail-l-pin",
+      "type": "other",
+      "parent": "wing-ail-l-horn",
+      "attachment": "wing-ail-l-horn-pin",
+      "depth": 4,
+      "articulated": false,
+      "position_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": false,
+      "local_only": false
+    },
+    {
+      "id": "wire-w-batt-esc",
+      "type": "wire",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        216.65,
+        3.2667453367255647e-15,
+        -66.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "wire-w-esc-motor",
+      "type": "wire",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        70.0,
+        0.0,
+        -8.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "wire-w-rx-elev",
+      "type": "wire",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        306.07,
+        0.0,
+        -53.1
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "wire-w-rx-ail-r",
+      "type": "wire",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        306.07,
+        -6.0,
+        -53.1
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "wire-w-rx-ail-l",
+      "type": "wire",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        306.07,
+        -3.0,
+        -53.1
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "wire-w-rx-rud",
+      "type": "wire",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        306.07,
+        3.0,
+        -53.1
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-wing-ail-r-drive-driver",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        275.2483,
+        372.3625,
+        46.4216
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-wing-ail-r-drive-follower",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        315.2609,
+        385.0158,
+        46.4216
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-tail-elev-drive-driver",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        559.0834,
+        20.489,
+        28.8351
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-tail-elev-drive-follower",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        718.8942,
+        83.5,
+        27.1718
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-tail-rud-drive-driver",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        640.8756,
+        -8.25,
+        33.9819
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-tail-rud-drive-follower",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        700.4709,
+        -8.97,
+        26.5084
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-wing-ail-l-drive-driver",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        274.2161,
+        -397.4015,
+        46.4216
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "clevis-wing-ail-l-drive-follower",
+      "type": "clevis",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        315.3784,
+        -388.023,
+        46.4216
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    },
+    {
+      "id": "screws",
+      "type": "screw",
+      "parent": null,
+      "attachment": null,
+      "depth": 0,
+      "articulated": false,
+      "position_mm": [
+        41.5,
+        0.0,
+        -8.0
+      ],
+      "position_expr": false,
+      "has_cavities": false,
+      "visual_only": true,
+      "local_only": false
+    }
+  ],
+  "attachments": [
+    {
+      "label": "fus-wing",
+      "parent": "fuselage",
+      "child": "wing",
+      "method": "glued",
+      "rated_load_n": 30,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "fus-tail",
+      "parent": "fuselage",
+      "child": "tail-fixed",
+      "method": "glued",
+      "rated_load_n": 15,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-elev",
+      "parent": "tail-fixed",
+      "child": "elevator",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-rud",
+      "parent": "tail-fixed",
+      "child": "rudder",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-r",
+      "parent": "wing",
+      "child": "aileron-r",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-l",
+      "parent": "wing",
+      "child": "aileron-l",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "fus-motor",
+      "parent": "fuselage",
+      "child": "motor",
+      "method": "bolted",
+      "rated_load_n": 30,
+      "rating_basis": "placeholder",
+      "connection": "CT-M3-SHCS-MOTOR",
+      "seat": null
+    },
+    {
+      "label": "motor-prop",
+      "parent": "motor",
+      "child": "prop",
+      "method": "press-fit",
+      "rated_load_n": 20,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "fus-batt",
+      "parent": "fuselage",
+      "child": "battery",
+      "method": "tape",
+      "rated_load_n": 20,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "fus-esc",
+      "parent": "fuselage",
+      "child": "esc",
+      "method": "tape",
+      "rated_load_n": 5,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "fus-rx",
+      "parent": "battery",
+      "child": "rx",
+      "method": "tape",
+      "rated_load_n": 5,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "fus-gear",
+      "parent": "fuselage",
+      "child": "gear",
+      "method": "bolted",
+      "rated_load_n": 40,
+      "rating_basis": "placeholder",
+      "connection": "CT-M3-SHCS-NYLOC",
+      "seat": null
+    },
+    {
+      "label": "gear-wheel-r",
+      "parent": "gear",
+      "child": "wheel-main-r",
+      "method": "hinge",
+      "rated_load_n": 20,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "gear-wheel-l",
+      "parent": "gear",
+      "child": "wheel-main-l",
+      "method": "hinge",
+      "rated_load_n": 20,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "gear-wheel-nose",
+      "parent": "gear",
+      "child": "wheel-nose",
+      "method": "hinge",
+      "rated_load_n": 20,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-r-servo-arm",
+      "parent": "servo-ail-r",
+      "child": "wing-ail-r-arm",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-r-arm-rod",
+      "parent": "wing-ail-r-arm",
+      "child": "wing-ail-r-rod",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-r-horn-mount",
+      "parent": "aileron-r",
+      "child": "wing-ail-r-horn",
+      "method": "glued",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-r-horn-pin",
+      "parent": "wing-ail-r-horn",
+      "child": "wing-ail-r-pin",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-servo-ail-r",
+      "parent": "wing",
+      "child": "servo-ail-r",
+      "method": "bolted",
+      "rated_load_n": 5,
+      "rating_basis": "placeholder",
+      "connection": "CT-M2-SCREW-PLASTIC",
+      "seat": null
+    },
+    {
+      "label": "wing-servo-ail-l",
+      "parent": "wing",
+      "child": "servo-ail-l",
+      "method": "bolted",
+      "rated_load_n": 5,
+      "rating_basis": "placeholder",
+      "connection": "CT-M2-SCREW-PLASTIC",
+      "seat": null
+    },
+    {
+      "label": "fus-servo-elev",
+      "parent": "fuselage",
+      "child": "servo-elev",
+      "method": "glued",
+      "rated_load_n": 5,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-elev-servo-arm",
+      "parent": "servo-elev",
+      "child": "tail-elev-arm",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-elev-arm-rod",
+      "parent": "tail-elev-arm",
+      "child": "tail-elev-rod",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-elev-horn-mount",
+      "parent": "elevator",
+      "child": "tail-elev-horn",
+      "method": "glued",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-elev-horn-pin",
+      "parent": "tail-elev-horn",
+      "child": "tail-elev-pin",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "stab-servo-rud",
+      "parent": "tail-fixed",
+      "child": "servo-rud",
+      "method": "glued",
+      "rated_load_n": 5,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-rud-servo-arm",
+      "parent": "servo-rud",
+      "child": "tail-rud-arm",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-rud-arm-rod",
+      "parent": "tail-rud-arm",
+      "child": "tail-rud-rod",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-rud-horn-mount",
+      "parent": "rudder",
+      "child": "tail-rud-horn",
+      "method": "glued",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "tail-rud-horn-pin",
+      "parent": "tail-rud-horn",
+      "child": "tail-rud-pin",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-l-servo-arm",
+      "parent": "servo-ail-l",
+      "child": "wing-ail-l-arm",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-l-arm-rod",
+      "parent": "wing-ail-l-arm",
+      "child": "wing-ail-l-rod",
+      "method": "hinge",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-l-horn-mount",
+      "parent": "aileron-l",
+      "child": "wing-ail-l-horn",
+      "method": "glued",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    },
+    {
+      "label": "wing-ail-l-horn-pin",
+      "parent": "wing-ail-l-horn",
+      "child": "wing-ail-l-pin",
+      "method": "bolted",
+      "rated_load_n": 10,
+      "rating_basis": "placeholder",
+      "connection": null,
+      "seat": null
+    }
+  ]
+}

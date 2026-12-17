@@ -1,0 +1,38 @@
+{
+  "allowable_mpa": null,
+  "ultimate_factor": null,
+  "parts": [
+    {
+      "part": "landing-gear",
+      "description": "Fixed tricycle gear: main wheels x 266 y +-109, 450 x 180 mm wheels, nose wheel x 110 (c172.md section 5, x 0.1); leg diameter is an ESTIMATE; printed PETG legs are a design choice",
+      "status": null,
+      "up_to_date": null,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wheel-r",
+      "description": "",
+      "status": null,
+      "up_to_date": null,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wheel-l",
+      "description": "",
+      "status": null,
+      "up_to_date": null,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wheel-n",
+      "description": "",
+      "status": null,
+      "up_to_date": null,
+      "worst": null,
+      "error": null
+    }
+  ]
+}

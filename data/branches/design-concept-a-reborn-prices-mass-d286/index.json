@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "ref": "design/concept-a-reborn/prices-mass-d286",
+  "slug": "design-concept-a-reborn-prices-mass-d286",
+  "sha": "685f2a993422decbcad4ed81d9cbfef02d4d6a94",
+  "base_sha": "d6fd23a353a6cd022b52a541ae6167c0ef5eb0be",
+  "designs": [
+    {
+      "id": "concept-a-reborn",
+      "name": "Concept A, scaled quad tailsitter flying wing (D-182)",
+      "status": "designed",
+      "morphology": {
+        "lift": "flying-wing",
+        "vtol_method": "tailsitter",
+        "tail": "none",
+        "propulsion_count": 4
+      },
+      "accepted": false,
+      "mass_g": 1714.2400000000011,
+      "cg_mm": [
+        22.13,
+        -3.41,
+        7.31
+      ],
+      "glb": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.glb",
+      "scorecard": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.scorecard.json",
+      "rows": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.rows.json",
+      "mass": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.mass.json",
+      "parts": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.parts.json",
+      "tiers": {
+        "0": "PASS",
+        "1": "FAIL",
+        "2": "SKIP",
+        "3": "FAIL",
+        "4": "PASS",
+        "5": "PASS",
+        "6": "WARN",
+        "7": "FAIL",
+        "8": "FAIL",
+        "9": "SKIP"
+      },
+      "links": null,
+      "error": null,
+      "mechanisms": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.mechanisms.json",
+      "fea": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.fea.json",
+      "bom": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.bom.json",
+      "claims": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.claims.json",
+      "build": "branches/design-concept-a-reborn-prices-mass-d286/concept-a-reborn.build.json",
+      "ref": "design-concept-a-reborn-prices-mass-d286"
+    }
+  ]
+}

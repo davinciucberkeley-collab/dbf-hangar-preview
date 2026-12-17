@@ -1,0 +1,302 @@
+{
+  "allowable_mpa": 12.6,
+  "ultimate_factor": 1.5,
+  "parts": [
+    {
+      "part": "avn-001",
+      "description": "Avionics plate",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 2.535,
+        "safety_factor": 4.97
+      },
+      "error": null
+    },
+    {
+      "part": "avn-008",
+      "description": "Bay cover (D-198): 0.6 mm printed PETG hood over the FC stack, ESC and the phase-lead runs from the foam ditch to the ESC pads; notches for the sensor leads and the battery tail",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "cge-001",
+      "description": "Hub (printed PETG, D-202: 1.5 mm sleeves over s +-24 mm of both arm tubes, 38 x 20 x 20 mm centre block on the bridge axis, running aft to the tray face (no separate boss), 3 mm edge radii, junction fillets 2.0 mm (sleeve B / block) and 1.5 mm (sleeve A / block) as in the FEA (D-207; outer body is the OpenCASCADE mesh of hub_body.py), 2 strut sockets, tray flange; mass = drawn volume x 1.27)",
+      "status": "FAIL",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 34.439,
+        "safety_factor": 0.37
+      },
+      "error": null
+    },
+    {
+      "part": "cge-003-ll",
+      "description": "Motor cup (LL; QP-4 FIXES 5 -> 4 g, EST, +0.3 g lead collar and hole D-198)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.846,
+        "safety_factor": 14.9
+      },
+      "error": null
+    },
+    {
+      "part": "cge-003-lr",
+      "description": "Motor cup (LR; QP-4 FIXES 5 -> 4 g, EST, +0.3 g lead collar and hole D-198)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "thrust",
+        "stress_mpa": 0.703,
+        "safety_factor": 17.92
+      },
+      "error": null
+    },
+    {
+      "part": "cge-003-ul",
+      "description": "Motor cup (UL; QP-4 FIXES 5 -> 4 g, EST, +0.3 g lead collar and hole D-198)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 1.583,
+        "safety_factor": 7.96
+      },
+      "error": null
+    },
+    {
+      "part": "cge-003-ur",
+      "description": "Motor cup (UR; QP-4 FIXES 5 -> 4 g, EST, +0.3 g lead collar and hole D-198)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 1.14,
+        "safety_factor": 11.05
+      },
+      "error": null
+    },
+    {
+      "part": "cge-006",
+      "description": "Bridge saddle on spar",
+      "status": "FAIL",
+      "up_to_date": true,
+      "worst": {
+        "name": "thrust",
+        "stress_mpa": 17.446,
+        "safety_factor": 0.72
+      },
+      "error": null
+    },
+    {
+      "part": "cge-007-l",
+      "description": "Strut clamp on spar (L)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "thrust",
+        "stress_mpa": 12.564,
+        "safety_factor": 1.0
+      },
+      "error": null
+    },
+    {
+      "part": "cge-007-r",
+      "description": "Strut clamp on spar (R)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "thrust",
+        "stress_mpa": 11.711,
+        "safety_factor": 1.08
+      },
+      "error": null
+    },
+    {
+      "part": "cge-008",
+      "description": "Pack tray (66 x 109 mm plate, integral lips at the trim ends, lead notch; 4.0 g at 44 mm scaled by plate area + longer walls, EST)",
+      "status": "NOT CHECKED",
+      "up_to_date": true,
+      "worst": {
+        "name": "thrust",
+        "stress_mpa": 6.05,
+        "safety_factor": 2.08
+      },
+      "error": null
+    },
+    {
+      "part": "fin-003-l",
+      "description": "Fin root block (L)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.738,
+        "safety_factor": 17.08
+      },
+      "error": null
+    },
+    {
+      "part": "fin-003-r",
+      "description": "Fin root block (R)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.862,
+        "safety_factor": 14.62
+      },
+      "error": null
+    },
+    {
+      "part": "fin-005-l",
+      "description": "Rib saddle on spar (L)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.427,
+        "safety_factor": 29.54
+      },
+      "error": null
+    },
+    {
+      "part": "fin-005-r",
+      "description": "Rib saddle on spar (R)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.424,
+        "safety_factor": 29.7
+      },
+      "error": null
+    },
+    {
+      "part": "ger-001-ll",
+      "description": "Foot shoe (LL)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.115,
+        "safety_factor": 109.37
+      },
+      "error": null
+    },
+    {
+      "part": "ger-001-lr",
+      "description": "Foot shoe (LR)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.115,
+        "safety_factor": 109.5
+      },
+      "error": null
+    },
+    {
+      "part": "ger-001-ul",
+      "description": "Foot shoe (UL)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.13,
+        "safety_factor": 96.87
+      },
+      "error": null
+    },
+    {
+      "part": "ger-001-ur",
+      "description": "Foot shoe (UR)",
+      "status": "PASS",
+      "up_to_date": true,
+      "worst": {
+        "name": "landing",
+        "stress_mpa": 0.13,
+        "safety_factor": 97.0
+      },
+      "error": null
+    },
+    {
+      "part": "wng-003-c",
+      "description": "Spar plug (centre clamp)",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-004-l",
+      "description": "Spar plug (left strut clamp)",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-004-r",
+      "description": "Spar plug (right strut clamp)",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-005-l",
+      "description": "Spar plug (left rib clamp)",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-005-r",
+      "description": "Spar plug (right rib clamp)",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-008-ll",
+      "description": "Lens cap + stop bosses (L, lower skin): wall 0.6 mm, >= 0.5 mm clearance to the lead at the +-21 deg stop",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-008-lu",
+      "description": "Lens cap + stop bosses (L, upper skin): wall 0.6 mm, >= 0.5 mm clearance to the lead at the +-21 deg stop",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-008-rl",
+      "description": "Lens cap + stop bosses (R, lower skin): wall 0.6 mm, >= 0.5 mm clearance to the lead at the +-21 deg stop",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    },
+    {
+      "part": "wng-008-ru",
+      "description": "Lens cap + stop bosses (R, upper skin): wall 0.6 mm, >= 0.5 mm clearance to the lead at the +-21 deg stop",
+      "status": "SKIP",
+      "up_to_date": true,
+      "worst": null,
+      "error": null
+    }
+  ]
+}

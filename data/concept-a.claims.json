@@ -1,0 +1,1283 @@
+{
+  "design": "concept-a",
+  "claims": [
+    {
+      "id": "CL-A-MASS-PRED",
+      "title": "Predicted take-off mass (CAD basic x growth + overrun)",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "wng-002",
+        "pwr-001",
+        "cge-001",
+        "fin-001-r",
+        "fin-001-l"
+      ],
+      "value": 1.469758376,
+      "limit": {
+        "op": "<=",
+        "value": 1.47
+      },
+      "margin": 0.0001643700680272458,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "kg"
+    },
+    {
+      "id": "CL-A-CG",
+      "title": "CG aft of the leading edge, CAD as drawn",
+      "status": null,
+      "parts": [
+        "pwr-001",
+        "cge-008",
+        "wng-001",
+        "wng-002"
+      ],
+      "value": 21.368686971819926,
+      "limit": {
+        "op": ">=",
+        "value": 19.0
+      },
+      "margin": 0.12466773535894349,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "mm"
+    },
+    {
+      "id": "CL-A-CG-HI",
+      "title": "CG aft limit of the design band",
+      "status": null,
+      "parts": [
+        "pwr-001",
+        "cge-008"
+      ],
+      "value": 21.368686971819926,
+      "limit": {
+        "op": "<=",
+        "value": 26.0
+      },
+      "margin": 0.17812742416077207,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "mm"
+    },
+    {
+      "id": "CL-A-CG-TRIM-AFT",
+      "title": "CG at the aft end of the pack trim travel",
+      "status": null,
+      "parts": [
+        "pwr-001",
+        "cge-008"
+      ],
+      "value": 23.48926125475166,
+      "limit": {
+        "op": "<=",
+        "value": 28.5
+      },
+      "margin": 0.17581539457011716,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "mm"
+    },
+    {
+      "id": "CL-A-CG-TRIM-FWD",
+      "title": "CG at the forward end of the pack trim travel",
+      "status": null,
+      "parts": [
+        "pwr-001",
+        "cge-008"
+      ],
+      "value": 20.096342402060888,
+      "limit": {
+        "op": ">=",
+        "value": 19.0
+      },
+      "margin": 0.05770223168741514,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "mm"
+    },
+    {
+      "id": "CL-A-SM",
+      "title": "Static margin at the CAD CG",
+      "status": null,
+      "parts": [
+        "wng-001"
+      ],
+      "value": 7.890331848236766,
+      "limit": {
+        "op": ">=",
+        "value": 5.0
+      },
+      "margin": 0.5780663696473531,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "% chord"
+    },
+    {
+      "id": "CL-A-TW-FRESH-GATE",
+      "title": "Hover T/W fresh at the 1.47 kg gate (0.90 cap)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll",
+        "prp-002-ur",
+        "prp-002-ul",
+        "prp-002-lr",
+        "prp-002-ll"
+      ],
+      "value": 2.337818404831478,
+      "limit": {
+        "op": ">=",
+        "value": 2.0
+      },
+      "margin": 0.16890920241573903,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-TW-SAG-GATE",
+      "title": "Hover T/W sagged pack at the 1.47 kg gate (0.90 cap)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll",
+        "pwr-001"
+      ],
+      "value": 1.8480776731155204,
+      "limit": {
+        "op": ">=",
+        "value": 1.6
+      },
+      "margin": 0.1550485456972002,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-TW-FRESH-PRED",
+      "title": "Hover T/W fresh at the predicted mass (0.90 cap)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll"
+      ],
+      "value": 2.338202735374153,
+      "limit": {
+        "op": ">=",
+        "value": 2.0
+      },
+      "margin": 0.1691013676870765,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-TW-SAG-PRED",
+      "title": "Hover T/W sagged pack at the predicted mass (0.90 cap)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll",
+        "pwr-001"
+      ],
+      "value": 1.8483814917070525,
+      "limit": {
+        "op": ">=",
+        "value": 1.6
+      },
+      "margin": 0.15523843231690773,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-WINDOW-PRED",
+      "title": "Transition entry window at the predicted mass (0.90 cap)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll"
+      ],
+      "value": 5.294439363621859,
+      "limit": {
+        "op": ">=",
+        "value": 5.0
+      },
+      "margin": 0.05888787272437188,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "%"
+    },
+    {
+      "id": "CL-A-WINDOW-GATE",
+      "title": "Transition entry window at the 1.47 kg gate (0.90 cap)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll"
+      ],
+      "value": 5.286243188313403,
+      "limit": {
+        "op": ">=",
+        "value": 5.0
+      },
+      "margin": 0.05724863766268058,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "%"
+    },
+    {
+      "id": "CL-A-MOTOR-I",
+      "title": "One motor at the 0.90 spin cap, winding current",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll",
+        "prp-003"
+      ],
+      "value": 12.077257782615476,
+      "limit": {
+        "op": "<=",
+        "value": 13.0
+      },
+      "margin": 0.07098017056804032,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "A"
+    },
+    {
+      "id": "CL-A-ESC-I",
+      "title": "ESC channel and connector current required (1.25 x uncapped peak)",
+      "status": null,
+      "parts": [
+        "prp-003"
+      ],
+      "value": 17.83305726953393,
+      "limit": {
+        "op": "<=",
+        "value": 35.0
+      },
+      "margin": 0.4904840780133162,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "A"
+    },
+    {
+      "id": "CL-A-CRUISE-AVAIL",
+      "title": "Cruise time to BATT_LOW at the predicted mass",
+      "status": null,
+      "parts": [
+        "pwr-001",
+        "prp-003"
+      ],
+      "value": 252.86675757476178,
+      "limit": {
+        "op": ">=",
+        "value": 204.55636934924914
+      },
+      "margin": 0.23617151780314374,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "s"
+    },
+    {
+      "id": "CL-A-STALL",
+      "title": "1.3 x clean stall speed at the 1.47 kg gate",
+      "status": null,
+      "parts": [
+        "wng-001"
+      ],
+      "value": 15.687455613845213,
+      "limit": {
+        "op": "<=",
+        "value": 17
+      },
+      "margin": 0.07720849330322277,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-YAW-MODEL",
+      "title": "Hover yaw authority (model) at +-0.10 throttle",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll",
+        "cge-002-a",
+        "cge-002-b"
+      ],
+      "value": 0.363139266754344,
+      "limit": {
+        "op": ">=",
+        "value": 0.35
+      },
+      "margin": 0.037540762155268616,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "N m"
+    },
+    {
+      "id": "CL-A-WIND-LEAN",
+      "title": "Belly-on hover lean at 5 m/s (SITL max)",
+      "status": null,
+      "parts": [
+        "wng-001"
+      ],
+      "value": 31.5,
+      "limit": {
+        "op": "<=",
+        "value": 40.0
+      },
+      "margin": 0.2125,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "deg"
+    },
+    {
+      "id": "CL-A-WIND-OUTPUT",
+      "title": "Longest time any motor is at or above 0.85 output, 4 m/s turbulence hover (SITL, 1.47 kg gate, worst pack)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll"
+      ],
+      "value": 0.2,
+      "limit": {
+        "op": "<=",
+        "value": 0.5
+      },
+      "margin": 0.6,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "s"
+    },
+    {
+      "id": "CL-A-WIND-CAP",
+      "title": "Time any motor is at the 0.90 spin cap, 4 m/s turbulence hover (SITL, 1.47 kg gate, worst pack)",
+      "status": null,
+      "parts": [
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll"
+      ],
+      "value": 0.0,
+      "limit": {
+        "op": "<=",
+        "value": 0.0
+      },
+      "margin": 0.0,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "s"
+    },
+    {
+      "id": "CL-A-TIPOVER",
+      "title": "Static tip-over angle on the fin tips",
+      "status": null,
+      "parts": [
+        "ger-001-ur",
+        "ger-001-ul",
+        "ger-001-lr",
+        "ger-001-ll",
+        "fin-001-r",
+        "fin-001-l"
+      ],
+      "value": 33.2,
+      "limit": {
+        "op": ">=",
+        "value": 30.0
+      },
+      "margin": 0.10666666666666676,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "deg"
+    },
+    {
+      "id": "CL-A-ROLL-141",
+      "title": "Peak roll rate in SITL at cruise speed, 1.455 kg (D-195 target mass)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l"
+      ],
+      "value": 106.9,
+      "limit": {
+        "op": ">=",
+        "value": 90.0
+      },
+      "margin": 0.18777777777777785,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "deg/s"
+    },
+    {
+      "id": "CL-A-ROLL-GATE",
+      "title": "Peak roll rate in SITL at cruise speed, 1.47 kg (the gate)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l"
+      ],
+      "value": 106.4,
+      "limit": {
+        "op": ">=",
+        "value": 90.0
+      },
+      "margin": 0.18222222222222229,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "deg/s"
+    },
+    {
+      "id": "CL-A-PITCH-USE",
+      "title": "Elevon use in transition (share of the 20 deg stop)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l"
+      ],
+      "value": 0.575,
+      "limit": {
+        "op": "<=",
+        "value": 0.6
+      },
+      "margin": 0.041666666666666706,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-FLUTTER-ELEVON-NOM",
+      "title": "Elevon flutter onset with the hinge damper, nominal 25 C (lowest of kd / nom / hi)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l",
+        "wng-007-r",
+        "wng-007-l",
+        "wng-009-r",
+        "wng-009-l",
+        "wng-010-r",
+        "wng-010-l"
+      ],
+      "value": 41.0,
+      "limit": {
+        "op": ">=",
+        "value": 28.799999999999997
+      },
+      "margin": 0.42361111111111127,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-FLUTTER-ELEVON-HOT",
+      "title": "Elevon flutter onset with the hinge damper, hot 50 C (lowest of kd / nom / hi)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l",
+        "wng-007-r",
+        "wng-007-l",
+        "wng-009-r",
+        "wng-009-l",
+        "wng-010-r",
+        "wng-010-l"
+      ],
+      "value": 37.5,
+      "limit": {
+        "op": ">=",
+        "value": 28.799999999999997
+      },
+      "margin": 0.3020833333333335,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-FLUTTER-ELEVON-COLD",
+      "title": "Elevon flutter onset with the hinge damper, cold 0 C (lowest of kd / nom / hi)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l",
+        "wng-007-r",
+        "wng-007-l",
+        "wng-009-r",
+        "wng-009-l",
+        "wng-010-r",
+        "wng-010-l"
+      ],
+      "value": 44.0,
+      "limit": {
+        "op": ">=",
+        "value": 28.799999999999997
+      },
+      "margin": 0.5277777777777779,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-FLUTTER-HALF",
+      "title": "Elevon flutter onset with a half-filled (leaking) damper, kd corner",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l",
+        "wng-007-r",
+        "wng-007-l",
+        "wng-009-r",
+        "wng-009-l",
+        "wng-010-r",
+        "wng-010-l"
+      ],
+      "value": 31.5,
+      "limit": null,
+      "margin": null,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-FLUTTER-WING",
+      "title": "Wing bending-torsion flutter speed, lowest case (fins off, kd corner)",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "wng-002",
+        "fin-001-r",
+        "fin-001-l"
+      ],
+      "value": 33.7,
+      "limit": {
+        "op": ">=",
+        "value": 28.799999999999997
+      },
+      "margin": 0.1701388888888891,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-DIVERGENCE",
+      "title": "Torsional divergence speed (kd corner, EA 0.10 c aft)",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "wng-002"
+      ],
+      "value": 128.0,
+      "limit": {
+        "op": ">=",
+        "value": 28.799999999999997
+      },
+      "margin": 3.444444444444445,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-REVERSAL",
+      "title": "Control reversal speed, 3-D lift basis (kd corner)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l"
+      ],
+      "value": 37.0,
+      "limit": {
+        "op": ">=",
+        "value": 28.799999999999997
+      },
+      "margin": 0.2847222222222224,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s"
+    },
+    {
+      "id": "CL-A-GUST-N",
+      "title": "Gust load factor at VD 24 (U 4 m/s)",
+      "status": null,
+      "parts": [
+        "wng-002"
+      ],
+      "value": 3.01,
+      "limit": {
+        "op": "<=",
+        "value": 3.4
+      },
+      "margin": 0.11470588235294121,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "g"
+    },
+    {
+      "id": "CL-A-MS-SPAR",
+      "title": "Spar 12x10 root bending, MS at 1.5 x n 3.4",
+      "status": null,
+      "parts": [
+        "wng-002"
+      ],
+      "value": 2.73,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 2.73,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-BOND",
+      "title": "Rib saddle on the spar (thinnest bond), MS",
+      "status": null,
+      "parts": [
+        "fin-005-r",
+        "fin-005-l",
+        "wng-002"
+      ],
+      "value": 0.34,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.34,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-ARM",
+      "title": "Motor arm 12x10 under a 30 N prop strike, MS",
+      "status": null,
+      "parts": [
+        "cge-002-a",
+        "cge-002-b"
+      ],
+      "value": 1.41,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 1.41,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-ARM-SOCKET",
+      "title": "Motor arm in its socket, strike couple, MS",
+      "status": null,
+      "parts": [
+        "cge-002-a",
+        "cge-002-b",
+        "cge-001"
+      ],
+      "value": 0.48,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.48,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-CUP-HEADPULL",
+      "title": "Motor cup head pull-through (PETG) at the 0.90 cap thrust + 1P, MS",
+      "status": null,
+      "parts": [
+        "cge-003-ur",
+        "cge-003-ul",
+        "cge-003-lr",
+        "cge-003-ll"
+      ],
+      "value": 14.82,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 14.82,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-CUP-STRIKE",
+      "title": "Motor cup head pull-through under the 30 N transverse prop strike, MS",
+      "status": null,
+      "parts": [
+        "cge-003-ur",
+        "cge-003-ul",
+        "cge-003-lr",
+        "cge-003-ll"
+      ],
+      "value": 1.55,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 1.55,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-CUP-PLATE",
+      "title": "Motor cup plate bending past the sleeve end under the strike, MS",
+      "status": null,
+      "parts": [
+        "cge-003-ur",
+        "cge-003-ul",
+        "cge-003-lr",
+        "cge-003-ll"
+      ],
+      "value": 0.49,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.49,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-CUP-HOLE",
+      "title": "Motor cup screw-hole bearing under a blade-stop torque, MS",
+      "status": null,
+      "parts": [
+        "cge-003-ur",
+        "cge-003-ul",
+        "cge-003-lr",
+        "cge-003-ll"
+      ],
+      "value": 0.39,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.39,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-CUP-BOND",
+      "title": "Motor cup to arm bond under strike torsion + torque, MS",
+      "status": null,
+      "parts": [
+        "cge-003-ur",
+        "cge-003-ul",
+        "cge-003-lr",
+        "cge-003-ll",
+        "cge-002-a",
+        "cge-002-b"
+      ],
+      "value": 1.88,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 1.88,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-ARM-BLADE",
+      "title": "Motor arm 12x10 root bending with the blade-offset strike lever, MS",
+      "status": null,
+      "parts": [
+        "cge-002-a",
+        "cge-002-b"
+      ],
+      "value": 0.82,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.82,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-FATIGUE-HUBWALL",
+      "title": "Hub arm-socket wall, 2000 cycles to the cap thrust, MS",
+      "status": null,
+      "parts": [
+        "cge-001"
+      ],
+      "value": 1.17,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 1.17,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-FATIGUE-ARM",
+      "title": "Arm tube bending amplitude at 4e6 cycles of 1P, MS",
+      "status": null,
+      "parts": [
+        "cge-002-a",
+        "cge-002-b"
+      ],
+      "value": 15.32,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 15.32,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-RIB",
+      "title": "Fin rib 14x12 torsion under one foot load, MS",
+      "status": null,
+      "parts": [
+        "fin-002-r",
+        "fin-002-l"
+      ],
+      "value": 0.6,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.6,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-FIN",
+      "title": "Fin tube 16x14 in-plane bending at the foot load, MS",
+      "status": null,
+      "parts": [
+        "fin-001-r",
+        "fin-001-l"
+      ],
+      "value": 3.44,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 3.44,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-MS-PACK-CRASH",
+      "title": "Bridge under pack + hub at the 12 g crash, MS (pack retention)",
+      "status": null,
+      "parts": [
+        "cge-004",
+        "cge-008",
+        "pwr-001"
+      ],
+      "value": 2.87,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 2.87,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-BRIDGE-TORSION-F2",
+      "title": "Bridge 16x14 torsion shear, F2 motor fault at the CFRP factor (bridge alone)",
+      "status": null,
+      "parts": [
+        "cge-004",
+        "cge-001",
+        "cge-006"
+      ],
+      "value": 22.650142768377208,
+      "limit": {
+        "op": "<=",
+        "value": 30.0
+      },
+      "margin": 0.24499524105409307,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "MPa"
+    },
+    {
+      "id": "CL-A-BRIDGE-TORSION-S2",
+      "title": "Bridge 16x14 torsion shear, 30 N prop strike in the disc plane (factor 1.0, bridge alone)",
+      "status": null,
+      "parts": [
+        "cge-004",
+        "cge-001",
+        "cge-006"
+      ],
+      "value": 23.827232070206115,
+      "limit": {
+        "op": "<=",
+        "value": 30.0
+      },
+      "margin": 0.2057589309931295,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "MPa"
+    },
+    {
+      "id": "CL-A-LANDING-STROKE",
+      "title": "Landing crush stroke at 1.2 m/s on the fin-tip feet",
+      "status": null,
+      "parts": [
+        "ger-001-ur",
+        "ger-001-ul",
+        "ger-001-lr",
+        "ger-001-ll",
+        "ger-002-ur",
+        "ger-002-ul",
+        "ger-002-lr",
+        "ger-002-ll"
+      ],
+      "value": 15.2,
+      "limit": {
+        "op": "<=",
+        "value": 20.0
+      },
+      "margin": 0.24000000000000005,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "mm"
+    },
+    {
+      "id": "CL-A-FOAM-SPAR-BOND",
+      "title": "Foam shear around the spar, bond over |y| <= 0.20 m (FIXES2 rule), MS at 103 kPa basis",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "wng-002"
+      ],
+      "value": 0.48,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.48,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-FOAM-FIN-SLOT",
+      "title": "Foam bearing at the fin slot, MS at 103 kPa",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "fin-003-r",
+        "fin-003-l"
+      ],
+      "value": 0.81,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.81,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-FOAM-TRAY",
+      "title": "Pack tray on the LE slot floor, 12 g crash, quarter floor carrying, MS at 103 kPa",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "cge-008",
+        "pwr-001"
+      ],
+      "value": 0.36,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.36,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-FOAM-SERVO",
+      "title": "Servo stalled into the stop, epoxy on four pocket walls, MS (shear)",
+      "status": null,
+      "parts": [
+        "wng-001",
+        "mec-001-r",
+        "mec-001-l"
+      ],
+      "value": 0.73,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.73,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-FOAM-CAP-PEEL",
+      "title": "Stop reaction peeling a lens cap off the tape skin, MS on the foam (tension)",
+      "status": null,
+      "parts": [
+        "wng-008-ru",
+        "wng-008-rl",
+        "wng-008-lu",
+        "wng-008-ll"
+      ],
+      "value": 0.37,
+      "limit": {
+        "op": ">=",
+        "value": 0.0
+      },
+      "margin": 0.37,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-VIB-LOW",
+      "title": "Highest strongly coupled mode below the rotor bands (hi corner)",
+      "status": null,
+      "parts": [
+        "cge-002-a",
+        "cge-002-b",
+        "cge-004",
+        "wng-002"
+      ],
+      "value": 77.0,
+      "limit": {
+        "op": "<=",
+        "value": 83.58333333333333
+      },
+      "margin": 0.07876370887337981,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "Hz"
+    },
+    {
+      "id": "CL-A-VIB-HIGH",
+      "title": "Lowest strongly coupled mode above the rotor bands (kd corner, fin f1)",
+      "status": null,
+      "parts": [
+        "fin-001-r",
+        "fin-001-l"
+      ],
+      "value": 432.0,
+      "limit": {
+        "op": ">=",
+        "value": 303.59999999999997
+      },
+      "margin": 0.4229249011857709,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "Hz"
+    },
+    {
+      "id": "CL-A-VIB-FC",
+      "title": "Flight-controller vibration, worst of the forced-response sweep",
+      "status": null,
+      "parts": [
+        "avn-002",
+        "avn-001",
+        "avn-007"
+      ],
+      "value": 27.1,
+      "limit": {
+        "op": "<=",
+        "value": 30.0
+      },
+      "margin": 0.09666666666666662,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "m/s2"
+    },
+    {
+      "id": "CL-A-VIB-GM",
+      "title": "Rate-loop gain margin, minimum over axes and corners (nominal modes)",
+      "status": null,
+      "parts": [
+        "avn-002",
+        "cge-004",
+        "cge-002-a"
+      ],
+      "value": 2.19,
+      "limit": {
+        "op": ">=",
+        "value": 2.0
+      },
+      "margin": 0.09499999999999997,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-VIB-GM-SHIFT",
+      "title": "Rate-loop gain margin with the cage modes shifted +-20 %",
+      "status": null,
+      "parts": [
+        "avn-002",
+        "cge-004",
+        "cge-002-a"
+      ],
+      "value": 2.16,
+      "limit": {
+        "op": ">=",
+        "value": 2.0
+      },
+      "margin": 0.08000000000000007,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-SERVO-FACTOR",
+      "title": "Servo torque factor at 7.2 V, 25 C (ES3054HV)",
+      "status": null,
+      "parts": [
+        "mec-001-r",
+        "mec-001-l",
+        "mec-002-r",
+        "mec-002-l",
+        "mec-004-r",
+        "mec-004-l"
+      ],
+      "value": 1.555947481873408,
+      "limit": {
+        "op": ">=",
+        "value": 1.5
+      },
+      "margin": 0.03729832124893869,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-SERVO-COLD",
+      "title": "Servo torque factor at 7.2 V, damper at 0 C, real arm ratio",
+      "status": null,
+      "parts": [
+        "mec-001-r",
+        "mec-001-l",
+        "mec-002-r",
+        "mec-002-l",
+        "mec-004-r",
+        "mec-004-l"
+      ],
+      "value": 1.5815267741337782,
+      "limit": {
+        "op": ">=",
+        "value": 1.5
+      },
+      "margin": 0.05435118275585212,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-SERVO-RATIO",
+      "title": "Servo stall torque over the hinge moment at VD (A-P11 wording)",
+      "status": null,
+      "parts": [
+        "mec-001-r",
+        "mec-001-l",
+        "mec-002-r",
+        "mec-002-l",
+        "mec-004-r",
+        "mec-004-l"
+      ],
+      "value": 2.6291390728476824,
+      "limit": {
+        "op": ">=",
+        "value": 1.5
+      },
+      "margin": 0.7527593818984549,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-COLL-COUNT",
+      "title": "Part overlaps deeper than the tolerance (neutral, +-20, +-21 deg)",
+      "status": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l",
+        "wng-008-ru",
+        "wng-008-rl",
+        "wng-008-lu",
+        "wng-008-ll"
+      ],
+      "value": 0,
+      "limit": {
+        "op": "<=",
+        "value": 0
+      },
+      "margin": 0.0,
+      "margin_abs": true,
+      "computed_status": "PASS",
+      "unit": "-"
+    },
+    {
+      "id": "CL-A-COLL-DEPTH",
+      "title": "Deepest part overlap at any reachable pose",
+      "status": null,
+      "parts": [
+        "wng-007-r",
+        "wng-007-l",
+        "wng-008-ru",
+        "wng-008-lu",
+        "hwc-001",
+        "hwc-003"
+      ],
+      "value": 0.042,
+      "limit": {
+        "op": "<=",
+        "value": 0.05
+      },
+      "margin": 0.16,
+      "margin_abs": false,
+      "computed_status": "PASS",
+      "unit": "mm"
+    }
+  ]
+}

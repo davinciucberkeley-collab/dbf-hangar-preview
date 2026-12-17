@@ -1,0 +1,548 @@
+{
+  "design": "concept-a",
+  "stages": [
+    {
+      "step": 1,
+      "id": "A1",
+      "title": "Wing core on the bench (lower surface up)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-001"
+      ]
+    },
+    {
+      "step": 2,
+      "id": "A2",
+      "title": "Spar through the core bore from the right tip",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-002"
+      ]
+    },
+    {
+      "step": 3,
+      "id": "A3",
+      "title": "Centre plug up the bore",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-003-c"
+      ]
+    },
+    {
+      "step": 4,
+      "id": "A4",
+      "title": "Right plugs up the bore",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-004-r",
+        "wng-005-r"
+      ]
+    },
+    {
+      "step": 5,
+      "id": "A5",
+      "title": "Left plugs up the bore from the left tip",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-004-l",
+        "wng-005-l"
+      ]
+    },
+    {
+      "step": 6,
+      "id": "B1",
+      "title": "Cage unit (hub, arms, cups, bridge, struts, saddle, clips, motors, props) built on the bench, docked from below: clips snap on the spar; before this step, B0a: Bench: cut the two arm tubes (552.4 mm of 12x10), the bridge (108 mm, D-206, from the 16x14 fin-tube offcut) and the two struts (286.2 mm of 6x4.5) from the carbon stock; sand the ends square; before this step, B0k: THREAD (bench, before the motors go on the cups): feed the three 20 AWG leads of each motor (400 mm stock + extension, EST) from the cup side through the 4.8 mm lead hole, the collar and the tube bore to the 4.8 mm exit hole at s +-18 mm; the free ends are laid flat along the tube until the hub conduits are on (B2b1-B2b4); then screw the motors on (B1)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "cge-001",
+        "cge-004",
+        "cge-006",
+        "cge-002-a",
+        "cge-002-b",
+        "cge-003-ur",
+        "cge-003-ul",
+        "cge-003-lr",
+        "cge-003-ll",
+        "cge-009-ur",
+        "cge-009-ul",
+        "cge-009-lr",
+        "cge-009-ll",
+        "cge-010-ur",
+        "cge-010-ul",
+        "cge-010-lr",
+        "cge-010-ll",
+        "cge-010-c",
+        "cge-005-r",
+        "cge-005-l",
+        "cge-007-r",
+        "cge-007-l",
+        "prp-001-ur",
+        "prp-001-ul",
+        "prp-001-lr",
+        "prp-001-ll",
+        "prp-004-ur",
+        "prp-004-ul",
+        "prp-004-lr",
+        "prp-004-ll",
+        "prp-002-ur",
+        "prp-002-ul",
+        "prp-002-lr",
+        "prp-002-ll",
+        "prp-005-ur",
+        "prp-005-ul",
+        "prp-005-lr",
+        "prp-005-ll"
+      ]
+    },
+    {
+      "step": 7,
+      "id": "B2",
+      "title": "Rib saddles snap on the spar from below",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-005-r",
+        "fin-005-l"
+      ]
+    },
+    {
+      "step": 8,
+      "id": "B2a",
+      "title": "D-199: phase-lead raceways R and L lowered from above into their foam grooves (through the slots in the hub pad flange), before the tray",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hrn-003-r",
+        "hrn-003-l"
+      ]
+    },
+    {
+      "step": 9,
+      "id": "B2b1",
+      "title": "D-202: hub conduit UR lowered onto its sleeve and the raceway window (along the tube t axis, toward the tube)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hrn-004-ur"
+      ]
+    },
+    {
+      "step": 10,
+      "id": "B2b2",
+      "title": "D-202: hub conduit UL lowered onto its sleeve and the raceway window",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hrn-004-ul"
+      ]
+    },
+    {
+      "step": 11,
+      "id": "B2b3",
+      "title": "D-202: hub conduit LR raised onto its sleeve and the raceway window (from below)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hrn-004-lr"
+      ]
+    },
+    {
+      "step": 12,
+      "id": "B2b4",
+      "title": "D-202: hub conduit LL raised onto its sleeve and the raceway window (from below)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hrn-004-ll"
+      ]
+    },
+    {
+      "step": 13,
+      "id": "B3",
+      "title": "Pack tray lowered from above into the core tray slot, bonded to the hub aft face; before this step, B2c: THREAD: feed the free ends of the 12 phase strands (B0) through their hub conduit, the raceway and the foam ditch (fish thread from the ditch end); the free ends stay out at x 29 mm for the ESC pads",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "cge-008"
+      ]
+    },
+    {
+      "step": 14,
+      "id": "B4",
+      "title": "Hinge damper units (stator with rotor in its annulus, silicone fluid filled) into the core notches at the elevon tips from aft, before the ribs; the notch is open aft",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-009-r",
+        "wng-010-r",
+        "wng-009-l",
+        "wng-010-l"
+      ]
+    },
+    {
+      "step": 15,
+      "id": "C1",
+      "title": "Ribs in from aft into the saddle sockets",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-002-r",
+        "fin-002-l"
+      ]
+    },
+    {
+      "step": 16,
+      "id": "C1a",
+      "title": "Rib fairings (upper blisters over the rib where it leaves the skin) lowered onto the skin from above, bonded",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-006-r",
+        "fin-006-l"
+      ]
+    },
+    {
+      "step": 17,
+      "id": "C2",
+      "title": "Elevons with their balance horns on from aft (horn and lead enter the core pocket; tape hinge after)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-006-r",
+        "wng-006-l",
+        "wng-007-r",
+        "wng-007-l"
+      ]
+    },
+    {
+      "step": 18,
+      "id": "C2a",
+      "title": "Upper lens caps (with stop bosses) lowered onto the skin over the strip windows, bonded",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-008-ru",
+        "wng-008-lu"
+      ]
+    },
+    {
+      "step": 19,
+      "id": "C2b",
+      "title": "Lower lens caps (with stop bosses) raised onto the skin, bonded",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "wng-008-rl",
+        "wng-008-ll"
+      ]
+    },
+    {
+      "step": 20,
+      "id": "C3",
+      "title": "Fairing, right, from outboard",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-004-r"
+      ]
+    },
+    {
+      "step": 21,
+      "id": "C4",
+      "title": "Fairing, left, from outboard",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-004-l"
+      ]
+    },
+    {
+      "step": 22,
+      "id": "C5",
+      "title": "Root blocks onto the rib ends from aft",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-003-r",
+        "fin-003-l"
+      ]
+    },
+    {
+      "step": 23,
+      "id": "C6",
+      "title": "Fin tubes down through the blocks",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "fin-001-r",
+        "fin-001-l"
+      ]
+    },
+    {
+      "step": 24,
+      "id": "C7",
+      "title": "Upper shoes on the tube ends",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "ger-001-ur",
+        "ger-001-ul"
+      ]
+    },
+    {
+      "step": 25,
+      "id": "C8",
+      "title": "Lower shoes on the tube ends",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "ger-001-lr",
+        "ger-001-ll"
+      ]
+    },
+    {
+      "step": 26,
+      "id": "C9",
+      "title": "Foot pads on the shoe plates",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "ger-002-ur",
+        "ger-002-ul",
+        "ger-002-lr",
+        "ger-002-ll"
+      ]
+    },
+    {
+      "step": 27,
+      "id": "D1",
+      "title": "Servos into their pockets",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "mec-001-r",
+        "mec-001-l"
+      ]
+    },
+    {
+      "step": 28,
+      "id": "D2",
+      "title": "Servo arms on the splines",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "mec-002-r",
+        "mec-002-l"
+      ]
+    },
+    {
+      "step": 29,
+      "id": "D2a",
+      "title": "Arm screws M2x6 into the servo output shafts",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hwc-002-r",
+        "hwc-002-l"
+      ]
+    },
+    {
+      "step": 30,
+      "id": "D3",
+      "title": "Horns on the elevons",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "mec-004-r",
+        "mec-004-l"
+      ]
+    },
+    {
+      "step": 31,
+      "id": "D4",
+      "title": "Pushrods into arm hole (Z-bend) and over the horn blade (clevis cheeks straddle it; pin follows in D5)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "mec-003-r",
+        "mec-003-l"
+      ]
+    },
+    {
+      "step": 32,
+      "id": "D5",
+      "title": "Clevis pin R pressed in along y through the cheeks and the horn hole (from outboard)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "mec-005-r"
+      ]
+    },
+    {
+      "step": 33,
+      "id": "D5b",
+      "title": "Clevis pin L pressed in along y (from outboard)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "mec-005-l"
+      ]
+    },
+    {
+      "step": 34,
+      "id": "E1",
+      "title": "Pitot into its groove from the front (left wing, y -420; its attachment block runs in the nose channel)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "avn-006"
+      ]
+    },
+    {
+      "step": 35,
+      "id": "E2",
+      "title": "Avionics plate on the skin with its four M2 thin nuts already seated in the hex pockets; before this step, D0: THREAD: each servo 3-wire lead is fed from the servo pocket along its foam groove (3 mm under the skin, aft of the spar) to the slit at x 83 mm / |y| 24 mm with a fish wire; the free end stays out of the slit for the FC pads",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "avn-001",
+        "hwc-003"
+      ]
+    },
+    {
+      "step": 36,
+      "id": "E3",
+      "title": "ESC, foam-tape pads (hard mount), FC on the pads, RX, GPS on the plate; airspeed board into its pocket in the left wing tip",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "prp-003",
+        "avn-007",
+        "avn-002",
+        "avn-003",
+        "avn-004",
+        "avn-005"
+      ]
+    },
+    {
+      "step": 37,
+      "id": "E3a",
+      "title": "Four M2 x 25 screws down through the FC stack into the nuts",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hwc-001"
+      ]
+    },
+    {
+      "step": 38,
+      "id": "E3d",
+      "title": "Pitot lines (FLEXIBLE silicone: no rigid insertion path, so this step checks the fitted position only, travel 0): each 39 mm line pushed on its probe barb, laid in the pocket over the spar and pushed on its board port; pocket taped",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "avn-009-t",
+        "avn-009-s"
+      ]
+    },
+    {
+      "step": 39,
+      "id": "E3c",
+      "title": "Anti-slip pad stuck on the tray floor; before this step, E3b: LAY: solder the ESC signal ribbon to the FC, the servo leads to the FC pads S5 / S6, the RX CRSF lead, the GPS and airspeed leads (JST plugs on the sensor boards)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "pwr-003"
+      ]
+    },
+    {
+      "step": 40,
+      "id": "E4",
+      "title": "Pack into the tray",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "pwr-001"
+      ]
+    },
+    {
+      "step": 41,
+      "id": "E4a",
+      "title": "XT60 female with its tail mated to the pack lead XT60 male (plugs on from aft, taped on the skin; tail soldered to the ESC pads after)",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "hrn-002"
+      ]
+    },
+    {
+      "step": 42,
+      "id": "E5",
+      "title": "Pack strap threaded under the bridge tube and closed over the pack (FLEXIBLE: no rigid insertion path exists, so this step checks the fitted position only, travel 0; the threading is by hand); before this step, E4b: LAY: mate the pack XT60 male to the XT60 female (E4a) (done in E4a); the vendor pack power leads (E-HRN-13) and balance lead (E-HRN-14) come on the pack and are taped to the skin along their route, the balance plug on the pack top",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "pwr-002"
+      ]
+    },
+    {
+      "step": 43,
+      "id": "E7",
+      "title": "Bay cover lowered over the FC stack and ESC onto the plate (the sensor leads and the battery tail drop into the roof-open notches; the phase bundles are already inside), foam tape + two ties; before this step, E6: LAY: solder the battery tail to the ESC BAT pads and the 4 x 3 phase leads (free ends from B0 / B2c: out of the foam ditch, up to z 16, over the plate beside the FC, up to z 28 under the cover roof) to the ESC motor pads; heat-shrink",
+      "line": null,
+      "check": null,
+      "tool": null,
+      "parts": [
+        "avn-008"
+      ]
+    }
+  ]
+}

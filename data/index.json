@@ -1,0 +1,6605 @@
+{
+  "designs": [
+    {
+      "id": "c172-rc",
+      "name": "Cessna 172 Skyhawk, 1:10 RC scale model",
+      "status": "concept",
+      "morphology": {
+        "lift": "fixed-wing",
+        "vtol_method": "none",
+        "tail": "conventional",
+        "propulsion_count": 1
+      },
+      "accepted": false,
+      "mass_g": 627.1812517474236,
+      "cg_mm": [
+        256.16,
+        -0.01,
+        -24.49
+      ],
+      "glb": "c172-rc.glb",
+      "scorecard": "c172-rc.scorecard.json",
+      "rows": "c172-rc.rows.json",
+      "mass": "c172-rc.mass.json",
+      "parts": "c172-rc.parts.json",
+      "tiers": {
+        "0": "PASS",
+        "1": "SKIP",
+        "2": "SKIP",
+        "3": "SKIP",
+        "4": "PASS",
+        "5": "PASS",
+        "6": "PASS",
+        "7": "SKIP",
+        "8": "FAIL"
+      },
+      "links": null,
+      "error": null,
+      "mechanisms": "c172-rc.mechanisms.json",
+      "fea": "c172-rc.fea.json",
+      "bom": "c172-rc.bom.json",
+      "claims": null,
+      "build": null
+    },
+    {
+      "id": "concept-a",
+      "name": "Concept A, scaled quad tailsitter flying wing (D-182)",
+      "status": "designed",
+      "morphology": {
+        "lift": "flying-wing",
+        "vtol_method": "tailsitter",
+        "tail": "none",
+        "propulsion_count": 4
+      },
+      "accepted": false,
+      "mass_g": 1273.2399999999993,
+      "cg_mm": [
+        21.34,
+        -1.9,
+        6.62
+      ],
+      "glb": "concept-a.glb",
+      "scorecard": "concept-a.scorecard.json",
+      "rows": "concept-a.rows.json",
+      "mass": "concept-a.mass.json",
+      "parts": "concept-a.parts.json",
+      "tiers": {
+        "0": "PASS",
+        "1": "SKIP",
+        "2": "FAIL",
+        "3": "FAIL",
+        "4": "PASS",
+        "5": "PASS",
+        "6": "WARN",
+        "7": "FAIL",
+        "8": "FAIL",
+        "9": "PASS"
+      },
+      "links": null,
+      "error": null,
+      "mechanisms": "concept-a.mechanisms.json",
+      "fea": "concept-a.fea.json",
+      "bom": "concept-a.bom.json",
+      "claims": "concept-a.claims.json",
+      "build": "concept-a.build.json"
+    },
+    {
+      "id": "concept-a-reborn",
+      "name": "Concept A, scaled quad tailsitter flying wing (D-182)",
+      "status": "designed",
+      "morphology": {
+        "lift": "flying-wing",
+        "vtol_method": "tailsitter",
+        "tail": "none",
+        "propulsion_count": 4
+      },
+      "accepted": false,
+      "mass_g": 1714.2400000000011,
+      "cg_mm": [
+        22.13,
+        -3.41,
+        7.31
+      ],
+      "glb": "concept-a-reborn.glb",
+      "scorecard": "concept-a-reborn.scorecard.json",
+      "rows": "concept-a-reborn.rows.json",
+      "mass": "concept-a-reborn.mass.json",
+      "parts": "concept-a-reborn.parts.json",
+      "tiers": {
+        "0": "PASS",
+        "1": "FAIL",
+        "2": "SKIP",
+        "3": "FAIL",
+        "4": "PASS",
+        "5": "PASS",
+        "6": "WARN",
+        "7": "FAIL",
+        "8": "FAIL",
+        "9": "SKIP"
+      },
+      "links": null,
+      "error": null,
+      "mechanisms": "concept-a-reborn.mechanisms.json",
+      "fea": "concept-a-reborn.fea.json",
+      "bom": "concept-a-reborn.bom.json",
+      "claims": "concept-a-reborn.claims.json",
+      "build": "concept-a-reborn.build.json"
+    }
+  ],
+  "version": 2,
+  "generated_at": "2026-12-17T16:59:02+00:00",
+  "scorecards": {
+    "c172-rc": "c172-rc.scorecard.json",
+    "concept-a": "concept-a.scorecard.json",
+    "concept-a-reborn": "concept-a-reborn.scorecard.json"
+  },
+  "mechanisms": {
+    "c172-rc": "c172-rc.mechanisms.json",
+    "concept-a": "concept-a.mechanisms.json",
+    "concept-a-reborn": "concept-a-reborn.mechanisms.json"
+  },
+  "ledger": [
+    {
+      "id": "R1",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "A consistent file format for a plane (\"schema\"): if Tristan submits a plane to the system Dillon wor",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R2",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "CLI **and** MCP so different agents interface with one app; `plane add \u2026` instead of agents editing ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R3",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "API \u2192 CLI on top \u2192 simple natural-language layer on top of that (skills)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R4",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Separate operations and data from code; don't edit code every time you run a simulation; saves token",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R5",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Bring in new plane designs without changing design-software code (\"put a window in, don't remove bri",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R6",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Lots of new things, **no new interfaces**; you have ~15, need ~3; one interface, different modes, on",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R7",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Stretch: every team task doable via CLI without editing code: sending designs, updating morphologica",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R8",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "CLI lets Claude test a design, change one parameter, re-test, see how it evolves, iterate fast",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R9",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "OpenCAE behind a CLI: can an agent run a full simulation + design iteration without editing or crawl",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R10",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Success conditions close to the real goal, hard enough Claude can't meet them unless it works: full ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R11",
+      "kind": "ruling",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Rigid-body physics (frictionless first) to check mechanisms: motor motions, flap movements, \"if you ",
+      "due": "",
+      "decided_in": "D43 (open: interactive drag deferred to v1.1)"
+    },
+    {
+      "id": "R12",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Gates: transport by car (the box), no exposed wires and rules for how wiring works",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R13",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Database of plane guidelines and standards every design is evaluated against; manufacturing methods;",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R14",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "BOM: verify parts are real (Amazon blocks agents \u2192 use Claude in Chrome)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R15",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Claude adds, rarely subtracts; fixes must consider add / subtract / modify / adjust and not add unle",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R16",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Iterative research at every step: \"wing too heavy \u2192 research how others fixed it without adding part",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R17",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Hardest goal first: working, non-placeholder mechanisms before weight",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R18",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Agent roles by **type and level** of work, not domain; Haiku builds, Sonnet for hard; tactician Sonn",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R19",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Embed rules in the system: hook on agent launch asking \"did you follow the rules\", role must be pick",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R20",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Every prompt logged; agent may not stop until each prompt is marked addressed; compaction re-loads t",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R21",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Hourly \"get it together\" audit (cheap Haiku): rules broken, stuck agent, plan drift; a fix that fail",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R22",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Plan before executing (scheme): max effort for planning, waves by dependency, units \u2248 one PR each, o",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R23",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Pointer files: AGENTS/CLAUDE",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R24",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Team harness repo + install script so every teammate's Claude gets the same roles",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R25",
+      "kind": "ruling",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Multiple PRs on the same plane from different people/agents; Dillon picks which to merge",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R26",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Weekly updates: one artifact/page with each person's thing and link, sent before the meeting; drafte",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R27",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Before each meeting, list every task/idea from transcripts and compare with what repos have; beware ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R28",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "One link for all the team's stuff; local copies push to the shared online version",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R29",
+      "kind": "ruling",
+      "status": "superseded",
+      "owner": "",
+      "summary": "Connect DaVinci API to Claude; do a full build in DaVinci",
+      "due": "",
+      "decided_in": "D3"
+    },
+    {
+      "id": "R30",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Skill-making skill: research \u2192 recon \u2192 synthesize best of existing skills \u2192 de-bloat pass; every ana",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R31",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Animate every step of manufacturing assembly; if Claude can't animate it, something is broken (self-",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R32",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Benchmarks: could we make a plane benchmark?",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R33",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Agents are good at making things faster: e",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R34",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Use superpowers when building software like OpenCAE",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R35",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Standardize `standards/agents",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R36",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Finish CLI + plane format; CLI is for Claude, not humans",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R37",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Surrogate models matter for families (tens\u2013hundreds of variants), not one",
+      "due": "",
+      "decided_in": "plans/2026-11-20-standardization.md section 8 (Not doing, v1.1)"
+    },
+    {
+      "id": "R38",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Morphological chart from literature, not reinvented; synthesize options",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R39",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "One new repo, `dbf-hangar`, that adapts what the other repos have so everything fits the advisor's v",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R40",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "At least one person threads the side quests into the main quest; one software tool everyone works on",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D1",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Name of the language: PDL? keep `plane",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D2",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Dec 2 meeting: who is the audience (Douglas only, Kosa, class?), live demo or recorded, length?",
+      "due": "2026-11-22",
+      "decided_in": ""
+    },
+    {
+      "id": "D3",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "DaVinci API: who has access, which account, is a Claude connector set up?",
+      "due": "2026-11-23",
+      "decided_in": ""
+    },
+    {
+      "id": "D4",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Harness in hangar (`harness/`) or its own repo?",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D5",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Transport box size and wiring clearance",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "D6",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hover T/W 1",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D7",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Does accepted require T6\u2013T9 for v1",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "D8",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Binary files: Git LFS in hangar, or meshes stay in DBF-Combined and hangar stores `{repo, commit, pa",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D9",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Which design states are active?",
+      "due": "2026-11-22",
+      "decided_in": ""
+    },
+    {
+      "id": "D10",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Archive DBF-Combined and aircraft-platform (read-only) once hangar v1",
+      "due": "2026-12-05",
+      "decided_in": ""
+    },
+    {
+      "id": "T1",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "plane ledger ingest (moved from U0",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "T2",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "James",
+      "summary": "James: harness install test (plan 6b) [triage 2026-11-21: James runs the harness install by 11-29; e",
+      "due": "2026-11-29",
+      "decided_in": "D31 (tester run moved to v1.1; CI install test is the evidence)"
+    },
+    {
+      "id": "D11",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Who turns an unknown component type into a SKIP instead of a T0",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D12",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Does U1",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "T3",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "ops registry: a module that registers some ops and then fails mid-import hits a duplicate-name Value",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T4",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "T9 lost the proofs/1 CHECKED/VERIFIED evidence signal: a claim resting on an unverified assumption o",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T5",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "U1",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "D13",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "FEA part hashes include all of `standards/design-standards",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D14",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "May a design carry executable calcs (`designs/<id>/calcs",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "T6",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "ops",
+      "due": "2026-11-23",
+      "decided_in": ""
+    },
+    {
+      "id": "T7",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "/api/op lets ops read/write any local path (old routes were confined to designs/); revisit path conf",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T8",
+      "kind": "task",
+      "status": "superseded",
+      "owner": "Tristan",
+      "summary": "design",
+      "due": "2026-11-25",
+      "decided_in": "T34"
+    },
+    {
+      "id": "T9",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "blender and sitl adapters ship as planned stubs (collide",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T10",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D15",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T6 mechanisms: MuJoCo simulation or analytic check?",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D16",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Should concept-A's claims react to `plane design set`?",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D17",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "DBF-Combined DECISIONS",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "D18",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "FEA staleness when concept-A is edited (U3",
+      "due": "2026-11-21",
+      "decided_in": ""
+    },
+    {
+      "id": "T11",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "CI speed follow-ups: mark test_baseline::test_every_fail_or_skip",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T12",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Triage source conflicts recorded in discipline-extract Gaps (e",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T13",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "Build U3",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "T14",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "Build U3",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "D19",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "\u00a71c proposes 367 standards keys (after the re-tag pass) from the role checklists; how many become `s",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "D20",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Discipline gates: five (thermal and modal as skill items + T9 claims) or seven (those two SKIP-only)",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "D21",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "May U3",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "T15",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "T7 integration: harness between two point masses PASSes unchecked (integration",
+      "due": "2026-12-05",
+      "decided_in": ""
+    },
+    {
+      "id": "T16",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "FEA hash omits the load-building code (fea/sim/geometry/mass",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D22",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "After D7's 12-08 flip, does `T8",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "T17",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "bom",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D23",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "No unit owns `plane sim drop` (team task run_physics skips forever)",
+      "due": "2026-11-22",
+      "decided_in": ""
+    },
+    {
+      "id": "T18",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "cli",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D-01",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Chord 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-02",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Airfoil MH 45 \u2192 S5010",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-03",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Spar centre z 0 \u2192 +0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-04",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor tubes through the wing core at x = +0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-05",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Prop 11\u00d74",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-06",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Voltage-sag thrust factor 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-07",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Allocations 2 200 g, A1 reserve 400 g (wing 405, fins 370, pod 105, landing 40, propulsion 440, powe",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-08",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pod LE \u22120",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-09",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "3\u00b0 tangential motor cant",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-10",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CG range 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-11",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Feet 45 mm beyond the TE, crush stroke \u2265 40 mm at \u03b7 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-12",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Two flight packs",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-13",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Performance block at the 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-14",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Limits adopted from A2 (39) and C1 (5) as `requirements",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-15",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Small adoptions: fin height 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-16",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Transport box 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-17",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hold the pod at \u22120",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-18",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hover pitch-trim split limit 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-19",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Static margin stays 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-20",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Joint ownership rules: elevon hinge is owned by `wing` (D6 designs); ESC power leads by `harness` on",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-21",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CR-B3-07 superseded: cruise stays 16 m/s; `ARSPD_FBW_MIN` comes from B3's trimmed stall at R1 geomet",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-22",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Box drop 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-23",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mounts are the fuse: printed motor mounts and props fail before the tube and the through-core block ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-24",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CG range at R1 geometry: 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-25",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pod nose shell to \u22120",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-26",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fins: two board layers (one layer rejected), half-fins 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-27",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor cant 3\u00b0 \u2192 7\u00b0, same sense (UR + LL print A, UL + LR print B)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-28",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Prop plane x \u22120",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-29",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Loads: n\u207a 3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-30",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Feet 48 mm, constant-force cartridge stroke \u2265 38 mm with biased plateaus; landing 43 g; tip-over \u2265 3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-31",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Transport box 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-32",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Main disconnect Amass AS150U, packs re-terminated (XT60 rejected); `electrical",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-33",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Avionics: CoreWing F405 Wing APP V2 (Plane 4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-34",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Propulsion allocation 476 g; motor screws stay in `propulsion`; `propulsion",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-35",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Voltage-sag thrust factor 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-36",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Performance block from B1 rev 2 (16 m/s, 11\u00d75",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-37",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Airspeed error allowance 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-38",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass allocations 2 324 g (wing 405, fins 408, pod 122, landing 43, propulsion 476, power 620, avioni",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-39",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Budget: ground-test equipment counts against the $2 000; cost keys from I1's BOM (spend 1 569",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-40",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Field kit: one 10 mm prop spanner is the single allowed tool (R-FIELD-SETUP \"no tools\" re-worded by ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-41",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Thread engagement per type: 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-42",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Thermal keys: `env",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-43",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Spar stays 22 \u00d7 20 mm at z +0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-44",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`R-STALL` is judged over the R3 CG range (0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-45",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Wing modes close by the tap-test branch of `R-VIBRATION` plus the rpm-tracking notch; B3 adds the 12",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-46",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Shared tooling: A4 is assigned the `redesign/interfaces/` changes (19 plan connection types; `merge_",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-47",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CG fix: pod nose shell \u22120",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-48",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass allocations 2 355 g: wing 405, fins 418, pod 131, landing 43, propulsion 462, power 648, avioni",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-49",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Sag factor 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-50",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "VD stays 27",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-51",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Prop plane x \u22120",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-52",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cant sense corrected: D3 sets `fin_detail",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-53",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Transport: box 3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-54",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Feet: `foot_crush_stroke_min_m` 38 mm is the flange-to-sleeve gap (usable 35 mm after C5's 3 mm guar",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-55",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Shared R3 stations promoted to `params",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-56",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Requirement texts: `R-MASS-GATE`, `R-TIPOVER`, `R-DISCONNECT` re-worded in `params/claims",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-57",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cost keys from I1-R3: spend 1 579",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-58",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Deviations granted: (a) `E-PRP-01\u202604` prop-adapter screws minimum engagement 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-59",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pack bay trim (A1-R4a): aft travel 8 \u2192 12 mm (`pod",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-60",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CG range [0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-61",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Prop plane 5 mm forward: D3 sets `fin_detail",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-62",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CG range re-derived with the CG height: `cg",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-63",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass allocations 2 386 g: fins 418 \u2192 437, pod 131 \u2192 146, landing 43 \u2192 48, mechanisms 80 \u2192 72 (wing 4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-64",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pack SKU: Ovonic 4S 6500 mAh 120C hard case, EC5, 551 \u00b1 5 g, 135 \u00d7 46 \u00d7 49 mm (`battery",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-65",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Landing: `requirements",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-66",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Spiral mode (A1's position for A2's `R-SPIRAL`, CR-B3-26): option (b)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-67",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Performance and thermal keys from the simulation round: `electrical",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-68",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Wing structure fixes from C2's 3-D FEA: D3 rounds the through-core block's four vertical edges R 3 m",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-69",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pod structure fixes from C3's FEA (D2 implements, +13",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-70",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fin joints and vibration: edge-strip pins \u00d8 2 \u2192 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-71",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`R-STALL` and `R-TRANSITION` are judged at the 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-72",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Budget: the two 150 mm U",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-73",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Tooling notes for `inputs/SIM-TOOLS",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-74",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Drop the UBEC `PWR-005` and its 5 A fuse `PWR-007`: the CoreWing V2 power board's servo BEC, jumpere",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-75",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "One fin tip: the step front is where D5's foot stack puts it, x 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-76",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Landing D5-R7: crush cartridges in FOAMULAR 400 (40 psi, 276 kPa) at 14",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-77",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pack datum 4 mm forward: `pod",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-78",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass allocation: landing 48 \u2192 60 g, power 648 \u2192 636 g (total 2 387 g and the 213 g reserve unchanged",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-79",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass allocation: harness 123 \u2192 129 g, power 636 \u2192 630 g (6 g moved; total allocations and the 213 g ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-80",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor-mount outboard cheek ends 1 mm ahead of the clamp slit (inboard cheek keeps the full 17 mm)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-81",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Clocking key: a 3 \u00d7 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-82",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Horn blade front follows the elevon bevel (+0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-83",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fin-hole grommets drawn as parts `HRN-110-UR/UL/LR/LL` (flange OD 10, bore 7, 12 mm overall, barrel ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-84",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Collision fixes that change geometry (no mass or performance number moves beyond the re-run)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-85",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Harness routed as built; three holes and two slots that the routes need are now in the CAD",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-86",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "JR connectors drawn; ESC pairs and main jumper landed conductor by conductor; tape slit where leads ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-87",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Conductors drawn concentric round every bend; no lead folds or crosses itself; leads land where the ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-88",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Second gate on the exported model; every soldered lead enters square onto a real pad, under heat-shr",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-89",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "A wire end must land on a drawn termination (pad, solder joint, plug, header, cups, sleeve, lead exi",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-89a",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "End faces enclosed; lap solder fillets; pitot lines and pushrods seated; BOM lines for what the CAD ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-95",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass budget re-based on delivered masses; one pack acceptance line; harness allocation 129 \u2192 142 g",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-96",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Stall and transition margins made robust (H9 and issue 4)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-97",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cruise power (H10): carry 253 W at 16 m/s; L/D 5",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-98",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "One pack-station rule for the flight card (H8): A1's mid-band rule",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-99",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "I\u00b2C bus limit from the bus capacitance: `harness",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-100",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Proof-chain triage: stale inputs corrected",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-89b",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Prop-adapter counterbores open to the face; horn bores become U-slots; power board seated on its was",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-89c",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cross-screw counterbore open to the boss face; strap eyes become four bonded parts `FIN-013`; horn U",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-90",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fin station on the D-65 loads: station collar 15 \u2192 22 mm; strip pins 15 \u2192 12 mm pitch; the strip tai",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-91",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor-mount grip 12 \u2192 18 mm (CR-H1-24): the station collar, brace ear and fin top-edge LE move 6 mm ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-92",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Half-fin root fillets: 15 \u2192 10 mm ahead of the hinge, 13 mm aft kept; no strength credit",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-93",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Station-mode separation: tube pass lines; nominal passes in the shell model, not yet in 3-D: the 70 ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-94",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Clocking dog (D-81) sized as part of the fuse: printed ASA dog kept, 3 \u00d7 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-101",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Landing shoe side-load margin (D5-R8): sleeve inside fillets R 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-102",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pod: forward-stop T (D-69) accepted as drawn with the 1 mm microballoon bed as a structural hold poi",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-103",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Recess-step corner (CR-C3-17): delete the WNG-007 fillet and the pod floor bevel; floor end square o",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-104",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Wing modes vs rotor orders closed by forced response (R-VIBRATION (b)); props balanced to ISO 21940-",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-105",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Foot side load capped by the pad face: design value 24",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-106",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fin fix drawn: D5 shoe legs 7 \u2192 30 mm (to \\",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-107",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "One table of printed-plastic design values; rule for when a printed part may claim ultimate only",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-108",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "D-89c parts get claims, stack rows and a bonded test",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-109",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fins mass is 434",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-110",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Station modes: H1 reads C4's lines live; the brace is not the lever",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-111",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Load cases G4 and P1; coupon lever 20:1; GT-17 load",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-112",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Wing block pocket fails on the capped loads; grooves are not the cause",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-120",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`MIXING_GAIN` 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-121",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "First fixed-wing flights at CG x \u2264 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-122",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Tripped stall is the planning baseline (B6): `AIRSPEED_MIN` 16 \u2192 17, `AIRSPEED_CRUISE` 16 \u2192 17, `AIR",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-123",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`Q_A_ACC_Y_MAX` 135 deg/s/s (new line)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-124",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "RC-loss timing restated for ArduPlane 4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-125",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`THR_MAX` stays 70, but the first full-throttle level legs fly a 55 \u2192 60 \u2192 65 \u2192 70 ladder and stop a",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-126",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Parameter file R6: six LEGACY duplicates deleted; firmware stated as \"4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-130",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "BOM R5: spares to `R-CRASH-REPAIR`, levers L1\u2013L3 applied, missing lines priced from pages, `covers` ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-131",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Owned-or-borrowed list and test gates keep the at-order spend inside $2 000",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-132",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Structures mass contingency booked: fins allocation +32 g; first-build overrun 100 \u2192 64 g; gate unch",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-133",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Schedule I2-R2 / G4-R2: count stages 2\u201310, move 13 h of bench work before first cut, start the cores",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-134",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Transport box 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-135",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Power board on a foam pad above the frame screws; screws back to head on the deck (CDR-17, CDR-EL-03",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-136",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Spar slot drawn in the core; cap strip `WNG-008` (build-film physics check)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-137",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass re-balanced after S1 and S4 (CDR-12)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-138",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Foot side-load cap confirmed at 24",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-139",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pod aft deck: handle-leg holes opened as slots to the deck's front edge",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-140",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Tape skin and servo doubler cut out round each servo cover",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-141",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Shallow core recess under each flat servo cover, 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-142",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pushrod Z-bend modelled as built: main run beside the arm, leg through the 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-143",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hatch closes: latch tab shortened 12 \u2192 8 mm (ends forward of the handle grip); crush block and sprea",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-144",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hatch latch tab widened 40 \u2192 60 mm for VD suction (integrator, after S2)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-115",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Path resistance re-based on the leads as routed: `electrical",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-116",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor current is judged in the winding (applies CDR decision B7)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-117",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`CL-F1-DROP-PEAK` and `CL-F1-ESC-LEN-ALLOW` get limits again, derived from E1's thrust need",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-118",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "The maker's rows above 12 A are a second bound, not discarded data; the 17 m/s pessimistic case is a",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-119",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Proof graph: a violated limit of 0 is a fail; the schedule requirements get claims; `team/E1/propuls",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-145",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Transition and cruise speed keys 17 m/s",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-146",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor cant 9\u00b0, mount `face_ahead` 12",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-147",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fin motor tubes Rock West 35046-S",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-148",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Props stay 11\u00d75",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-149",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Forward transition entered at \u2265 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-150",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pod nose 7 mm forward; crush block \u2265 31",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-151",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "C3 nose-path model reads the drawn stop",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-152",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Land belly into the wind",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-153",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Wing corner: tape skin and 2-layer block doubler are structural; vm(L/2) measure",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-154",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Battery counter from measured capacity; `BATT_LOW_MAH` 2 700",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-155",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass package booked as drawn; allocations reset",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-156",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "`Q_WVANE_TAKEOFF` 3 \u2192 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-157",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pack-current limiter 70",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-158",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mirrored spin-map case closed by a hold point",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-159",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cant stays 9\u00b0; contingency trigger 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-182",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Configuration: concept A, scaled quad tailsitter (0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-183",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cost levers, APC 9x4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-184",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Arms x1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-185",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Vibration rule: strongly coupled modes (coupling >= 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-186",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "SITL follow-ups: THR_MAX 68 + FWD_BAT, VD 24, RAT_VT 24, LOITER 40, 150 m racetrack, fence 240 m; ab",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-187",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Elevon mass balance v2: 15",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-188",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Elevon flutter closed by a hinge viscous damper (dimethicone 12,500 cSt shear drum, c = 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-189",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor cant 16 -> 17 deg (yaw authority 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-190",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Weigh-in gate 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-191",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Rate gains: pitch P 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-192",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hover wind limit 5 -> 4 m/s mean, gust 8 -> 6",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-193",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CAD fidelity round (lanes A, B, C): wing section Selig S5010 (published, unscaled 9",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-194",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CAD integration of D-193: airfoil datum lowered 5",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-197",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Arm and motor-cup structure closed by analysis (QP-5 ARMS); explicit screw-head pockets in the cup s",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-196",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hub arm-socket wall thickened (user chose \"thicken\" over a coupon-test-only route, 2026-11-15): arm-",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-195",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "QP-5 re-run of the analyses invalidated by D-193 / D-194; mass accepted, target re-based",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-198",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Harness enclosure (user rule 2026-11-15): phase leads inside the arm tubes, servo leads in foam groo",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-201",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Finding: the hub's radial webs fail at the worst flight case; flight hub on hold until redesigned an",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-200",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Fin rib mass and BOM length follow the drawn rib (215",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-199",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hub-to-ESC phase run enclosed (raceway), smooth silicone-wire geometry, battery tail under the cover",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-203",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Concept A wing core and fin fairings machined on the Jacobs ShopBot CNC router; hot wire kept as the",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-202",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hub redesign: continuous carbon arms, printed crossing hub, carbon doublers and three 3 mm pins; the",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-204",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "D-202 CAD round: choices made while drawing the hub (engineering, 2026-11-17)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-205",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Mass and forward-trim recovery after the D-202 hub (user \"cut and shift\", 2026-11-17; details engine",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-206",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Bridge tube 12x10 -> 16x14 for torsion (user \"size the fix\", 2026-11-17; sizing engineering)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-207",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Hub tidy and fillets; bridge seated on a conical bore floor (user \"tidy and fillet\", 2026-11-17; str",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-208",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Pitot and airspeed board moved to the left wing tip, pneumatic lines and I2C lead enclosed; mass tar",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-209",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Arm and motor-cup FEA re-run on the current design; judged zone and bond rule aligned with the hub F",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-210",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Motor cup: 1 mm fillets on the sleeve-to-plate junction and a filleted web joining the lead collar t",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-211",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Wing core drawn as a hand-cut set; buried lead grooves made as knife slits (user \"make it something ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-1",
+      "kind": "decision",
+      "status": "superseded",
+      "owner": "",
+      "summary": "Design baseline for the whole team Decision needed: adopt the 11-02 resize as the single team baseli",
+      "due": "",
+      "decided_in": "D9"
+    },
+    {
+      "id": "DD-2",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Cruise speed: 18 or 20 m/s parameter file",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-3",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "MTOW, wing area and chord (and R2 sign-off) (`docs/DESIGN-BASIS",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-4",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Payload and ballast (R12) Decision needed: confirm \"no payload, no ballast\" or restore a payload/bal",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-5",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Battery disconnect plug (R20): XT90S or Amass AS150U \u2014 **SAFETY** transition current exceeds its con",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-6",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Lift ESCs: LANRC or SoloGood Decision needed: which ESC to buy; check DShot/BLHeli support against `",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-7",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Airspeed sensor: RMRC MS4525DO or Holybro MS5525DSO Decision needed: pick the sensor; keep `ARSPD_TY",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-8",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "GPS: RMRC SAM-M10Q-5883 or HGLRC M100-5883 Decision needed: pick one; it changes the vendor orders (",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-9",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Spare X4110S motor Decision needed: buy the spare or keep the cash",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-10",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Committed spend and reserve Follows D5\u2013D9",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-11",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Thermal design ambient (R21) Decision needed: accept the 25 \u00b0C flight restriction (an operating limi",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-12",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Nautical Wings prop spec sheet (before it is sent) Decision needed: update the design point (after D",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "DD-13",
+      "kind": "decision",
+      "status": "superseded",
+      "owner": "",
+      "summary": "Which CAD model is the build reference Decision needed: confirm SOLIDWORKS rev G as the build refere",
+      "due": "",
+      "decided_in": "D9"
+    },
+    {
+      "id": "DD-14",
+      "kind": "decision",
+      "status": "superseded",
+      "owner": "",
+      "summary": "Tilt-wing status trade study (`analysis/tradestudy",
+      "due": "",
+      "decided_in": "D9"
+    },
+    {
+      "id": "DD-15",
+      "kind": "decision",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Canonical published links and old repositories Decision needed: which Pages URL is canonical, and wh",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T19",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "standards",
+      "due": "2026-12-05",
+      "decided_in": ""
+    },
+    {
+      "id": "T20",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "sim",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T21",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "One exit-code rule for a missing external tool: U2",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T22",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "Flaky on Windows CI: test_studio",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T23",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T24",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "Make U2",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T25",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "plane design validate table: Status column shows the tier status (t",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T26",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "gate",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T27",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "auditor",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "D24",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T28",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "T9: 40 concept-a claims SKIP: calc function 'read_value' is not registered (U3",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T29",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "plane tools doctor reports OpenCAE ok without checking the runner's imports: with python set to the ",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T30",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "U3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T31",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "cge-001 FEA NOT CHECKED: direct-STL route asked for 1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T32",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "U3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D25",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T33",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T34",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "Studio: saving a string field (Name, Description) on concept-a fails with a raw ParserError from pdl",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T35",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "PlaneBench: Sonnet and Opus passed mass-cut-10 and fix-static-margin by editing mass_g alone (gaming",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T36",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "U3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T37",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "T3",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T38",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "U3",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T39",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "Studio follow-ups (U3",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T40",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "U2",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T41",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Process (W3 lesson): before a design-facing unit is briefed, run its plane commands on a tmp copy of",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "T42",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Process (W3 lesson): tacticians run every test they write against the base repo (red for the right r",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "T43",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Process (W3 lesson): conductor launches the auditor every hour of a wave (skipped for 8 h in W3) and",
+      "due": "2026-11-24",
+      "decided_in": ""
+    },
+    {
+      "id": "T44",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Speed (W3 lesson): plane design validate on concept-a takes minutes and a 3-value sweep over 2 min; ",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T45",
+      "kind": "task",
+      "status": "superseded",
+      "owner": "",
+      "summary": "T6 mechanism gate samples every 5 deg from -lo, so a collision can pass or fail depending on the ran",
+      "due": "",
+      "decided_in": "T48"
+    },
+    {
+      "id": "T46",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "plane tooling (U3",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T47",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "Tests pin the committed designs/concept-a as a fixture (15 tests in test_design_edit, test_gates, te",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "T48",
+      "kind": "task",
+      "status": "done",
+      "owner": "",
+      "summary": "T6 mechanism gate: follower angle is computed from the declared ratio (tracking proves nothing); col",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T49",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "U3",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D26",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D25 amended: T6",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T50",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "plane design migrate writes one CHANGELOG entry for the schema migration (reviewer W3-R2, PR #3 sugg",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D27",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D28",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D29",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T51",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "concept-a requirements",
+      "due": "2026-11-23",
+      "decided_in": ""
+    },
+    {
+      "id": "T52",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "plane ledger set cannot set due, units or a note on an open item; triage had to edit ledger/items",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D30",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "During standardization, small fixes (core or design data) are pushed directly to main after a review",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T53",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "import_concept(DBF-Combined, 'A') fails: KeyError 'mesh' at importers/dbf_geometry",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T54",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Bench grader protects designs/ from direct edits and bench",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T55",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "pdledit: append to and remove from one-line flow lists (split from T46)",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D31",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T2: James harness-install run before Dec 2? Default: U4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D32",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T12: mass gate 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D33",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T24: U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D34",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T28: port the 40 read_value echo functions or mark them stored evidence? Default: v1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D35",
+      "kind": "decision",
+      "status": "superseded",
+      "owner": "Tristan",
+      "summary": "T40: run the U2",
+      "due": "",
+      "decided_in": "D42"
+    },
+    {
+      "id": "D36",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T9: SITL/collide",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D37",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T21: exit code for SKIP across ops? Default: exit 0 with status SKIP in the OpResult and a SKIP pref",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T56",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "tests/fixtures/concept-a-frozen/plane",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D38",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "concept-a D21 data (battery, motor, wiring, control-surface fields) set with plane design set before",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T57",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Flaky on Windows CI: tests/test_viewer_static",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "D39",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "W4c: test_concept_a_d21_on_disk asserts each discipline gate reads the D21 fields set (no 'missing' ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D40",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "W4c: fix FEA hash G1 first (exclude gate-only propulsion keys max_current_a, prop_diameter_mm from F",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D41",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "W4c: hrn-bat exposed_ok stays unset (no source); the 14 AWG harness FAIL (36 A derated vs 44",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T58",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "G2: plane design set --value with ': ' inside a scalar is YAML-parsed as a mapping and rejected (exi",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T59",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "G3: no PDL field for servos and control surfaces (D21 control-surface data); schema minor version in",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T60",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "concept-a hrn-bat 14 AWG: 45 A x 0",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T61",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "concept-a hrn-bat has no route, so T7",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D42",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D35 overruled: run the U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D43",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "R11 'drag the drone around' (interactive frictionless physics in Studio) is deferred to v1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D44",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Studio Knowledge mode is not in v1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I1",
+      "kind": "idea",
+      "status": "dropped",
+      "owner": "Tristan",
+      "summary": "Studio Build, BOM, Proofs and Morph modes in v1",
+      "due": "",
+      "decided_in": "plan \u00a76a row 4"
+    },
+    {
+      "id": "T62",
+      "kind": "task",
+      "status": "done",
+      "owner": "Dillon",
+      "summary": "Dillon checks concept-a claims against the Explorer (U2",
+      "due": "2026-11-29",
+      "decided_in": ""
+    },
+    {
+      "id": "T63",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a: 38 PETG parts assigned to jacobs-fdm, whose standard lists PLA only; confirm PETG at Jaco",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T64",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a: CA (including foam-safe CA) declared on XPS fin fairings E-FIN-05",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T65",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a: torsion-mode damping behind CL-A-VIB-GM and VIB-GM-SHIFT is unstated and unsourced (zeta ",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T66",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a: FC power board and capacitor not modelled; RC receiver regional variant unstated; no Remo",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "D45",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "\u00a72",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T67",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T68",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "tests/test_knowledge",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T69",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "knowledge: restore the concept ids K01, K19, K06, K09 in judging-build-and-transport",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T70",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "tests/test_point_mass",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "D46",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Dec 2 demo defaults: (1) show merged PR #3 instead of a live propose (propose hard-codes the real re",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D47",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "The repo keeps only main: every std/* or design/* branch is deleted on GitHub and locally as soon as",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D48",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D49",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T71",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a re-import FEA: cge-001 FAIL (landing SF 0",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T72",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "assembly animate fails on concept-a step 44 (mass proxies hrd-001, hrn-001 have no mesh: 'step 44 ad",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D50",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D51",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Overnight 2026-11-23: Tristan delegates every approval and decision to the conductor for ~10 h; U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T73",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a drop test: E-MEC-05 1",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T74",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a drop test: E-WNG-20 1",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T75",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a T2",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T76",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a T3",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T77",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a harnesses e-hrn-01 and e-hrn-14 have no gauge_awg (T7",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T78",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a: 13 E-HRN harnesses leave their envelopes by 8-197 mm (T7",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T79",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a BOM: 16 lines not verified (b03 b04 g02-g05 r01 r05 r06 r09 r11-r14 w06 w09); run bom",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T80",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a packed airframe OBB [438, 478, 900] mm exceeds transport box [1200, 500, 400] by 38 mm (T7",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T81",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a assembly: wng-010-r/l added at step 14 touching nothing assembled (T7",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T82",
+      "kind": "task",
+      "status": "open",
+      "owner": "James",
+      "summary": "standards/connection-types",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "D52",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U5",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T83",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "gate explain: check ids that only appear on FAIL (e",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T84",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Flaky CI: tests/test_viewer_static",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T85",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "U5",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D53",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "R31 closes with T72: animate covers every drawable step; a step adding only point-mass proxies is re",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T86",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W6-R follow-ups (non-blocking): studio results glob '{did}-*",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T87",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "T20 follow-ups: sim drop rows at an override height still cite design-standards drop_height_m and do",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T88",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "core/hangar/checks",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D54",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U5",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T89",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "bench",
+      "due": "2026-12-05",
+      "decided_in": ""
+    },
+    {
+      "id": "T90",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "ID follow-ups (W8-R): mcp_server",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D55",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T55: pdledit list-entry edits use flags: plane design set <path> --append X / --remove X (remove mat",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D56",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T54: bench grader replays the run's logged plane commands on a fresh copy of the pre-run design; a d",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T91",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "bench: ops that write under design",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T92",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W9-R major follow-ups (U5",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T93",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W9-R minor follow-ups (U5",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D57",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T60: concept-a hrn-bat goes to 12 AWG (fix the design, not the threshold); Dillon informed via T60 e",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D58",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T37: the advisor picks the T3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T94",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "concept-a BOM qty double-counts spares: importers/dbf_blocks",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T95",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T96",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a: all four motor cants turn the same way (pinwheel, from CAD amodel/common",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "D59",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T28 built now (overrules D52): register read_value so the 40 concept-a read_value claims recompute; ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T97",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Deck and metrics quote stale validate totals (PASS 531, SKIP 102, WARN 9, FAIL 4; fidelity 134 of 63",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T98",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a 14 AWG leftovers after T60: hrn-002 description, BOM W05 part number and the BOM line near",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T99",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W11-R non-blocking (T37): yaw SKIP text should say when hover_ctrl_factor is pending; add a data key",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T100",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W12-R follow-ups (U6",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T101",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W10-R non-blocking (U6",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T102",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W12-R non-blocking (T86): the failed-inner-module test should add a third call with the fault cleare",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D60",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "read_value claims keep status PASS (no new READ status in v1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T103",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T104",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "D60 wording sweep outside U6",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "T105",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W14-R follow-ups: module docstrings core/hangar/gates/claims",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D61",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "concept-a propulsion 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T106",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "concept-a: apply the U7",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T107",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T108",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W17-R non-blocking (U7",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T109",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W14-R non-blocking (T84): drain queued Studio jobs when _serve_studio tears down (leaked workers sti",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D62",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Run the remaining knowledge import now: DBF-Combined docs/research/ (23 files, deferred by D28 to U2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T110",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "tests/test_knowledge",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D63",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Team workflow defaults for the team guide (W19-T O1-O11): teammates added as write collaborators (no",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D64",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Team guide leads with talking to Claude, not typing commands: teammates ask in plain words ('set con",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T111",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "plane design new/set write CRLF in the working copy on Windows (W19-R newcomer walkthrough); ",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T112",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "agent gate refuses Claude Code built-in subagents (e",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D65",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "CI speed (U8",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D66",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Feature freeze until Dec 2 after U8",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D67",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Source concept-a's joint ratings first (64 of 73 SKIPs are placeholder connection-type ratings; 4 dr",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T113",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Measure concept-a's landing gear travel d (foot pad / leg compression) with a bench drop at ~0",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "D68",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U8",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T114",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T115",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W20-R follow-ups (U8",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "D69",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Teammate full-path changes (gates, bench, security, schema): the teammate builds on their branch wit",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D70",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Parametric geometry for the Dec 2 demo (overrides the D66 freeze for this work only): G1 geometry ke",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T116",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T117",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T118",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T119",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T120",
+      "kind": "task",
+      "status": "done",
+      "owner": "Tristan",
+      "summary": "Tristan: after U8",
+      "due": "2026-11-29",
+      "decided_in": ""
+    },
+    {
+      "id": "T121",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "concept-a-param: cut pockets follow the neutral pose only, so wng-007-l/r swept poses, mec-002-l/r r",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T122",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W23-R non-blocking (G1): T0",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D71",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Overnight 2026-11-24 (Tristan P209/P210, defaults): the conductor takes decisions and approvals and ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T123",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "W23-R non-blocking (U9",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D72",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D33's 'show R1, R12, R14, R17, R31 as open gaps on Dec 2' is overtaken: the concept-a re-import (d24",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T124",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D73",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U16",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T125",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Generated wing cut_files point at neighbour meshes at their imported positions, so when a design set",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T126",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "design propose branch slug is cut mid-word (design/test-tristan/new-test-design-from-concept-a-param",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "T127",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "Tristan",
+      "summary": "This year's DBF competition rules (mission, scoring, size/weight/battery limits) are not in knowledg",
+      "due": "2026-12-08",
+      "decided_in": "D74"
+    },
+    {
+      "id": "T128",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Team guide: say how to start a new concept (D9 keeps concept-a as the only active design; a new conc",
+      "due": "2026-11-30",
+      "decided_in": ""
+    },
+    {
+      "id": "D74",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "The program's mission is the VTOL demonstrator brief in knowledge/ (2-minute hover, 5 min cruise, 10",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T129",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D75",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Build T129 parametric propagation before the Dec 2 demo (overrides the freeze for this work): expres",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D76",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "T129 demo uses variant A: when the span shrinks, the elevon chain moves inboard with the tip (0 new ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T130",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "v1",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D77",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Dec 2 demo goal: the day before, Tristan prompts Claude to build an RC model of the A400M; Claude re",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D78",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Any-aircraft scope: the Dec 2 prompt may name any real aircraft (A400M, Cessna 172, ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D79",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U11",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T131",
+      "kind": "task",
+      "status": "superseded",
+      "owner": "Dillon",
+      "summary": "Import Dillon's finalized concept-a CAD as a new design concept-a-final (copy of concept-a via plane",
+      "due": "",
+      "decided_in": "D84"
+    },
+    {
+      "id": "T132",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "conductor",
+      "summary": "MCP tool hint annotations (readOnlyHint, destructiveHint, idempotentHint, openWorldHint) derived fro",
+      "due": "2026-12-09",
+      "decided_in": "D80"
+    },
+    {
+      "id": "T133",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "Tristan",
+      "summary": "Choose a licence for the public repo (e",
+      "due": "2026-12-09",
+      "decided_in": "D80"
+    },
+    {
+      "id": "D80",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Drop the M8ven-derived tasks T132 (MCP tool hints) and T133 (repo licence); not wanted",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D81",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Speed: profile a span change on concept-a-param, then cache meshes so the interference step reuses t",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T134",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Pin the date in tests/fixtures/design-verdicts",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "D82",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Library parts without vendor CAD use dimension-accurate envelopes labelled representative-envelope f",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T135",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Download real 3D models (STEP or STL, with licence noted) for the demo's parts into C:/Users/trist/p",
+      "due": "2026-12-16",
+      "decided_in": ""
+    },
+    {
+      "id": "D83",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "GrabCAD models (non-commercial, internal use, no re-upload) never enter git, CI, the public viewer o",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T136",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Keep overlay out of shared numbers: baselines, FEA hashes and validation results written on a machin",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "T137",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "Tristan",
+      "summary": "DaVinci hookup prep (R29, D3): get API access details (who, which account, endpoint/docs, Claude con",
+      "due": "2026-11-27",
+      "decided_in": "D139 (Tristan P367: DaVinci work out of hangar scope)"
+    },
+    {
+      "id": "T138",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Split conventional tail: the rudder passes through the elevator (T1",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "D84",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Dillon's DBF-Combined origin/redesign/v1 concept-a is the source of truth",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T139",
+      "kind": "task",
+      "status": "done",
+      "owner": "Dillon",
+      "summary": "Import concept-a from DBF-Combined origin/redesign/v1 as designs/concept-a-reborn via a PR, plus dec",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "T140",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Add a sourced or pending criterion for 'every servo drives a mechanism' to standards/ and point T6",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "D85",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "Mechanical fidelity of generated models (wheels as separate rotating parts on axles, servo-horn-push",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I2",
+      "kind": "idea",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Milestone after Dec 2: mechanical fidelity of generated models",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T141",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Allow removing elements of nested lists such as bom",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "T142",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "After tonight's W31 reviews merge: rename the old U4",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "T143",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Recon: generated C172 wing area measures 18 % below the hand value (W31-R \u00a720); find whether strip m",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "T144",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "design render: add tests for the overlay refusal into a tracked path and the missing-matplotlib mess",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "T145",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "wing_panel split usability: with part: core (0",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "T146",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "After the 2026-12-08 report-only flip (hand edit to standards/gates",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T147",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "test_design_edit",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "T148",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Overlay stderr note fires whenever ~/parts-cad exists, even with no manifest; print it only when at ",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "T149",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "design add writes BOM lines in flow style, and bom verify refuses flow-style lines ('edit by hand'),",
+      "due": "2026-11-28",
+      "decided_in": ""
+    },
+    {
+      "id": "T150",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Process: the reviewer's test selection missed tests/test_team_ops_b",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "T151",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "Process miss (audit W34-Au 2): conductor merged U19",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T152",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "Builders: never run python reading stdin (python dash, python -I dash)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T153",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Follow-up U18",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T154",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "conductor",
+      "summary": "Builders: never run python with stdin (, ); a stray stdin process later re-ran an old edit script an",
+      "due": "",
+      "decided_in": "ledger/items.yaml"
+    },
+    {
+      "id": "T155",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Later (D105 option 2): add AeroSandbox to CI (pyproject extra and validate",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T156",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "conductor",
+      "summary": "tiltwing-cakir: Dutch roll is unstable (omega 0",
+      "due": "",
+      "decided_in": "P309"
+    },
+    {
+      "id": "T157",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Process miss (conductor 2026-11-26): U16",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T158",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "tests/test_generated_tails",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T159",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Follow-up (reviews w34b 21-23): core/hangar/visuals",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T160",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Follow-up (review w34b 22): the Studio part tree lists clevises and screw heads under Wiring; group ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T161",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Follow-up (review w34c 21): T1 moves the pushrod rigidly and SKIPs rod-vs-moving-part pairs (T1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T162",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Before 2026-12-08: source rated_load_n for connection types CT-SERVO-SPLINE, CT-M3-SHCS-MOTOR, CT-M3",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T163",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Source the EMAX ES08MA II servo travel (deg) for knowledge/parts/emax-es08maii-metal/part",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T164",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "add-linkage option for aileron differential (arm not square at neutral) so c172-rc ailerons can reac",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T165",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Add frames (output, mount_face) and ports to knowledge/parts/emax-es3054hv-servo/part",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T166",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Routed harnesses need from_point/to_point or ports on mesh parts: concept-a e-hrn-06",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T167",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "ES3054HV mesh",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T168",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "plane design cannot edit block-list ids in assembly",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T169",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "add-linkage must not overwrite an existing non-placeholder rated_load_n / rating_basis / connection ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T170",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "concept-a-test-refactor: after U16",
+      "due": "2026-12-08",
+      "decided_in": ""
+    },
+    {
+      "id": "T171",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "describe registry: SKIP rows keep failure-style titles (e",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T172",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "tests/test_four_bar",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T173",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "Rehearsal 5 gap: only ES08MA and ES3054HV servos have frames; a 24 mm servo pokes ~4 mm out of a 1:1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T174",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Rehearsal 5 gap: tail_surfaces/fin lack hinge_from: generator, and elevator_fin_gap leaves the eleva",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T175",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Rehearsal 5 gap: add-linkage usability: follower_deg null on jam, undocumented sign rules for --stat",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T176",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Rehearsal 5 gap: library mesh bounding boxes disagree with where T1 measures joint contact (receiver",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T177",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Rehearsal 5 gap: a blank design starts at PDL 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T178",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "DBF imports: the T3 planform/stall/static-margin gates measure the wing area from the wng-001 core m",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-127",
+      "kind": "decision",
+      "status": "open",
+      "owner": "",
+      "summary": "(PROPOSED) Contingency: motor cant 7\u00b0 \u2192 10\u00b0, decided on the twin's yaw test before any flight mount ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-128",
+      "kind": "decision",
+      "status": "open",
+      "owner": "",
+      "summary": "(PROPOSED) Differential thrust allowed in the 8 m/s gust: 40 % (`ASM-B3-GUST-DIFF-MAX`)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-212",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "(first version, SUPERSEDED by D-212 rev 2 below; REJECTED by the independent review `docs/audits/202",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-212b",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "rev 2 (SUPERSEDED by D-212 rev 3 below for the horn attachment, hole sizes, stall force and keeper; ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-212c",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "rev 3 Elevon horn attachment changed to a rib horn; stall force, hole sizes, keeper and the open FAI",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-212d",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "rev 3 minors (T-063 follow-up, 2026-11-19; mechanism engineering) Closes review r3 minors m-3",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-213",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "landing side-load limit re-based on part capacity (T-064, structures engineering, 2026-11-19; REJECT",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-214",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "structures_run",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-215",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "landing gear and fin-joint redesign; mass freeze (T-068, opus decision under AM-004, 2026-11-19) Sup",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-216",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "concept A mass and wing verdict; board option sheet (T-070, opus decision under AM-004, 2026-11-19; ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-217",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "O4 early no-go by analysis; board re-sit (independent opus review, 2026-11-19; BOARD CHOICE: O4b con",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-218",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "configuration change: ZOHD Altus VTOL kit (O6) replaces concept A (Dillon, 2026-11-19, AM-007) \u2014 REV",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-219",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "board choice: O4b, G7 shortfall accepted (Dillon, 2026-11-19, AM-009) Concept A continues as O4b",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-220",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "hub reaction: machined aluminium hub (opus escalation after two failed hub variants, 2026-11-20; sto",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-221",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "O4b manufacturing processes (T-080, opus, 2026-11-20) Each structural or heavy part has a process ma",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-222",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "landing demand root cause (opus, 2026-11-20) One landing demand, from a specified and measured pad, ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-223",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "landing dynamic amplification factor defined (opus ruling, 2026-11-21) DAF = dynamic peak over the s",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-224",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "CG closure for O4b by rearrangement (opus, 2026-11-21) CG 28",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-225",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "D-221 node and clamshell reverted to the part-4 saddles (opus, 2026-11-21) The X7 centre node and th",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-226",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "landing load path through the wing torsion cell (opus ruling, 2026-11-21) Root cause: no drawn part ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-227",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "propulsion: SunnySky X2216 880KV on APC 9x4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-228",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-083 outcome: X2216 V3 short shaft; A-P6 gated by a measured stall (opus, 2026-11-21) Motor SKU is ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-229",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-083b: fin root block FIN-003 redrawn as a machined 6061-T6 root fitting (opus, 2026-11-21) Root ca",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-230",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-083c: planning docs brought to D-227",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-231",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-022 CAD gap decisions implemented (record of 2026-11-19 work, AM-004 opus decisions; entry added 2",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-232",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-066 structures re-baseline + proof chain cost fix (2026-11-22) structures_a",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-233",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-084: A-P9 closed by longer fin tubes (T3); D-185 in-band mode found to be a beam-model artifact; D",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-234",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-086 cost-trim study (AM-020, 2026-11-22) Levers in order: same-part sourcing, shipping consolidati",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-235",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-087 hub-bar vendor and rib-tube sourcing (2026-11-22)",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-236",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-085: D-185 FE upgrade done; the model FAILs D-185 (a) in the credible bounds; decided by the TP-10",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-237",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-089: control-band gain margin and FC vibration re-judged on the X2216 / T-085 model; CL-A-VIB-GM, ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-238",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-090 Order 1 rebuilt for the X2216 design; T-088 stock check (2026-11-22) `ORDER-1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-239",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-091: pre-order structural trade for the D-237 FAILs; no structural purchase; FC off-centre propose",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-240",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-092: FC 75 mm off centre implemented in the CAD (2026-11-23) Implements D-239: Kakute H743-Wing ha",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-241",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-050: benchmark citations and missing trade tables added for the D-208",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-242",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-053: Explorer design audit; drawing-sheet PDF links, BOM style tokens, price-flag titles (2026-11-",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-243",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-098: T-097 landing FAIL resolved by a foam spec region (plateau AND damping), no CAD change; T-097",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-244",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-098: elevon pitch-use line stays FAIL on its 15 deg basis; the 20 deg basis proposal is WITHDRAWN ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-245",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-099 fix pass A: single ruling on the elevon pitch-use basis: the 15 deg basis STANDS and supersede",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-246",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-099 fix pass A: stall check at the predicted mass, landing stroke re-sourced, exposed-wire table r",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-247",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-099 F-2b: three cut fixes found by the exported-model (GLB) gate, and the wire-entry rule of the G",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-248",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-103: schedule re-plan for AM-037 (no fabrication before Jacobs reopens; orders from early December",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-249",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: elevon pitch use, $0 controls rung (CRUISE-handover timing and TECS) tried in SITL at 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-250",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: elevon chord 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-251",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: revert the elevon chord change D-250 (chord 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-252",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: elevon reserve beyond the pitch peak derived: pitch peak + A-P11 roll + 3 m/s gusts does not ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-253",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: cruise-trim cut sized and flown in SITL (rung 3): trim cutting passes the 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-254",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: roll / gust requirement derived (replaces the underived A-P11 90 deg/s for the elevon reserve",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-255",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101: configuration A1 adopted: pack at the aft end of the tray slot (flight card, CG 23",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-256",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Lua spin-cap script dropped from concept A (2026-11-24; engineering team decision, Dillon approved; ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-257",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T-101 residual closed for the CG move: C5 landing and windy hover re-run at the D-255 flying CG 23",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-258",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "A-P8 hover-wind checks re-run for the O4b aircraft (X2216 hover thrust model, 1",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-259",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Flight controller: keep the Kakute H743-Wing for Order 1 after the Lua drop; fix its battery-monitor",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-260",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "A-P15 directional stability computed: Cn_beta 0",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-261",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Render material fix and Explorer refresh (2026-11-24; AM-066, AM-068) Cause: `redesign/blender/blend",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-262",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "AM-070 audit fixes: battery current through the FC sensor, XT90, 8 V servo rail, prop rpm cap, lead ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-263",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Cruise-time shortfall carried as a flight item (2026-11-30; AM-075) After D-262, CL-A-CRUISE-AVAIL i",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D-264",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "AM-077 simulation round and AM-078 build-film audit fixes (2026-11-30) AM-077 (all sims and films re",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T179",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "design seat follow-up: document strip/footprint_gap/cg_offset in the op help summary (regenerate doc",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T180",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Perf: on 12-01 the demo dry run measured design set on concept-a-param at 80 s (was 23 s on 11-25) a",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T181",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Remove unused designs from Studio (Tristan P337): c0-a1, c0-a2, c0-a3, c0-lift-cruise; candidates al",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T182",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "conductor",
+      "summary": "design set perf next target: importers/dbf_geometry",
+      "due": "",
+      "decided_in": "plans/2026-11-20-standardization/u20.12/profile.md"
+    },
+    {
+      "id": "T183",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Review nits from T181 (W34-R3 39) and T180 (W34-R2 38): Studio imports private _is_archived; build-i",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T184",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "c172-rc shows 2 tier-1 FAILs (servo overlap, contact) in local Studio/validate with the local CAD ov",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T185",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "conductor",
+      "summary": "concept-a-test-refactor: ES3054HV servos stand upright and protrude 7",
+      "due": "",
+      "decided_in": "designs/concept-a-test-refactor/plane.yaml"
+    },
+    {
+      "id": "I3",
+      "kind": "idea",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "Gate proposal: WARN when an internal part (servo, battery, avionics) stands proud of its host's skin",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T186",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Two fast tests fail on main 8b04140 (found by W34-B8): test_ops_contract::test_old_validate_alias_ma",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T187",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "U8",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I4",
+      "kind": "idea",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Turn on branch protection for main (at least block force-push and deletion; later require PR + green",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T188",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "T184 new evidence: c172-rc full validate gives 0 FAIL in a fresh venv (mujoco 4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T189",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "design new: default template is the archived example-tailsitter-wing and copies inherit its CHANGELO",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R41",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Each person should edit or update their own block in the weekly artifact to simplify it or fix what ",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R42",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Merge the task list and the done list into one record per task, showing its status and where it fini",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R43",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Link each task to its related image or website instead of keeping a separate list of links",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R44",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Say which links to read and which parts of each link matter",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "T190",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "Douglas",
+      "summary": "Send the link for his study, which runs to about mid-January, to people willing to take part",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R45",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Be able to add or fix hooks yourself when Claude gets them wrong",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R46",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Boil the useful parts of the artifact and timeline into one central requirements viewer that weekly ",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R47",
+      "kind": "ruling",
+      "status": "open",
+      "owner": "",
+      "summary": "Delete almost as much as you generate, in numbers of interfaces and similar output",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R48",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Prune redundant tests",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I5",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Build a living map linking intent statements and rulings to goals, specs and tests, updated as the w",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I6",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Use the map for impact-based testing: a change retests only the connected requirements, not the whol",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R49",
+      "kind": "ruling",
+      "status": "open",
+      "owner": "",
+      "summary": "Have one tool do each job, instead of several tools doing the same job with different looks",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R50",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Before adding anything, check whether existing items can be adjusted or subtracted",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R51",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "Find and resolve hidden conflicts between requirements or goals as the work is merged",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T191",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "Dillon",
+      "summary": "Work on cutting the roughly 80-minute rerun of the build film and physics tests, which was in progre",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "T192",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "Dillon",
+      "summary": "Keep debugging the DaVinci API import and its testing, which is still sketchy at times",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R52",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Build everything in DaVinci unless that is impossible",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "R53",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Surface the right DaVinci API docs at the right time, since Claude forgets to read them",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "I7",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Next DaVinci step: import and rebuild, keeping most things, and let Claude operate the DaVinci UI as",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T193",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Move the Concept-A explorer design work into the hangar",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I8",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "One interface where each person has their own login or copy, so designs can be pulled up and compare",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I9",
+      "kind": "idea",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Place a first batch of rough part orders, or start some prints, in the next two to three weeks",
+      "due": "2026-12-23",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "I10",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Work out the cost of a minimum MVP and how many build shots the team wants",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I11",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Add a budget filter to the plane viewer showing where money is spent, part by part, against the budg",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I12",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Connect the BOM to each part in the 3D plane viewer so clicking a part shows its BOM entry",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I13",
+      "kind": "idea",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Share the visualization atlas with the team so they can pick chart and structure methods from it",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "T194",
+      "kind": "task",
+      "status": "open",
+      "owner": "Vaibhav",
+      "summary": "Run the OpenCAE analysis on the drone design, once its STEP files are supplied",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T195",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Supply the drone's STEP files so OpenCAE can analyze it",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I14",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Check how hard it is to deploy OpenCAE online",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R54",
+      "kind": "ruling",
+      "status": "open",
+      "owner": "",
+      "summary": "Aim for one studio with different modes, so the plane design, simulation and other work sit in one p",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R55",
+      "kind": "ruling",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Make a concise, detailed, cool-looking digital highlight reel of the work so far",
+      "due": "2026-12-16",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "T196",
+      "kind": "task",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Someone should watch the NTOP talk about interns building a plane",
+      "due": "2026-12-16",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "I15",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "James could own the tests the aircraft needs quickly, such as battery life",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I16",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Dillon could own the design itself, and VibeOps could integrate and maintain OpenCAE",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "R56",
+      "kind": "ruling",
+      "status": "done",
+      "owner": "",
+      "summary": "A build console is needed that can sync each person's login",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I17",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "James could view Dillon's current design read-only, with one centralized plane kept by one person",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T197",
+      "kind": "task",
+      "status": "open",
+      "owner": "Tristan",
+      "summary": "Work on the login-sync build console over the next few weeks",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I18",
+      "kind": "idea",
+      "status": "dropped",
+      "owner": "",
+      "summary": "Consider a presentation for the MEng capstone exam in January or February, with Kosa and program mem",
+      "due": "",
+      "decided_in": "D139 (Tristan P367)"
+    },
+    {
+      "id": "I19",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Fable at low reasoning is the main model for long tasks; Douglas says higher Fable reasoning rarely ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I20",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "The conductor may write small code, and it is the only agent that lands work",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I21",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Keep Opus for figuring things out",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I22",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Use an advisor role for hard research and diagnosis, instead of a scout",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I23",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Compare five-minute and one-hour prompt caching costs to find the cheapest option for the team",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I24",
+      "kind": "idea",
+      "status": "open",
+      "owner": "",
+      "summary": "Try agents on making a wing half the price, half the cost and half the weight, to see what happens",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D86",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "What does the Dec 2 demo actually show (shape, live change, overlay, prompt)?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D87",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Keep rehearsing the prompt flow?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D88",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Source the gates?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D89",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Use OpenCAE Studio's new `opencae` CLI (OpenCAEModel main, 11-24: mass, propulsion operating point a",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D90",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D91",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U17",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D92",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Studio UI overhaul with a much better 3D viewer?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D93",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U18",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D94",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U18",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D95",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U19",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D96",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D97",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U19",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D98",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "OpenCAE export: how are `pending` standards values and built-in defaults (air density 1",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D99",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "How many agents at once?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D100",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U17",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D101",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D102",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U15",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D103",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D104",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "May a vendor's minimum strength with no stated test method count as a spar allowable?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D105",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Install AeroSandbox?",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D106",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "What does Studio x-ray ghost? (B3 review: type-based ghosting misses concept-a's shell typed structu",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D107",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Team-constraint owners, and the parked std/u4",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D108",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U18",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D109",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Explode: the brief's hierarchy formula telescopes to the radial one (B4 builder)",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D110",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U15",
+      "due": "2026-11-25",
+      "decided_in": ""
+    },
+    {
+      "id": "D111",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Overnight staffing (Tristan away)",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D112",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "S9c hollow fuselage: may the c172-rc showcase opt in (mass/CG change)?",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D113",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Studio colour-by-status shows concept-a almost all amber because report-only SKIPs display as WARN",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D114",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D115",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Studio status colours: design-level rows (e",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D116",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D117",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D118",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Merge queue: several ACCEPTed units each green on the same main would need one serial CI round each ",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D119",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D120",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D121",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D122",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D123",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D124",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "add-linkage default deflection (P317; recon u16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D125",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D126",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U16",
+      "due": "2026-11-26",
+      "decided_in": ""
+    },
+    {
+      "id": "D127",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T176: seating internal parts in a hollow fuselage (advisor W34-A5: options seat op / fuselage tray /",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D128",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Dec 2 demo format",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D129",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T181: unused designs in Studio (c0-a1, c0-a2, c0-a3, c0-lift-cruise; tiltwing-cakir not pursued)",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D130",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T167: ES3054HV mesh orientation with no measurement",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D131",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T167: the rebuilt ES3054HV mesh adds 28 FAIL rows on concept-a-test-refactor (servo arms overlap 54-",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D132",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "T185: lay-flat servos on concept-a-test-refactor need a rod slot or a new servo position",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D133",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Archive concept-a-test-refactor, concept-a-param and example-tailsitter-wing (Tristan P348)",
+      "due": "2026-12-01",
+      "decided_in": ""
+    },
+    {
+      "id": "D134",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Weekly update artifact: who writes what? (12-02 [07:23])",
+      "due": "2026-12-02",
+      "decided_in": ""
+    },
+    {
+      "id": "D135",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "One shared repo or a new one? (12-02 [55:38]-[56:29])",
+      "due": "2026-12-02",
+      "decided_in": ""
+    },
+    {
+      "id": "D136",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "R52 \"build everything in DaVinci\" vs the standing rule that hangar's DaVinci API use is GET-only",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D137",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Douglas's agent setup (I19-I22: Fable low for long runs, conductor writes small code and lands every",
+      "due": "2026-12-09",
+      "decided_in": ""
+    },
+    {
+      "id": "D138",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Order of the U20 units (from the 12-02 meeting)",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D139",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Scope of the 12-02 items (Tristan P367)",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D140",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D141",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Delete Studio's Updates mode (merge map row 27)?",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D142",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Build mode and the single stress route need Dillon (Q-D3) and Vaibhav (Q-V1)",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "T198",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "Answer U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T199",
+      "kind": "task",
+      "status": "open",
+      "owner": "Vaibhav",
+      "summary": "Answer U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D143",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D144",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D145",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "Baseline check on ubuntu only?",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D146",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D147",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "D148",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "T200",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T201",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D149",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "",
+      "summary": "U20",
+      "due": "2026-12-07",
+      "decided_in": ""
+    },
+    {
+      "id": "T202",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Studio: Revert button not visible after a second apply on the same Studio session (found when foldin",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D150",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D150: designs-only scoped runs add every test file whose text names a changed design id (selector, r",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D151",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D151: validate and baseline run with if: always() and fail when the scope job did not succeed, so a ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D152",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D152: U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D153",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D153: U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D154",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D154: U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D155",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D155: R45 vs O6: hook fixes on std/hook-<topic> touching harness/hooks and tests/harness only, with ",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D156",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D156: aero extra aerosandbox==4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D157",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D157: merge the flip; re-verify concept-a and concept-a-reborn BOM lines with plane in a designs-onl",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T203",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Before 2026-12-15 UTC: re-verify concept-a and concept-a-reborn BOM lines (verified 11-14/15, 30-day",
+      "due": "2026-12-14",
+      "decided_in": ""
+    },
+    {
+      "id": "D158",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D158: U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T204",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "On 2026-12-15 UTC: if concept-a / concept-a-reborn BOM lines left UNCONFIRMED or BLOCKED in u20",
+      "due": "2026-12-15",
+      "decided_in": ""
+    },
+    {
+      "id": "D159",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D159: add --reverify to plane bom verify (core, own branch, old record named in CHANGELOG); no desig",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T205",
+      "kind": "task",
+      "status": "done",
+      "owner": "conductor",
+      "summary": "Flaky: tests/test_viewer_model",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D160",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D160: T205 is a viewer race (stale keepNext); D153 test-only superseded for it: fix clearMovesAfterS",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "I25",
+      "kind": "idea",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "Viewer: on save, drop only the stale moves from a held snapshot (keepNext",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D161",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "D161: U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D162",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D163",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D164",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D165",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "R47 is a guideline, not a gate: prefer subtraction and report net lines, but do not block a wanted f",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D166",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "U20",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T206",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "opencae",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D167",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "PR #16 merge: Dillon's re-import is the source for imported data; hangar additions (BOM verification",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T207",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a-reborn (DBF-Combined a77e7de4): T7",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T208",
+      "kind": "task",
+      "status": "open",
+      "owner": "Dillon",
+      "summary": "concept-a-reborn (a77e7de4): purchased parts avn-007 and avn-012 have no BOM line (T8",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "D168",
+      "kind": "decision",
+      "status": "decided",
+      "owner": "Tristan",
+      "summary": "manifold3d 4",
+      "due": "",
+      "decided_in": ""
+    },
+    {
+      "id": "T209",
+      "kind": "task",
+      "status": "open",
+      "owner": "conductor",
+      "summary": "Adapt core/hangar/importers/dbf_geometry",
+      "due": "",
+      "decided_in": ""
+    }
+  ]
+}
